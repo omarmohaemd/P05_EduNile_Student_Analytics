@@ -1,0 +1,24 @@
+assessment_type,time_band,graded_attempts,avg_score_pct
+Quiz,1) 1-15 min,19231,68.0
+Quiz,2) 16-30 min,11105,68.26
+Quiz,3) 31-60 min,1912,68.66
+Quiz,4) 61-120 min,14,68.57
+Assignment,1) 1-15 min,203,67.34
+Assignment,2) 16-30 min,969,67.33
+Assignment,3) 31-60 min,4120,68.39
+Assignment,4) 61-120 min,10355,68.17
+Assignment,5) 121-240 min,9617,67.88
+Assignment,6) over 240 min,1647,68.19
+Midterm,2) 16-30 min,31,68.55
+Midterm,3) 31-60 min,1290,68.3
+Midterm,4) 61-120 min,5717,68.28
+Midterm,5) 121-240 min,1286,68.41
+Project,2) 16-30 min,4,72.81
+Project,3) 31-60 min,18,66.94
+Project,4) 61-120 min,158,68.55
+Project,5) 121-240 min,1087,68.03
+Project,6) over 240 min,7204,68.2
+Final,3) 31-60 min,192,68.72
+Final,4) 61-120 min,4480,68.28
+Final,5) 121-240 min,3848,68.82
+Final,6) over 240 min,27,68.67

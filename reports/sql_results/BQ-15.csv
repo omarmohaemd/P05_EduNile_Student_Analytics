@@ -1,0 +1,21 @@
+student_id,full_name,program,governorate,study_mode,scholarship,attempts,graded_attempts,avg_score_pct,pass_rate_pct,late_pct,missing_count,risk_flag,risk_reasons
+STU06188,Seif Morsy,Engineering Prep,Cairo,Hybrid,No,3,2,8.75,0.0,50.0,0,At risk,Average score below 50%; 40%+ late submissions
+STU08814,Seif Hassan,Cyber Security,Cairo,Online,Yes,7,6,12.92,0.0,0.0,0,At risk,Average score below 50%
+STU07405,Islam Mahmoud,Business,Cairo,Hybrid,No,11,7,15.36,0.0,33.33,2,At risk,Average score below 50%
+STU04506,Mohamed Fouad,Data Science,Cairo,Online,No,13,10,16.0,0.0,25.0,1,At risk,Average score below 50%
+STU03139,Hazem Fouad,Business,Giza,Online,No,6,6,16.11,0.0,0.0,0,At risk,Average score below 50%
+STU07371,Mohamed Mahmoud,Business,Alexandria,Hybrid,No,15,15,16.22,0.0,35.71,0,At risk,Average score below 50%
+STU04847,Dina Taha,Data Science,Damietta,Hybrid,Yes,11,10,16.6,10.0,18.18,0,At risk,Average score below 50%
+STU02702,Ali Soliman,Cyber Security,Minya,On-Campus,No,7,6,17.08,0.0,14.29,0,At risk,Average score below 50%
+STU06049,Esraa Salem,Business,Port Said,Online,No,11,10,17.37,0.0,0.0,1,At risk,Average score below 50%
+STU04924,Fatma Abdelrahman,Cyber Security,Dakahlia,Hybrid,No,12,11,17.73,0.0,16.67,0,At risk,Average score below 50%
+STU02837,Ziad Badr,Business,Alexandria,Online,Yes,10,10,18.41,0.0,20.0,0,At risk,Average score below 50%
+STU02994,Mahmoud Ragab,Cyber Security,Giza,Online,No,7,6,18.47,0.0,16.67,1,At risk,Average score below 50%
+STU04259,Farida Gamal,Data Science,Alexandria,Online,Yes,9,7,18.71,14.29,25.0,1,At risk,Average score below 50%
+STU07965,Salma Mahmoud,Business,Damietta,Online,Yes,11,9,18.75,0.0,40.0,1,At risk,Average score below 50%; 40%+ late submissions
+STU05238,Hossam Ibrahim,Cyber Security,Dakahlia,Online,No,11,10,18.75,0.0,18.18,0,At risk,Average score below 50%
+STU03162,Nesma Nasser,Business,Monufia,Online,Yes,11,10,19.54,0.0,9.09,0,At risk,Average score below 50%
+STU02288,Karim Zaki,Cyber Security,Cairo,Online,No,10,9,19.56,0.0,11.11,1,At risk,Average score below 50%
+STU02235,Nada Taha,Data Science,Monufia,Hybrid,No,7,7,19.64,0.0,0.0,0,At risk,Average score below 50%
+STU07625,Omar Ibrahim,Data Science,Giza,Hybrid,No,6,5,19.85,0.0,0.0,0,At risk,Average score below 50%
+STU01098,Mona Mahmoud,Web Development,Qalyubia,On-Campus,No,9,9,20.22,0.0,0.0,0,At risk,Average score below 50%

@@ -1,0 +1,51 @@
+program,position,student_id,full_name,governorate,graded_attempts,avg_score_pct,rank_in_program,dense_rank_in_program
+Business,1,STU04369,Nour Abdelrahman,Qalyubia,6,97.83,1,1
+Business,2,STU03805,Ahmed Lotfy,Cairo,11,97.09,2,2
+Business,3,STU00885,Hany Amin,Giza,14,96.39,3,3
+Business,4,STU00230,Seif Fouad,Luxor,8,96.38,4,4
+Business,5,STU05115,Menna Soliman,Damietta,7,96.29,5,5
+Business,6,STU00208,Mostafa Zaki,Cairo,9,96.2,6,6
+Business,7,STU05994,Sara Badr,Alexandria,12,96.15,7,7
+Business,8,STU02891,Ayman Mostafa,Cairo,7,96.07,8,8
+Business,9,STU02566,Jana Ibrahim,Sharqia,9,95.83,9,9
+Business,10,STU00250,Yasmin Ashraf,Alexandria,13,95.77,10,10
+Cyber Security,1,STU07702,Laila Soliman,Giza,7,98.93,1,1
+Cyber Security,2,STU07197,Hana Mahmoud,Giza,7,97.5,2,2
+Cyber Security,3,STU04137,Tarek Helmy,Cairo,9,97.07,3,3
+Cyber Security,4,STU04843,Omar Ashraf,Alexandria,8,96.25,4,4
+Cyber Security,5,STU02599,Ahmed Ragab,Giza,12,96.07,5,5
+Cyber Security,6,STU07604,Habiba Said,Cairo,13,96.06,6,6
+Cyber Security,7,STU03055,Ziad Ragab,Beheira,12,96.04,7,7
+Cyber Security,8,STU04044,Rana Amin,Cairo,6,95.63,8,8
+Cyber Security,9,STU00895,Hassan Badr,Sharqia,7,95.36,9,9
+Cyber Security,10,STU05085,Yahia Mostafa,Gharbia,7,95.36,9,9
+Data Science,1,STU01125,Marwa Fouad,Ismailia,6,99.83,1,1
+Data Science,2,STU07189,Bassem Zaki,Gharbia,7,98.93,2,2
+Data Science,3,STU05785,Amr Badr,Beheira,6,98.33,3,3
+Data Science,4,STU04926,Ziad Mansour,Dakahlia,6,97.5,4,4
+Data Science,5,STU04591,Adham Said,Cairo,11,97.09,5,5
+Data Science,6,STU06183,Rania Nasser,Cairo,14,97.07,6,6
+Data Science,7,STU03675,Marwan Zaki,Cairo,6,96.83,7,7
+Data Science,8,STU02787,Hana Fouad,Aswan,12,96.7,8,8
+Data Science,9,STU07538,Tarek Taha,Cairo,11,96.58,9,9
+Data Science,10,STU04361,Rania Said,Qalyubia,10,96.33,10,10
+Engineering Prep,1,STU08747,Esraa Hegazy,Gharbia,8,97.19,1,1
+Engineering Prep,2,STU05012,Ahmed Badr,Dakahlia,10,97.0,2,2
+Engineering Prep,3,STU01302,Hazem Lotfy,Assiut,6,96.67,3,3
+Engineering Prep,4,STU01355,Mona Nasser,Cairo,6,96.67,3,3
+Engineering Prep,5,STU02306,Khaled Mostafa,Qalyubia,6,96.67,3,3
+Engineering Prep,6,STU05896,Aya Hegazy,Dakahlia,11,96.59,6,4
+Engineering Prep,7,STU05549,Khaled Badr,Alexandria,7,96.43,7,5
+Engineering Prep,8,STU01071,Malak Salem,Cairo,7,96.0,8,6
+Engineering Prep,9,STU02656,Esraa Ashraf,Giza,10,95.73,9,7
+Engineering Prep,10,STU02709,Ahmed Ali,Qalyubia,12,95.71,10,8
+Web Development,1,STU00879,Malak Abdallah,Damietta,9,98.47,1,1
+Web Development,2,STU05329,Sara Fathy,Alexandria,6,98.0,2,2
+Web Development,3,STU03633,Doaa Soliman,Port Said,8,97.5,3,3
+Web Development,4,STU06842,Nada Zaki,Sharqia,7,97.2,4,4
+Web Development,5,STU08033,Yasmin Soliman,Alexandria,9,97.13,5,5
+Web Development,6,STU07429,Youssef Fouad,Ismailia,13,96.46,6,6
+Web Development,7,STU02123,Islam Morsy,Alexandria,7,96.43,7,7
+Web Development,8,STU07138,Hossam Taha,Qalyubia,7,96.07,8,8
+Web Development,9,STU04614,Ziad Farouk,Sharqia,10,96.0,9,9
+Web Development,10,STU08993,Jana Fouad,Monufia,11,95.98,10,10

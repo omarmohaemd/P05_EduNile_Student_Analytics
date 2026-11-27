@@ -1,0 +1,4 @@
+level,avg_score_pct,pass_rate_pct,late_submission_rate_pct,missing_rate_pct,avg_lead_time_hours
+Beginner,68.15,83.39,14.02,5.06,19.77
+Intermediate,68.3,83.76,13.66,4.9,20.17
+Advanced,68.05,83.43,14.09,4.8,19.53

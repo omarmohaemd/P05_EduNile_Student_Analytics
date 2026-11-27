@@ -1,0 +1,331 @@
+{
+ "kpi": {
+  "avg_score_pct": 68.17,
+  "pass_rate_pct": 83.53,
+  "late_submission_rate_pct": 13.93,
+  "missing_rate_pct": 4.92,
+  "at_risk_rate_pct": 18.17,
+  "avg_lead_time_hours": 19.82
+ },
+ "bq01": {
+  "students_in_dimension": 9000.0,
+  "active_students": 9000.0,
+  "courses": 60.0,
+  "courses_with_attempts": 60.0,
+  "total_attempts": 97104.0,
+  "graded_attempts": 84843.0,
+  "overall_avg_score_pct": 68.17
+ },
+ "programmes": [
+  {
+   "program": "Data Science",
+   "avg_score_pct": 68.57,
+   "pass_rate_pct": 83.88,
+   "late_submission_rate_pct": 14.12,
+   "missing_rate_pct": 4.92,
+   "at_risk_rate_pct": 17.9,
+   "avg_lead_time_hours": 19.84
+  },
+  {
+   "program": "Engineering Prep",
+   "avg_score_pct": 68.29,
+   "pass_rate_pct": 83.78,
+   "late_submission_rate_pct": 14.42,
+   "missing_rate_pct": 4.69,
+   "at_risk_rate_pct": 18.3,
+   "avg_lead_time_hours": 19.15
+  },
+  {
+   "program": "Cyber Security",
+   "avg_score_pct": 68.19,
+   "pass_rate_pct": 83.93,
+   "late_submission_rate_pct": 13.98,
+   "missing_rate_pct": 4.86,
+   "at_risk_rate_pct": 18.85,
+   "avg_lead_time_hours": 20.16
+  },
+  {
+   "program": "Business",
+   "avg_score_pct": 67.99,
+   "pass_rate_pct": 83.2,
+   "late_submission_rate_pct": 13.64,
+   "missing_rate_pct": 4.99,
+   "at_risk_rate_pct": 18.31,
+   "avg_lead_time_hours": 19.9
+  },
+  {
+   "program": "Web Development",
+   "avg_score_pct": 67.76,
+   "pass_rate_pct": 82.99,
+   "late_submission_rate_pct": 13.64,
+   "missing_rate_pct": 5.03,
+   "at_risk_rate_pct": 17.88,
+   "avg_lead_time_hours": 19.86
+  }
+ ],
+ "late": [
+  {
+   "submission_timing": "On time",
+   "graded_attempts": 72521,
+   "avg_score_pct": 69.21,
+   "pass_rate_pct": 84.85,
+   "diff_vs_on_time_pp": 0.0
+  },
+  {
+   "submission_timing": "Late",
+   "graded_attempts": 11666,
+   "avg_score_pct": 61.71,
+   "pass_rate_pct": 75.28,
+   "diff_vs_on_time_pp": -7.49
+  }
+ ],
+ "hours": [
+  {
+   "hour_of_day": 0,
+   "submissions": 2902
+  },
+  {
+   "hour_of_day": 1,
+   "submissions": 1860
+  },
+  {
+   "hour_of_day": 2,
+   "submissions": 968
+  },
+  {
+   "hour_of_day": 3,
+   "submissions": 467
+  },
+  {
+   "hour_of_day": 4,
+   "submissions": 303
+  },
+  {
+   "hour_of_day": 5,
+   "submissions": 268
+  },
+  {
+   "hour_of_day": 6,
+   "submissions": 489
+  },
+  {
+   "hour_of_day": 7,
+   "submissions": 975
+  },
+  {
+   "hour_of_day": 8,
+   "submissions": 1887
+  },
+  {
+   "hour_of_day": 9,
+   "submissions": 2900
+  },
+  {
+   "hour_of_day": 10,
+   "submissions": 3864
+  },
+  {
+   "hour_of_day": 11,
+   "submissions": 3912
+  },
+  {
+   "hour_of_day": 12,
+   "submissions": 3936
+  },
+  {
+   "hour_of_day": 13,
+   "submissions": 3897
+  },
+  {
+   "hour_of_day": 14,
+   "submissions": 3923
+  },
+  {
+   "hour_of_day": 15,
+   "submissions": 4936
+  },
+  {
+   "hour_of_day": 16,
+   "submissions": 4911
+  },
+  {
+   "hour_of_day": 17,
+   "submissions": 4928
+  },
+  {
+   "hour_of_day": 18,
+   "submissions": 5832
+  },
+  {
+   "hour_of_day": 19,
+   "submissions": 6708
+  },
+  {
+   "hour_of_day": 20,
+   "submissions": 7799
+  },
+  {
+   "hour_of_day": 21,
+   "submissions": 8519
+  },
+  {
+   "hour_of_day": 22,
+   "submissions": 8690
+  },
+  {
+   "hour_of_day": 23,
+   "submissions": 6750
+  }
+ ],
+ "risk_by_program": {
+  "Data Science": 468,
+  "Web Development": 396,
+  "Business": 315,
+  "Cyber Security": 260,
+  "Engineering Prep": 196
+ },
+ "risk_total": 1635,
+ "reasons": {
+  "low_only": 1229,
+  "late_only": 210,
+  "missing_only": 129,
+  "multi": 67
+ },
+ "trend": {
+  "Stable": 4285,
+  "Improving": 2329,
+  "Declining": 2262
+ },
+ "rows": {
+  "assessment_attempts": {
+   "rows_before": 100000,
+   "rows_clean": 97104,
+   "rows_rejected": 2896,
+   "reconciles": true
+  },
+  "students": {
+   "rows_before": 9090,
+   "rows_clean": 9000,
+   "rows_rejected": 90,
+   "reconciles": true
+  },
+  "courses": {
+   "rows_before": 60,
+   "rows_clean": 60,
+   "rows_rejected": 0,
+   "reconciles": true
+  }
+ },
+ "rejected": {
+  "duplicate_attempt_id (exact copy)": 1200,
+  "orphan_course_id (course does not exist)": 413,
+  "score_above_max_score": 398,
+  "score_is_text_placeholder (absent/N/A/-/pending)": 338,
+  "duplicate_attempt_id (case/format variant)": 300,
+  "score_negative": 246,
+  "orphan_course_id (course does not exist); score_above_max_score": 1
+ },
+ "dq": [
+  [
+   "Assessment type spelled 32 ways",
+   5719
+  ],
+  [
+   "Submission date in 5 formats",
+   6618
+  ],
+  [
+   "Submission time in 3 formats",
+   5735
+  ],
+  [
+   "Missing max_score (recovered by rule)",
+   1019
+  ],
+  [
+   "Duplicate attempts removed",
+   1500
+  ],
+  [
+   "Impossible scores (negative / above max)",
+   645
+  ],
+  [
+   "Text in score field",
+   338
+  ],
+  [
+   "Orphan course keys",
+   414
+  ],
+  [
+   "Impossible time spent (set to NULL)",
+   333
+  ],
+  [
+   "Submitted without date-time (kept, flagged)",
+   713
+  ]
+ ],
+ "insights": [
+  "Lateness is the only strong performance driver: late submissions average 61.7% vs 69.2% on time (7.5 points lower, p < 0.001) and pass 75% vs 85% of the time; submitting 0-24 h early (69.3%) or more than 24 h early (69.2%) makes no difference, so the penalty is about missing the deadline, not about starting early.",
+  "13.9% of 91,624 submissions are late and 4.9% of attempts are missing, and these rates are flat across programmes (13.6-14.4% late), assessment types and devices - the problem sits with individual students, not with a programme, course type or device.",
+  "1,635 students (18.2% of 9,000) meet the at-risk rule: 1,229 only by average score below 50%, 210 only by 40%+ late submissions, 129 only by 3+ missing assessments and just 67 by two or more reasons - the three reasons identify almost different students, so all three are needed.",
+  "Programmes and courses are nearly identical in outcomes: programme average score ranges only 67.8-68.6%, the 10 'hardest' courses still pass 81.6-82.4% of attempts, and instructor averages span 67.2-69.4% - there is no outlier course or instructor to fix.",
+  "Students work late in the evening: 48% of submissions happen between 18:00 and 23:59 (peak 22:00, 8,690 submissions), and the hourly pattern of students above and below the 50% average differs by at most 0.5 percentage points in any hour - submission hour does not separate strong from weak students.",
+  "Time on task does not predict results (Spearman rho = 0.004, p = 0.24) and study mode or scholarship change the average by less than one point (On-Campus 67.5% vs Online 68.4%, scholarship 67.7% vs no scholarship 68.3%) - statistically detectable with this many rows, but too small to justify different treatment.",
+  "2,262 students (25%) dropped 5+ points between the first and second half of their attempts while 2,329 improved: a falling trend can warn about a student before the average goes below 50%.",
+  "Data quality was a real cost: 2,896 of 100,000 fact rows (2.9%) had to be rejected, 5,719 assessment names were mis-spelled, and 713 submitted attempts have no usable submission date-time."
+ ],
+ "recs": [
+  [
+   "Student Success Office",
+   "Start the weekly intervention list from `vw_student_summary`: contact first the 67 students flagged for two or more reasons, then the 339 students flagged only by lateness or missing work (a behaviour problem that tutoring can fix), then the 1,229 low-average students for academic support; add the 2,262 'Declining' students as a watch-list."
+  ],
+  [
+   "Instructors and Programme Directors",
+   "Send deadline reminders at 12:00 and 18:00 on the due day (before the 22:00 submission peak) and grant one 24-hour grace request per term, because late work costs 7.5 points and pass chances drop from 85% to 75%; halving the 13.9% late rate is the largest single lever visible in the data."
+  ],
+  [
+   "LMS Administration (data owner)",
+   "Enforce validation at the source: dropdown lists for assessment type, device, programme and governorate; a numeric-only score field with a separate 'absent' status; foreign-key checks on course and student; mandatory submission date-time when status is Submitted/Graded. This would have prevented 2,896 rejected rows and 5,719 corrections."
+  ],
+  [
+   "Academic Dean",
+   "Adopt the six KPIs (average score 68.2%, pass rate 83.5%, late rate 13.9%, missing rate 4.9%, at-risk rate 18.2%, lead time 19.8 h) as a monthly dashboard and set targets for the at-risk and late rates; focus resources on students, not on programmes, since programmes differ by under one point."
+  ]
+ ],
+ "limits": [
+  "The data is synthetic and almost uniform across programmes, courses and instructors; real LMS data usually shows larger differences, so insights about 'no difference' should be re-tested on real data.",
+  "All relationships are associations (for example late submission and low score); the data cannot prove that lateness causes lower scores.",
+  "2,896 fact rows were rejected; scores above the maximum, negative scores and text scores cannot be recovered, so the affected students' averages are based on their remaining attempts.",
+  "713 submitted attempts have no submission date-time, so the late rate and lead time exclude them; blank devices (1,472) and invalid time spent (81 + 252) were set to NULL, not imputed.",
+  "The at-risk rule follows the BRD exactly; students with very few attempts (some have only 2-4) can be flagged by one bad score or one late submission, so a minimum-attempts condition would make the list more stable.",
+  "There is no drop-out, attendance or final-outcome field, so the at-risk rule cannot be validated against real drop-out; the date formats DD/MM/YYYY (slash) and MM-DD-YYYY (dash) were inferred from the data, not documented by the source."
+ ],
+ "fix": [
+  "Standardise assessment_type, device, programme, governorate and scholarship with controlled lists (dropdowns).",
+  "Store score as a numeric field only; record 'absent' or 'pending' in status, not in the score.",
+  "Use one date/time format (ISO 8601) in all exports and store the submission date and time in one column.",
+  "Enforce unique attempt_id and foreign keys to course and student; stop student keys with spaces/dashes.",
+  "Validate time_spent_min (0 < value <= 2,880) and never use 9999 as a placeholder.",
+  "Always record the submission date-time when an attempt is Submitted or Graded."
+ ],
+ "figures": {
+  "late_gap": 7.494649567751836,
+  "pass_late": 75.27858734784844,
+  "pass_on": 84.8540422774093,
+  "late_rate": 13.925390727320352,
+  "at_risk": 1635,
+  "students": 9000,
+  "multi": 67,
+  "only_low": 1229,
+  "only_late": 210,
+  "only_missing": 129,
+  "declining": 2262,
+  "improving": 2329,
+  "peak_hour": 22,
+  "evening_share": 48.34759451672051,
+  "rows_rejected": 2896
+ }
+}

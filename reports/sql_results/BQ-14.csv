@@ -1,0 +1,1636 @@
+student_id,full_name,program,governorate,attempts,avg_score_pct,missing_count,late_pct,reasons_count,risk_reasons
+STU01475,Marwan Fouad,Web Development,Cairo,12,39.01,3,50.0,3,Average score below 50%; 3+ missing assessments; 40%+ late submissions
+STU06188,Seif Morsy,Engineering Prep,Cairo,3,8.75,0,50.0,2,Average score below 50%; 40%+ late submissions
+STU07965,Salma Mahmoud,Business,Damietta,11,18.75,1,40.0,2,Average score below 50%; 40%+ late submissions
+STU01916,Yahia Soliman,Business,Sohag,14,21.46,3,18.18,2,Average score below 50%; 3+ missing assessments
+STU08817,Aya Ragab,Web Development,Cairo,5,22.83,0,60.0,2,Average score below 50%; 40%+ late submissions
+STU07081,Ramy Farouk,Web Development,Cairo,8,26.79,1,42.86,2,Average score below 50%; 40%+ late submissions
+STU05600,Laila Mahmoud,Data Science,Minya,12,26.83,1,45.45,2,Average score below 50%; 40%+ late submissions
+STU08107,Fatma Said,Business,Sharqia,9,27.22,0,44.44,2,Average score below 50%; 40%+ late submissions
+STU07838,Adham Ragab,Data Science,Cairo,11,29.05,3,37.5,2,Average score below 50%; 3+ missing assessments
+STU06347,Marwan Morsy,Business,Dakahlia,13,29.78,3,20.0,2,Average score below 50%; 3+ missing assessments
+STU07108,Aya Hegazy,Web Development,Sohag,4,31.5,0,50.0,2,Average score below 50%; 40%+ late submissions
+STU01299,Rania Gamal,Data Science,Qalyubia,15,31.82,3,25.0,2,Average score below 50%; 3+ missing assessments
+STU00721,Shaimaa Mostafa,Data Science,Cairo,12,32.26,3,11.11,2,Average score below 50%; 3+ missing assessments
+STU00175,Adham Saied,Engineering Prep,Alexandria,7,33.39,0,42.86,2,Average score below 50%; 40%+ late submissions
+STU08901,Ahmed Abdelrahman,Data Science,Giza,12,33.84,4,0.0,2,Average score below 50%; 3+ missing assessments
+STU07536,Ahmed Mostafa,Engineering Prep,Luxor,5,34.67,0,40.0,2,Average score below 50%; 40%+ late submissions
+STU07981,Karim Hamdy,Data Science,Alexandria,5,34.83,0,40.0,2,Average score below 50%; 40%+ late submissions
+STU06604,Nesma Hamdy,Business,Dakahlia,8,35.21,0,50.0,2,Average score below 50%; 40%+ late submissions
+STU03902,Youssef Ashraf,Cyber Security,Giza,6,35.25,0,50.0,2,Average score below 50%; 40%+ late submissions
+STU00481,Heba Fathy,Data Science,Qena,11,36.63,0,40.0,2,Average score below 50%; 40%+ late submissions
+STU01353,Samy Shawky,Engineering Prep,Gharbia,6,36.88,2,50.0,2,Average score below 50%; 40%+ late submissions
+STU08692,Hana Ashraf,Business,Alexandria,9,37.92,2,66.67,2,Average score below 50%; 40%+ late submissions
+STU03563,Dina Fouad,Data Science,Qalyubia,12,38.01,1,45.45,2,Average score below 50%; 40%+ late submissions
+STU04135,Ibrahim Fathy,Cyber Security,Monufia,4,38.13,0,50.0,2,Average score below 50%; 40%+ late submissions
+STU03560,Malak Hamdy,Data Science,Dakahlia,7,38.33,1,66.67,2,Average score below 50%; 40%+ late submissions
+STU03157,Hazem Mansour,Web Development,Dakahlia,12,38.41,1,45.45,2,Average score below 50%; 40%+ late submissions
+STU04118,Nada Shawky,Data Science,Monufia,6,40.7,1,40.0,2,Average score below 50%; 40%+ late submissions
+STU05330,Mariam Ali,Business,Cairo,13,40.72,3,0.0,2,Average score below 50%; 3+ missing assessments
+STU01374,Seif Ragab,Cyber Security,Alexandria,12,40.83,1,45.45,2,Average score below 50%; 40%+ late submissions
+STU03389,Sherif Shawky,Data Science,Cairo,7,40.88,2,40.0,2,Average score below 50%; 40%+ late submissions
+STU07152,Bassem Gamal,Engineering Prep,Giza,8,41.0,1,42.86,2,Average score below 50%; 40%+ late submissions
+STU06563,Karim Badr,Business,Sohag,9,41.56,0,44.44,2,Average score below 50%; 40%+ late submissions
+STU07483,Hazem Hassan,Engineering Prep,Ismailia,11,41.79,2,55.56,2,Average score below 50%; 40%+ late submissions
+STU03130,Hagar Morsy,Web Development,Cairo,23,41.81,3,0.0,2,Average score below 50%; 3+ missing assessments
+STU07646,Yasmin Farouk,Business,Sharqia,15,42.87,2,46.15,2,Average score below 50%; 40%+ late submissions
+STU07110,Farida Kamal,Web Development,Alexandria,8,42.92,1,42.86,2,Average score below 50%; 40%+ late submissions
+STU05296,Omar Hamdy,Data Science,Aswan,9,43.1,0,44.44,2,Average score below 50%; 40%+ late submissions
+STU00388,Ziad Hegazy,Data Science,Luxor,12,43.11,3,0.0,2,Average score below 50%; 3+ missing assessments
+STU07185,Reem Salem,Cyber Security,Cairo,14,43.25,3,18.18,2,Average score below 50%; 3+ missing assessments
+STU05553,Laila Lotfy,Web Development,Giza,12,43.33,1,45.45,2,Average score below 50%; 40%+ late submissions
+STU00193,Youssef Soliman,Web Development,Cairo,10,44.17,3,14.29,2,Average score below 50%; 3+ missing assessments
+STU07686,Samy Mostafa,Engineering Prep,Cairo,10,44.17,0,40.0,2,Average score below 50%; 40%+ late submissions
+STU00882,Mohamed Hassan,Web Development,Cairo,10,45.59,0,40.0,2,Average score below 50%; 40%+ late submissions
+STU08323,Rana Abdelrahman,Web Development,Alexandria,4,45.83,0,50.0,2,Average score below 50%; 40%+ late submissions
+STU07628,Ali Ragab,Engineering Prep,Suez,7,45.89,0,42.86,2,Average score below 50%; 40%+ late submissions
+STU02458,Amira Saied,Business,Monufia,11,45.92,3,12.5,2,Average score below 50%; 3+ missing assessments
+STU00545,Omar Mostafa,Web Development,Dakahlia,6,46.25,2,50.0,2,Average score below 50%; 40%+ late submissions
+STU01659,Farida Hegazy,Web Development,Assiut,5,47.0,0,40.0,2,Average score below 50%; 40%+ late submissions
+STU00194,Ayman Hamdy,Web Development,Cairo,7,47.02,0,42.86,2,Average score below 50%; 40%+ late submissions
+STU00303,Esraa Mahmoud,Data Science,Monufia,12,47.19,3,11.11,2,Average score below 50%; 3+ missing assessments
+STU00262,Marwa Ragab,Data Science,Cairo,13,47.33,3,10.0,2,Average score below 50%; 3+ missing assessments
+STU00167,Sara Shawky,Web Development,Gharbia,4,47.36,1,66.67,2,Average score below 50%; 40%+ late submissions
+STU00662,Rana Ashraf,Data Science,Monufia,12,47.55,3,11.11,2,Average score below 50%; 3+ missing assessments
+STU02120,Amira Kamal,Cyber Security,Minya,10,47.76,0,40.0,2,Average score below 50%; 40%+ late submissions
+STU02208,Adham Lotfy,Cyber Security,Port Said,10,47.78,4,16.67,2,Average score below 50%; 3+ missing assessments
+STU01440,Hany Amin,Business,Dakahlia,14,47.97,3,9.09,2,Average score below 50%; 3+ missing assessments
+STU03780,Nour Lotfy,Web Development,Giza,10,48.12,0,40.0,2,Average score below 50%; 40%+ late submissions
+STU03118,Sara Said,Web Development,Cairo,12,48.47,3,22.22,2,Average score below 50%; 3+ missing assessments
+STU05592,Mariam Ashraf,Web Development,Qalyubia,11,48.85,3,12.5,2,Average score below 50%; 3+ missing assessments
+STU01686,Hany Helmy,Engineering Prep,Assiut,5,49.0,0,60.0,2,Average score below 50%; 40%+ late submissions
+STU03196,Dina Farouk,Data Science,Cairo,11,49.2,1,40.0,2,Average score below 50%; 40%+ late submissions
+STU03881,Reem Abdelrahman,Cyber Security,Monufia,9,49.3,2,42.86,2,Average score below 50%; 40%+ late submissions
+STU01651,Rana Lotfy,Cyber Security,Alexandria,15,49.52,0,40.0,2,Average score below 50%; 40%+ late submissions
+STU05203,Yahia Ashraf,Business,Suez,8,49.65,0,50.0,2,Average score below 50%; 40%+ late submissions
+STU04291,Habiba Badr,Business,Gharbia,12,49.95,3,22.22,2,Average score below 50%; 3+ missing assessments
+STU03218,Marwa Amin,Business,Qena,13,75.31,3,40.0,2,3+ missing assessments; 40%+ late submissions
+STU03131,Laila Nasser,Web Development,Cairo,8,80.42,3,60.0,2,3+ missing assessments; 40%+ late submissions
+STU08814,Seif Hassan,Cyber Security,Cairo,7,12.92,0,0.0,1,Average score below 50%
+STU07405,Islam Mahmoud,Business,Cairo,11,15.36,2,33.33,1,Average score below 50%
+STU04506,Mohamed Fouad,Data Science,Cairo,13,16.0,1,25.0,1,Average score below 50%
+STU03139,Hazem Fouad,Business,Giza,6,16.11,0,0.0,1,Average score below 50%
+STU07371,Mohamed Mahmoud,Business,Alexandria,15,16.22,0,35.71,1,Average score below 50%
+STU04847,Dina Taha,Data Science,Damietta,11,16.6,0,18.18,1,Average score below 50%
+STU02702,Ali Soliman,Cyber Security,Minya,7,17.08,0,14.29,1,Average score below 50%
+STU06049,Esraa Salem,Business,Port Said,11,17.37,1,0.0,1,Average score below 50%
+STU04924,Fatma Abdelrahman,Cyber Security,Dakahlia,12,17.73,0,16.67,1,Average score below 50%
+STU02837,Ziad Badr,Business,Alexandria,10,18.41,0,20.0,1,Average score below 50%
+STU02994,Mahmoud Ragab,Cyber Security,Giza,7,18.47,1,16.67,1,Average score below 50%
+STU04259,Farida Gamal,Data Science,Alexandria,9,18.71,1,25.0,1,Average score below 50%
+STU05238,Hossam Ibrahim,Cyber Security,Dakahlia,11,18.75,0,18.18,1,Average score below 50%
+STU03162,Nesma Nasser,Business,Monufia,11,19.54,0,9.09,1,Average score below 50%
+STU02288,Karim Zaki,Cyber Security,Cairo,10,19.56,1,11.11,1,Average score below 50%
+STU02235,Nada Taha,Data Science,Monufia,7,19.64,0,0.0,1,Average score below 50%
+STU07625,Omar Ibrahim,Data Science,Giza,6,19.85,0,0.0,1,Average score below 50%
+STU01098,Mona Mahmoud,Web Development,Qalyubia,9,20.22,0,0.0,1,Average score below 50%
+STU05662,Ahmed Soliman,Engineering Prep,Qalyubia,17,20.63,0,17.65,1,Average score below 50%
+STU01176,Amr Mahmoud,Data Science,Cairo,7,20.67,2,20.0,1,Average score below 50%
+STU05506,Aya Soliman,Engineering Prep,Cairo,10,20.69,0,0.0,1,Average score below 50%
+STU08864,Seif Abdallah,Business,Gharbia,6,21.0,0,0.0,1,Average score below 50%
+STU01831,Mostafa Farouk,Cyber Security,Aswan,11,21.08,1,0.0,1,Average score below 50%
+STU06471,Khaled Salem,Data Science,Cairo,13,21.32,2,9.09,1,Average score below 50%
+STU01795,Khaled Hassan,Data Science,Beheira,9,21.43,1,12.5,1,Average score below 50%
+STU00329,Yasmin Saied,Business,Qalyubia,17,21.67,1,6.25,1,Average score below 50%
+STU05121,Ahmed Ragab,Business,Giza,12,21.67,0,25.0,1,Average score below 50%
+STU03637,Hazem Kamal,Data Science,Port Said,13,21.85,0,7.69,1,Average score below 50%
+STU04346,Hassan Shawky,Business,Suez,9,21.85,0,11.11,1,Average score below 50%
+STU02444,Aya Salem,Data Science,Alexandria,10,21.91,0,10.0,1,Average score below 50%
+STU03052,Mona Mostafa,Data Science,Aswan,13,21.92,1,8.33,1,Average score below 50%
+STU05740,Aya Nasser,Data Science,Gharbia,10,22.17,0,10.0,1,Average score below 50%
+STU06429,Aya Kamal,Business,Sohag,10,22.22,0,10.0,1,Average score below 50%
+STU04110,Fady Nasser,Engineering Prep,Gharbia,11,22.36,2,22.22,1,Average score below 50%
+STU05018,Walid Ali,Business,Giza,10,22.37,1,22.22,1,Average score below 50%
+STU06597,Sherif Abdallah,Data Science,Qalyubia,8,22.5,0,12.5,1,Average score below 50%
+STU06865,Heba Abdelrahman,Business,Cairo,10,22.5,1,22.22,1,Average score below 50%
+STU08096,Fady Said,Cyber Security,Cairo,12,22.5,0,25.0,1,Average score below 50%
+STU08883,Heba Ragab,Web Development,Dakahlia,14,22.65,1,23.08,1,Average score below 50%
+STU01525,Ali Fathy,Data Science,Cairo,15,22.68,0,0.0,1,Average score below 50%
+STU06129,Esraa Soliman,Cyber Security,Dakahlia,15,22.81,1,14.29,1,Average score below 50%
+STU05976,Hany Morsy,Web Development,Aswan,14,22.87,0,23.08,1,Average score below 50%
+STU05852,Adham Ali,Web Development,Sharqia,10,22.92,1,0.0,1,Average score below 50%
+STU01403,Yasmin Zaki,Cyber Security,Luxor,13,22.95,0,7.69,1,Average score below 50%
+STU07117,Mahmoud Saied,Web Development,Alexandria,9,23.03,2,14.29,1,Average score below 50%
+STU06106,Omar Mansour,Business,Alexandria,7,23.04,0,0.0,1,Average score below 50%
+STU01724,Nour Mansour,Web Development,Beheira,9,23.06,0,22.22,1,Average score below 50%
+STU02769,Seif Ragab,Data Science,Giza,13,23.08,1,16.67,1,Average score below 50%
+STU04261,Shaimaa Mostafa,Engineering Prep,Cairo,11,23.32,0,18.18,1,Average score below 50%
+STU00838,Hassan Mahmoud,Data Science,Assiut,12,23.43,0,16.67,1,Average score below 50%
+STU05990,Sherif Ashraf,Web Development,Beheira,9,23.56,0,0.0,1,Average score below 50%
+STU01298,Jana Ragab,Web Development,Faiyum,8,23.8,1,14.29,1,Average score below 50%
+STU08176,Doaa Ibrahim,Cyber Security,Alexandria,9,23.81,0,33.33,1,Average score below 50%
+STU00450,Fatma Said,Data Science,Cairo,14,23.85,1,30.77,1,Average score below 50%
+STU01193,Adham Zaki,Data Science,Giza,13,23.96,0,0.0,1,Average score below 50%
+STU05470,Ramy Helmy,Data Science,Minya,8,24.17,0,0.0,1,Average score below 50%
+STU08939,Hany Fathy,Cyber Security,Giza,17,24.33,0,0.0,1,Average score below 50%
+STU00632,Hassan Badr,Web Development,Dakahlia,17,24.36,1,0.0,1,Average score below 50%
+STU04952,Yasmin Farouk,Web Development,Sohag,12,24.54,0,25.0,1,Average score below 50%
+STU02121,Ahmed Zaki,Web Development,Alexandria,24,24.57,0,8.33,1,Average score below 50%
+STU01175,Ayman Abdallah,Data Science,Giza,9,24.58,1,0.0,1,Average score below 50%
+STU03058,Shaimaa Said,Cyber Security,Giza,6,24.58,0,0.0,1,Average score below 50%
+STU02330,Menna Mansour,Web Development,Cairo,14,24.61,0,7.14,1,Average score below 50%
+STU00195,Esraa Gamal,Web Development,Cairo,13,24.63,0,15.38,1,Average score below 50%
+STU08679,Nada Saied,Engineering Prep,Gharbia,17,24.8,0,35.29,1,Average score below 50%
+STU07880,Tarek Nasser,Web Development,Port Said,12,24.81,0,8.33,1,Average score below 50%
+STU08343,Sherif Mahmoud,Data Science,Beheira,7,24.9,0,14.29,1,Average score below 50%
+STU03128,Doaa Amin,Web Development,Luxor,8,25.0,1,14.29,1,Average score below 50%
+STU08196,Menna Salem,Cyber Security,Giza,7,25.33,1,16.67,1,Average score below 50%
+STU02240,Fady Taha,Business,Qalyubia,13,25.35,1,16.67,1,Average score below 50%
+STU02390,Dina Shawky,Business,Alexandria,8,25.36,0,25.0,1,Average score below 50%
+STU03685,Farida Hamdy,Cyber Security,Cairo,8,25.5,0,12.5,1,Average score below 50%
+STU02895,Khaled Hamdy,Business,Alexandria,11,25.56,0,18.18,1,Average score below 50%
+STU03753,Hassan Badr,Data Science,Alexandria,9,25.6,2,0.0,1,Average score below 50%
+STU08668,Ahmed Soliman,Web Development,Giza,14,25.79,0,14.29,1,Average score below 50%
+STU03814,Asmaa Salem,Cyber Security,Ismailia,10,25.83,1,11.11,1,Average score below 50%
+STU01421,Mona Abdallah,Business,Cairo,9,25.94,0,11.11,1,Average score below 50%
+STU08072,Dina Zaki,Business,Beheira,13,26.01,0,7.69,1,Average score below 50%
+STU08460,Islam Farouk,Web Development,Alexandria,7,26.07,0,14.29,1,Average score below 50%
+STU06141,Islam Badr,Data Science,Alexandria,7,26.08,1,16.67,1,Average score below 50%
+STU08932,Farida Ibrahim,Data Science,Giza,9,26.08,1,25.0,1,Average score below 50%
+STU01839,Mona Soliman,Data Science,Sharqia,9,26.16,0,33.33,1,Average score below 50%
+STU04087,Nour Ibrahim,Data Science,Gharbia,14,26.18,1,30.77,1,Average score below 50%
+STU02182,Yasmin Said,Web Development,Suez,7,26.33,0,14.29,1,Average score below 50%
+STU07859,Shaimaa Lotfy,Cyber Security,Beheira,8,26.39,1,14.29,1,Average score below 50%
+STU06461,Islam Badr,Web Development,Beheira,16,26.45,0,25.0,1,Average score below 50%
+STU08861,Asmaa Ibrahim,Cyber Security,Giza,13,26.48,2,18.18,1,Average score below 50%
+STU01581,Ibrahim Amin,Data Science,Aswan,6,26.5,0,16.67,1,Average score below 50%
+STU03673,Reem Nasser,Web Development,Aswan,4,26.5,0,0.0,1,Average score below 50%
+STU06808,Samy Taha,Data Science,Qalyubia,11,26.53,0,0.0,1,Average score below 50%
+STU01711,Youssef Mahmoud,Business,Port Said,9,26.56,1,25.0,1,Average score below 50%
+STU01766,Fatma Kamal,Web Development,Port Said,12,26.69,0,0.0,1,Average score below 50%
+STU03427,Islam Ali,Web Development,Cairo,11,26.71,2,11.11,1,Average score below 50%
+STU04367,Youssef Ali,Data Science,Assiut,13,26.74,0,7.69,1,Average score below 50%
+STU03548,Sara Gamal,Web Development,Qalyubia,17,26.86,2,33.33,1,Average score below 50%
+STU02860,Reem Nasser,Cyber Security,Giza,11,26.96,1,10.0,1,Average score below 50%
+STU07959,Marwan Ibrahim,Cyber Security,Assiut,10,27.0,0,20.0,1,Average score below 50%
+STU02667,Habiba Hegazy,Web Development,Qalyubia,6,27.08,0,33.33,1,Average score below 50%
+STU08347,Hassan Morsy,Web Development,Alexandria,8,27.38,0,25.0,1,Average score below 50%
+STU07156,Aya Ali,Business,Giza,8,27.5,0,0.0,1,Average score below 50%
+STU02031,Hazem Said,Engineering Prep,Giza,9,27.57,1,12.5,1,Average score below 50%
+STU03409,Mohamed Lotfy,Web Development,Alexandria,17,27.66,1,18.75,1,Average score below 50%
+STU08054,Nader Fathy,Cyber Security,Cairo,6,27.75,0,0.0,1,Average score below 50%
+STU01650,Hazem Badr,Web Development,Cairo,10,27.78,0,10.0,1,Average score below 50%
+STU01549,Hany Saied,Cyber Security,Gharbia,13,27.81,1,16.67,1,Average score below 50%
+STU02666,Marwa Morsy,Web Development,Qalyubia,13,27.88,0,15.38,1,Average score below 50%
+STU08078,Farida Ragab,Business,Suez,5,27.92,0,20.0,1,Average score below 50%
+STU08431,Samy Farouk,Cyber Security,Port Said,10,27.96,1,22.22,1,Average score below 50%
+STU03817,Habiba Nasser,Web Development,Giza,7,27.98,0,28.57,1,Average score below 50%
+STU02870,Sherif Kamal,Data Science,Ismailia,11,27.99,1,20.0,1,Average score below 50%
+STU07105,Farida Nasser,Cyber Security,Alexandria,11,28.05,0,9.09,1,Average score below 50%
+STU05551,Hossam Said,Business,Qalyubia,13,28.17,1,8.33,1,Average score below 50%
+STU05743,Hossam Fathy,Business,Sharqia,14,28.22,1,7.69,1,Average score below 50%
+STU08409,Ramy Nasser,Engineering Prep,Cairo,13,28.24,0,15.38,1,Average score below 50%
+STU02414,Noha Shawky,Web Development,Aswan,15,28.54,0,13.33,1,Average score below 50%
+STU04519,Fady Fathy,Business,Qalyubia,14,28.63,0,14.29,1,Average score below 50%
+STU02734,Amr Mahmoud,Data Science,Giza,14,28.64,1,23.08,1,Average score below 50%
+STU03535,Hazem Shawky,Data Science,Sharqia,12,28.73,0,16.67,1,Average score below 50%
+STU00274,Esraa Lotfy,Data Science,Alexandria,16,28.79,0,18.75,1,Average score below 50%
+STU00158,Yahia Zaki,Data Science,Qena,15,28.83,1,14.29,1,Average score below 50%
+STU01969,Mahmoud Said,Business,Giza,14,28.85,1,15.38,1,Average score below 50%
+STU05584,Noha Farouk,Business,Port Said,9,28.89,0,11.11,1,Average score below 50%
+STU06418,Shaimaa Lotfy,Web Development,Gharbia,9,28.91,0,0.0,1,Average score below 50%
+STU08649,Ahmed Abdallah,Business,Giza,7,28.96,0,14.29,1,Average score below 50%
+STU03769,Doaa Mostafa,Business,Cairo,11,28.97,1,0.0,1,Average score below 50%
+STU00108,Nada Amin,Engineering Prep,Alexandria,9,29.05,0,11.11,1,Average score below 50%
+STU04899,Mariam Mostafa,Data Science,Assiut,8,29.12,0,25.0,1,Average score below 50%
+STU06783,Aya Helmy,Engineering Prep,Cairo,14,29.13,0,21.43,1,Average score below 50%
+STU04138,Hagar Taha,Business,Sharqia,10,29.17,0,0.0,1,Average score below 50%
+STU05542,Ziad Hegazy,Business,Dakahlia,8,29.17,0,0.0,1,Average score below 50%
+STU06160,Mona Saied,Business,Minya,12,29.2,0,16.67,1,Average score below 50%
+STU04106,Rania Kamal,Data Science,Giza,13,29.24,1,16.67,1,Average score below 50%
+STU07963,Islam Fathy,Web Development,Giza,13,29.24,0,15.38,1,Average score below 50%
+STU02060,Heba Abdallah,Cyber Security,Alexandria,12,29.25,2,10.0,1,Average score below 50%
+STU04418,Salma Hamdy,Business,Ismailia,14,29.35,0,0.0,1,Average score below 50%
+STU04007,Nader Ashraf,Business,Giza,15,29.42,1,7.14,1,Average score below 50%
+STU03918,Salma Nasser,Business,Dakahlia,16,29.55,1,13.33,1,Average score below 50%
+STU08341,Walid Farouk,Web Development,Cairo,9,29.58,1,0.0,1,Average score below 50%
+STU07726,Hagar Said,Business,Qalyubia,8,29.69,0,12.5,1,Average score below 50%
+STU08481,Hassan Soliman,Business,Sohag,11,29.71,2,22.22,1,Average score below 50%
+STU02574,Hagar Hegazy,Cyber Security,Beheira,8,29.84,0,12.5,1,Average score below 50%
+STU05598,Ali Taha,Business,Qalyubia,8,30.0,0,25.0,1,Average score below 50%
+STU08754,Yahia Kamal,Web Development,Qena,11,30.0,2,0.0,1,Average score below 50%
+STU08766,Farida Ragab,Data Science,Cairo,8,30.0,0,12.5,1,Average score below 50%
+STU05338,Mohamed Farouk,Web Development,Dakahlia,12,30.04,1,18.18,1,Average score below 50%
+STU08257,Bassem Farouk,Data Science,Cairo,17,30.08,0,11.76,1,Average score below 50%
+STU04885,Hany Mostafa,Data Science,Monufia,13,30.14,1,0.0,1,Average score below 50%
+STU06359,Nader Saied,Cyber Security,Giza,14,30.24,1,7.69,1,Average score below 50%
+STU05960,Amira Said,Engineering Prep,Qalyubia,10,30.25,0,10.0,1,Average score below 50%
+STU05810,Hana Helmy,Web Development,Giza,8,30.31,0,0.0,1,Average score below 50%
+STU05004,Amr Kamal,Engineering Prep,Alexandria,15,30.36,2,7.69,1,Average score below 50%
+STU06310,Amr Kamal,Web Development,Qena,8,30.36,0,12.5,1,Average score below 50%
+STU03835,Nour Abdelrahman,Business,Sharqia,11,30.45,0,27.27,1,Average score below 50%
+STU02636,Ahmed Ragab,Data Science,Sharqia,8,30.57,0,0.0,1,Average score below 50%
+STU02696,Yasmin Ali,Data Science,Gharbia,7,30.57,0,28.57,1,Average score below 50%
+STU05395,Seif Saied,Cyber Security,Assiut,11,30.57,1,20.0,1,Average score below 50%
+STU08779,Mariam Ali,Web Development,Giza,9,30.63,1,37.5,1,Average score below 50%
+STU06847,Youssef Said,Business,Dakahlia,12,30.88,0,8.33,1,Average score below 50%
+STU05496,Esraa Amin,Engineering Prep,Sharqia,11,30.91,0,27.27,1,Average score below 50%
+STU07155,Jana Saied,Web Development,Cairo,12,30.94,1,0.0,1,Average score below 50%
+STU07881,Seif Soliman,Web Development,Sharqia,16,30.99,1,0.0,1,Average score below 50%
+STU00386,Mariam Nasser,Business,Qalyubia,12,31.14,1,0.0,1,Average score below 50%
+STU08314,Ayman Badr,Web Development,Cairo,12,31.21,0,18.18,1,Average score below 50%
+STU04780,Nader Hegazy,Web Development,Sharqia,11,31.25,0,27.27,1,Average score below 50%
+STU06875,Ali Hamdy,Data Science,Alexandria,9,31.25,0,22.22,1,Average score below 50%
+STU03283,Rania Badr,Web Development,Sharqia,12,31.44,0,16.67,1,Average score below 50%
+STU04770,Amira Abdallah,Web Development,Giza,5,31.47,0,20.0,1,Average score below 50%
+STU04419,Khaled Mahmoud,Cyber Security,Giza,10,31.51,1,11.11,1,Average score below 50%
+STU08800,Amr Said,Web Development,Sharqia,11,31.52,0,0.0,1,Average score below 50%
+STU00540,Mahmoud Hegazy,Data Science,Cairo,8,31.67,2,0.0,1,Average score below 50%
+STU02725,Nesma Kamal,Web Development,Giza,5,31.67,2,33.33,1,Average score below 50%
+STU07668,Hany Nasser,Web Development,Sharqia,10,31.67,0,0.0,1,Average score below 50%
+STU06113,Aya Said,Data Science,Cairo,6,31.71,0,16.67,1,Average score below 50%
+STU05103,Youssef Amin,Web Development,Giza,15,31.73,2,15.38,1,Average score below 50%
+STU04861,Malak Abdelrahman,Data Science,Beheira,15,31.74,1,35.71,1,Average score below 50%
+STU08235,Mahmoud Amin,Data Science,Monufia,9,31.79,0,0.0,1,Average score below 50%
+STU07812,Adham Abdallah,Cyber Security,Sharqia,16,31.8,0,18.75,1,Average score below 50%
+STU03459,Islam Ibrahim,Business,Monufia,15,31.86,2,0.0,1,Average score below 50%
+STU02527,Fatma Lotfy,Web Development,Giza,11,31.9,0,20.0,1,Average score below 50%
+STU08465,Farida Saied,Engineering Prep,Cairo,10,31.93,1,11.11,1,Average score below 50%
+STU01072,Mona Hamdy,Cyber Security,Alexandria,13,31.94,1,8.33,1,Average score below 50%
+STU05442,Yasmin Soliman,Web Development,Assiut,14,31.95,0,7.14,1,Average score below 50%
+STU04523,Hazem Fouad,Business,Port Said,10,31.98,0,0.0,1,Average score below 50%
+STU06994,Asmaa Gamal,Business,Sohag,6,32.0,0,0.0,1,Average score below 50%
+STU00487,Youssef Abdelrahman,Data Science,Monufia,10,32.07,2,12.5,1,Average score below 50%
+STU02147,Habiba Hegazy,Data Science,Aswan,8,32.08,2,16.67,1,Average score below 50%
+STU03452,Menna Said,Business,Assiut,12,32.08,0,9.09,1,Average score below 50%
+STU08794,Nada Fathy,Business,Aswan,14,32.08,0,21.43,1,Average score below 50%
+STU01624,Asmaa Lotfy,Engineering Prep,Cairo,9,32.09,0,0.0,1,Average score below 50%
+STU02322,Ramy Ibrahim,Business,Beheira,8,32.09,0,12.5,1,Average score below 50%
+STU02246,Fatma Farouk,Cyber Security,Giza,12,32.13,0,27.27,1,Average score below 50%
+STU08118,Shaimaa Abdelrahman,Business,Giza,15,32.15,1,0.0,1,Average score below 50%
+STU00820,Asmaa Mahmoud,Data Science,Cairo,12,32.24,0,16.67,1,Average score below 50%
+STU02507,Samy Mahmoud,Data Science,Sharqia,8,32.29,0,25.0,1,Average score below 50%
+STU07468,Fady Zaki,Web Development,Dakahlia,15,32.31,0,20.0,1,Average score below 50%
+STU06718,Ibrahim Ali,Engineering Prep,Cairo,8,32.33,0,0.0,1,Average score below 50%
+STU05664,Ibrahim Kamal,Cyber Security,Cairo,8,32.34,0,0.0,1,Average score below 50%
+STU01546,Nour Morsy,Data Science,Damietta,7,32.39,0,28.57,1,Average score below 50%
+STU05398,Khaled Helmy,Web Development,Cairo,10,32.45,0,20.0,1,Average score below 50%
+STU05800,Doaa Gamal,Business,Sharqia,13,32.5,0,30.77,1,Average score below 50%
+STU00211,Rana Gamal,Web Development,Giza,15,32.56,1,14.29,1,Average score below 50%
+STU08639,Ali Ali,Data Science,Luxor,11,32.61,0,27.27,1,Average score below 50%
+STU06039,Habiba Ashraf,Cyber Security,Cairo,12,32.65,0,8.33,1,Average score below 50%
+STU05520,Fady Abdallah,Data Science,Dakahlia,18,32.66,1,18.75,1,Average score below 50%
+STU00776,Habiba Fathy,Data Science,Giza,17,32.67,0,25.0,1,Average score below 50%
+STU06901,Aya Helmy,Engineering Prep,Cairo,9,32.72,0,11.11,1,Average score below 50%
+STU07481,Laila Shawky,Business,Aswan,9,32.73,0,11.11,1,Average score below 50%
+STU03873,Nour Zaki,Web Development,Cairo,16,32.74,0,6.25,1,Average score below 50%
+STU06231,Hana Hegazy,Data Science,Suez,10,32.74,0,30.0,1,Average score below 50%
+STU06010,Amr Lotfy,Engineering Prep,Suez,9,32.75,0,0.0,1,Average score below 50%
+STU02529,Reem Hassan,Data Science,Cairo,12,32.78,0,8.33,1,Average score below 50%
+STU04507,Doaa Badr,Data Science,Ismailia,12,32.81,0,25.0,1,Average score below 50%
+STU07814,Asmaa Nasser,Web Development,Sharqia,11,32.82,1,20.0,1,Average score below 50%
+STU03343,Shaimaa Lotfy,Data Science,Giza,16,32.83,1,20.0,1,Average score below 50%
+STU00110,Mostafa Taha,Business,Giza,15,32.85,2,8.33,1,Average score below 50%
+STU03432,Habiba Helmy,Web Development,Giza,11,32.85,1,20.0,1,Average score below 50%
+STU06476,Ziad Abdallah,Web Development,Alexandria,13,32.88,0,15.38,1,Average score below 50%
+STU02892,Ramy Fouad,Web Development,Giza,13,32.92,0,7.69,1,Average score below 50%
+STU04525,Marwan Salem,Business,Cairo,11,32.92,0,10.0,1,Average score below 50%
+STU02344,Esraa Taha,Data Science,Giza,13,32.94,0,7.69,1,Average score below 50%
+STU00081,Youssef Gamal,Data Science,Suez,8,32.95,0,12.5,1,Average score below 50%
+STU00661,Rana Amin,Cyber Security,Sharqia,7,33.0,0,14.29,1,Average score below 50%
+STU02548,Mariam Ragab,Engineering Prep,Qalyubia,11,33.03,0,9.09,1,Average score below 50%
+STU06268,Ahmed Said,Data Science,Minya,15,33.09,1,7.14,1,Average score below 50%
+STU08941,Samy Morsy,Web Development,Giza,11,33.09,0,0.0,1,Average score below 50%
+STU08220,Noha Said,Web Development,Giza,14,33.11,0,28.57,1,Average score below 50%
+STU03939,Asmaa Shawky,Web Development,Qalyubia,7,33.13,0,14.29,1,Average score below 50%
+STU08134,Mohamed Ragab,Business,Cairo,12,33.19,0,33.33,1,Average score below 50%
+STU01708,Marwa Saied,Web Development,Alexandria,9,33.25,1,37.5,1,Average score below 50%
+STU02113,Salma Hegazy,Business,Gharbia,15,33.25,2,7.69,1,Average score below 50%
+STU02950,Ayman Abdelrahman,Business,Cairo,9,33.29,1,12.5,1,Average score below 50%
+STU02078,Karim Mahmoud,Business,Monufia,15,33.3,2,15.38,1,Average score below 50%
+STU00625,Rania Abdallah,Business,Monufia,13,33.33,2,18.18,1,Average score below 50%
+STU07341,Samy Lotfy,Web Development,Giza,7,33.33,0,14.29,1,Average score below 50%
+STU08896,Mohamed Soliman,Business,Cairo,19,33.36,1,22.22,1,Average score below 50%
+STU06181,Jana Kamal,Business,Cairo,13,33.38,2,27.27,1,Average score below 50%
+STU04275,Ayman Mansour,Engineering Prep,Gharbia,6,33.4,0,33.33,1,Average score below 50%
+STU05812,Aya Farouk,Web Development,Giza,20,33.46,1,26.32,1,Average score below 50%
+STU04631,Noha Helmy,Data Science,Cairo,11,33.48,0,18.18,1,Average score below 50%
+STU01128,Islam Kamal,Web Development,Dakahlia,8,33.57,1,14.29,1,Average score below 50%
+STU03713,Shaimaa Gamal,Engineering Prep,Sharqia,13,33.58,1,33.33,1,Average score below 50%
+STU03692,Ahmed Ibrahim,Data Science,Faiyum,10,33.63,1,0.0,1,Average score below 50%
+STU08735,Ali Hassan,Engineering Prep,Dakahlia,5,33.67,0,0.0,1,Average score below 50%
+STU06502,Adham Ragab,Business,Giza,12,33.68,0,25.0,1,Average score below 50%
+STU02407,Aya Saied,Web Development,Qalyubia,12,33.75,0,16.67,1,Average score below 50%
+STU06018,Malak Shawky,Data Science,Giza,4,33.75,0,0.0,1,Average score below 50%
+STU06898,Ahmed Soliman,Data Science,Alexandria,13,33.75,0,7.69,1,Average score below 50%
+STU02201,Malak Abdallah,Data Science,Suez,13,33.86,2,0.0,1,Average score below 50%
+STU02220,Rana Ibrahim,Cyber Security,Alexandria,10,33.86,1,0.0,1,Average score below 50%
+STU00693,Marwa Abdelrahman,Business,Ismailia,5,33.88,0,0.0,1,Average score below 50%
+STU02391,Aya Badr,Web Development,Giza,11,33.89,2,0.0,1,Average score below 50%
+STU06615,Mahmoud Mostafa,Web Development,Alexandria,12,33.89,0,25.0,1,Average score below 50%
+STU02145,Amira Mansour,Cyber Security,Sohag,11,33.9,0,36.36,1,Average score below 50%
+STU02413,Samy Mostafa,Business,Monufia,13,33.93,0,15.38,1,Average score below 50%
+STU08633,Islam Amin,Business,Dakahlia,8,33.93,0,0.0,1,Average score below 50%
+STU02793,Mahmoud Ali,Data Science,Alexandria,13,33.96,1,8.33,1,Average score below 50%
+STU04569,Hagar Taha,Web Development,Cairo,6,33.96,1,20.0,1,Average score below 50%
+STU03684,Hassan Hassan,Web Development,Gharbia,14,33.97,0,35.71,1,Average score below 50%
+STU04867,Sara Abdelrahman,Data Science,Gharbia,9,34.01,1,25.0,1,Average score below 50%
+STU01238,Sherif Helmy,Web Development,Gharbia,8,34.06,0,25.0,1,Average score below 50%
+STU04059,Samy Salem,Cyber Security,Giza,8,34.11,1,14.29,1,Average score below 50%
+STU04502,Doaa Mansour,Business,Sharqia,15,34.14,1,15.38,1,Average score below 50%
+STU00497,Jana Mostafa,Web Development,Qalyubia,15,34.15,0,6.67,1,Average score below 50%
+STU04688,Shaimaa Ibrahim,Engineering Prep,Giza,7,34.17,1,16.67,1,Average score below 50%
+STU04824,Adham Lotfy,Data Science,Beheira,6,34.17,0,16.67,1,Average score below 50%
+STU06001,Marwan Kamal,Web Development,Giza,11,34.17,0,27.27,1,Average score below 50%
+STU06064,Mahmoud Fouad,Web Development,Aswan,8,34.17,1,14.29,1,Average score below 50%
+STU01576,Mariam Zaki,Data Science,Suez,15,34.23,1,15.38,1,Average score below 50%
+STU06824,Youssef Amin,Web Development,Sohag,12,34.24,1,9.09,1,Average score below 50%
+STU05129,Karim Hegazy,Data Science,Minya,9,34.32,1,0.0,1,Average score below 50%
+STU01040,Fady Hegazy,Data Science,Alexandria,6,34.33,2,25.0,1,Average score below 50%
+STU00846,Islam Zaki,Data Science,Giza,9,34.36,0,0.0,1,Average score below 50%
+STU07605,Heba Mansour,Business,Qalyubia,11,34.39,0,18.18,1,Average score below 50%
+STU02790,Rania Nasser,Data Science,Cairo,9,34.41,0,11.11,1,Average score below 50%
+STU03379,Adham Salem,Data Science,Qalyubia,12,34.45,0,33.33,1,Average score below 50%
+STU03248,Yasmin Zaki,Web Development,Qalyubia,6,34.5,0,16.67,1,Average score below 50%
+STU01042,Nour Abdallah,Data Science,Alexandria,11,34.56,2,22.22,1,Average score below 50%
+STU04891,Malak Ali,Engineering Prep,Qalyubia,13,34.57,0,0.0,1,Average score below 50%
+STU00880,Ramy Ibrahim,Web Development,Faiyum,9,34.59,1,37.5,1,Average score below 50%
+STU07212,Hana Zaki,Web Development,Cairo,7,34.64,0,16.67,1,Average score below 50%
+STU06674,Marwa Kamal,Web Development,Cairo,6,34.65,0,20.0,1,Average score below 50%
+STU00830,Hagar Ragab,Data Science,Cairo,14,34.72,0,0.0,1,Average score below 50%
+STU03028,Sara Badr,Data Science,Cairo,9,34.72,0,33.33,1,Average score below 50%
+STU04449,Malak Taha,Web Development,Qalyubia,13,34.76,1,27.27,1,Average score below 50%
+STU08935,Islam Mansour,Data Science,Monufia,12,34.77,1,27.27,1,Average score below 50%
+STU02928,Hany Badr,Cyber Security,Alexandria,9,34.81,1,0.0,1,Average score below 50%
+STU02629,Farida Said,Cyber Security,Assiut,11,34.84,1,30.0,1,Average score below 50%
+STU02398,Asmaa Fouad,Web Development,Qalyubia,10,34.85,0,10.0,1,Average score below 50%
+STU02735,Khaled Ashraf,Web Development,Giza,12,34.85,2,20.0,1,Average score below 50%
+STU02658,Youssef Ragab,Data Science,Faiyum,12,34.88,0,8.33,1,Average score below 50%
+STU03076,Asmaa Farouk,Data Science,Cairo,19,34.88,1,5.56,1,Average score below 50%
+STU02806,Sara Hamdy,Data Science,Cairo,10,34.9,0,0.0,1,Average score below 50%
+STU08574,Ali Taha,Data Science,Alexandria,15,34.93,1,14.29,1,Average score below 50%
+STU01903,Rana Shawky,Data Science,Cairo,9,34.94,0,11.11,1,Average score below 50%
+STU03034,Nour Abdallah,Business,Alexandria,15,34.97,0,0.0,1,Average score below 50%
+STU08502,Hazem Gamal,Data Science,Dakahlia,10,35.0,0,20.0,1,Average score below 50%
+STU04605,Ramy Mostafa,Web Development,Cairo,20,35.03,1,26.32,1,Average score below 50%
+STU03521,Malak Abdelrahman,Data Science,Giza,13,35.04,0,7.69,1,Average score below 50%
+STU04551,Malak Abdallah,Cyber Security,Alexandria,13,35.04,1,25.0,1,Average score below 50%
+STU02979,Noha Soliman,Data Science,Alexandria,15,35.09,0,6.67,1,Average score below 50%
+STU07937,Menna Amin,Engineering Prep,Beheira,11,35.09,0,18.18,1,Average score below 50%
+STU04440,Aya Mansour,Data Science,Cairo,19,35.17,1,11.11,1,Average score below 50%
+STU00062,Yasmin Hassan,Web Development,Dakahlia,15,35.29,1,21.43,1,Average score below 50%
+STU08168,Noha Mostafa,Cyber Security,Giza,13,35.33,0,15.38,1,Average score below 50%
+STU01487,Nesma Mansour,Web Development,Giza,11,35.38,1,30.0,1,Average score below 50%
+STU02118,Doaa Lotfy,Web Development,Giza,8,35.38,0,0.0,1,Average score below 50%
+STU08702,Rania Said,Data Science,Giza,13,35.6,1,16.67,1,Average score below 50%
+STU08209,Hossam Ibrahim,Web Development,Assiut,4,35.63,0,25.0,1,Average score below 50%
+STU03494,Bassem Mostafa,Web Development,Cairo,6,35.67,0,0.0,1,Average score below 50%
+STU07623,Adham Shawky,Data Science,Beheira,7,35.67,0,28.57,1,Average score below 50%
+STU05681,Ayman Helmy,Data Science,Qena,10,35.75,0,20.0,1,Average score below 50%
+STU06135,Doaa Said,Cyber Security,Alexandria,7,35.75,0,14.29,1,Average score below 50%
+STU06158,Yasmin Lotfy,Web Development,Dakahlia,11,35.75,0,0.0,1,Average score below 50%
+STU00735,Nour Badr,Data Science,Minya,14,35.79,0,0.0,1,Average score below 50%
+STU07692,Youssef Helmy,Web Development,Cairo,15,35.79,0,13.33,1,Average score below 50%
+STU06595,Samy Soliman,Web Development,Giza,3,35.83,0,0.0,1,Average score below 50%
+STU06456,Esraa Nasser,Web Development,Giza,9,35.94,0,0.0,1,Average score below 50%
+STU03473,Bassem Gamal,Engineering Prep,Giza,8,36.0,1,0.0,1,Average score below 50%
+STU08352,Habiba Mansour,Cyber Security,Alexandria,9,36.0,1,12.5,1,Average score below 50%
+STU02698,Ayman Mahmoud,Data Science,Assiut,11,36.02,1,30.0,1,Average score below 50%
+STU07166,Laila Zaki,Cyber Security,Giza,4,36.04,0,25.0,1,Average score below 50%
+STU07656,Amira Shawky,Web Development,Gharbia,12,36.04,0,16.67,1,Average score below 50%
+STU08792,Marwa Hassan,Web Development,Monufia,12,36.04,0,18.18,1,Average score below 50%
+STU02304,Karim Hassan,Data Science,Ismailia,11,36.05,0,9.09,1,Average score below 50%
+STU00791,Samy Mansour,Data Science,Giza,10,36.06,1,0.0,1,Average score below 50%
+STU08934,Rana Mostafa,Engineering Prep,Dakahlia,11,36.06,1,10.0,1,Average score below 50%
+STU05477,Hassan Mahmoud,Business,Sharqia,13,36.08,0,7.69,1,Average score below 50%
+STU08790,Asmaa Badr,Cyber Security,Alexandria,15,36.08,1,21.43,1,Average score below 50%
+STU02847,Ahmed Abdelrahman,Web Development,Aswan,11,36.11,0,9.09,1,Average score below 50%
+STU05136,Mona Mostafa,Web Development,Cairo,13,36.11,2,27.27,1,Average score below 50%
+STU06052,Heba Saied,Data Science,Gharbia,5,36.13,0,0.0,1,Average score below 50%
+STU06175,Ali Said,Data Science,Alexandria,10,36.13,1,11.11,1,Average score below 50%
+STU04604,Hagar Gamal,Data Science,Giza,11,36.19,0,30.0,1,Average score below 50%
+STU01825,Ziad Helmy,Data Science,Cairo,8,36.21,1,0.0,1,Average score below 50%
+STU03200,Ali Said,Business,Sharqia,12,36.27,1,18.18,1,Average score below 50%
+STU01394,Omar Lotfy,Web Development,Aswan,10,36.29,0,0.0,1,Average score below 50%
+STU08947,Aya Ibrahim,Web Development,Cairo,4,36.33,0,25.0,1,Average score below 50%
+STU00091,Fady Amin,Web Development,Damietta,13,36.4,1,8.33,1,Average score below 50%
+STU00730,Adham Farouk,Data Science,Sharqia,14,36.41,0,7.14,1,Average score below 50%
+STU01524,Reem Hegazy,Cyber Security,Alexandria,11,36.42,0,0.0,1,Average score below 50%
+STU06580,Yahia Kamal,Engineering Prep,Aswan,12,36.43,1,9.09,1,Average score below 50%
+STU00966,Hossam Mostafa,Data Science,Sharqia,13,36.44,2,0.0,1,Average score below 50%
+STU06525,Bassem Mahmoud,Data Science,Qena,9,36.44,0,33.33,1,Average score below 50%
+STU07564,Nada Mansour,Engineering Prep,Giza,13,36.52,0,23.08,1,Average score below 50%
+STU08590,Salma Badr,Web Development,Cairo,9,36.52,0,0.0,1,Average score below 50%
+STU03318,Rana Fathy,Cyber Security,Dakahlia,12,36.57,0,18.18,1,Average score below 50%
+STU03373,Hassan Farouk,Engineering Prep,Alexandria,12,36.58,2,0.0,1,Average score below 50%
+STU01461,Tarek Mostafa,Web Development,Ismailia,13,36.63,1,0.0,1,Average score below 50%
+STU03400,Amira Hegazy,Engineering Prep,Cairo,10,36.67,0,10.0,1,Average score below 50%
+STU06815,Sherif Fouad,Data Science,Minya,7,36.67,1,0.0,1,Average score below 50%
+STU02141,Yasmin Ragab,Engineering Prep,Alexandria,12,36.74,0,25.0,1,Average score below 50%
+STU08186,Hany Said,Web Development,Cairo,13,36.77,0,23.08,1,Average score below 50%
+STU01223,Hassan Mostafa,Web Development,Alexandria,16,36.82,0,6.25,1,Average score below 50%
+STU06407,Mariam Mansour,Data Science,Cairo,10,36.83,1,25.0,1,Average score below 50%
+STU08394,Heba Ashraf,Web Development,Monufia,7,36.83,1,16.67,1,Average score below 50%
+STU08974,Sara Fathy,Data Science,Cairo,12,36.91,1,18.18,1,Average score below 50%
+STU03101,Esraa Saied,Cyber Security,Aswan,14,36.92,0,7.14,1,Average score below 50%
+STU05180,Marwan Amin,Cyber Security,Beheira,9,36.94,0,11.11,1,Average score below 50%
+STU02290,Hossam Helmy,Data Science,Port Said,15,36.96,0,7.14,1,Average score below 50%
+STU07606,Ziad Morsy,Engineering Prep,Alexandria,10,37.0,0,20.0,1,Average score below 50%
+STU00819,Mona Farouk,Business,Cairo,14,37.02,0,14.29,1,Average score below 50%
+STU04511,Mostafa Morsy,Cyber Security,Qalyubia,8,37.03,0,14.29,1,Average score below 50%
+STU02313,Doaa Zaki,Cyber Security,Beheira,9,37.04,1,0.0,1,Average score below 50%
+STU02024,Noha Fouad,Engineering Prep,Cairo,4,37.08,0,0.0,1,Average score below 50%
+STU03752,Hany Salem,Data Science,Alexandria,8,37.17,2,0.0,1,Average score below 50%
+STU06282,Esraa Hegazy,Data Science,Cairo,12,37.18,0,0.0,1,Average score below 50%
+STU04592,Karim Zaki,Web Development,Cairo,16,37.23,0,6.25,1,Average score below 50%
+STU08997,Laila Soliman,Cyber Security,Alexandria,11,37.23,0,9.09,1,Average score below 50%
+STU05975,Shaimaa Saied,Data Science,Ismailia,15,37.24,1,7.14,1,Average score below 50%
+STU04015,Sara Hegazy,Cyber Security,Cairo,5,37.25,0,25.0,1,Average score below 50%
+STU04981,Farida Hamdy,Web Development,Cairo,9,37.36,0,11.11,1,Average score below 50%
+STU04435,Mona Hassan,Business,Beheira,12,37.39,0,8.33,1,Average score below 50%
+STU05945,Hazem Farouk,Data Science,Alexandria,13,37.39,1,25.0,1,Average score below 50%
+STU04980,Adham Hamdy,Cyber Security,Aswan,15,37.4,1,7.14,1,Average score below 50%
+STU02454,Hazem Hamdy,Cyber Security,Qalyubia,14,37.44,1,0.0,1,Average score below 50%
+STU02174,Heba Mansour,Data Science,Dakahlia,12,37.45,1,0.0,1,Average score below 50%
+STU07677,Rana Salem,Business,Cairo,12,37.46,1,18.18,1,Average score below 50%
+STU01156,Nour Abdelrahman,Web Development,Minya,11,37.5,0,18.18,1,Average score below 50%
+STU06460,Khaled Mansour,Engineering Prep,Cairo,12,37.5,0,16.67,1,Average score below 50%
+STU06594,Ziad Fouad,Business,Giza,9,37.5,2,0.0,1,Average score below 50%
+STU08815,Mona Abdelrahman,Data Science,Ismailia,8,37.5,0,12.5,1,Average score below 50%
+STU01509,Yasmin Abdallah,Web Development,Alexandria,12,37.55,1,0.0,1,Average score below 50%
+STU02059,Heba Taha,Business,Minya,11,37.57,0,27.27,1,Average score below 50%
+STU05515,Menna Fouad,Cyber Security,Cairo,12,37.6,1,0.0,1,Average score below 50%
+STU04609,Shaimaa Amin,Data Science,Port Said,12,37.62,0,16.67,1,Average score below 50%
+STU05796,Seif Zaki,Engineering Prep,Giza,11,37.63,1,20.0,1,Average score below 50%
+STU02007,Hossam Taha,Data Science,Beheira,10,37.64,1,33.33,1,Average score below 50%
+STU03450,Heba Amin,Business,Faiyum,11,37.64,2,22.22,1,Average score below 50%
+STU02276,Ziad Ashraf,Data Science,Port Said,9,37.66,0,0.0,1,Average score below 50%
+STU01026,Amira Fouad,Cyber Security,Luxor,13,37.67,0,7.69,1,Average score below 50%
+STU02332,Mona Morsy,Cyber Security,Giza,11,37.77,0,27.27,1,Average score below 50%
+STU05086,Bassem Mostafa,Web Development,Giza,12,37.82,0,33.33,1,Average score below 50%
+STU04686,Seif Zaki,Data Science,Cairo,11,37.85,0,27.27,1,Average score below 50%
+STU08699,Mahmoud Salem,Web Development,Qalyubia,8,37.86,1,0.0,1,Average score below 50%
+STU01880,Adham Helmy,Cyber Security,Alexandria,10,37.88,0,0.0,1,Average score below 50%
+STU03060,Samy Soliman,Data Science,Alexandria,7,37.92,0,14.29,1,Average score below 50%
+STU05941,Asmaa Amin,Business,Giza,11,37.95,1,20.0,1,Average score below 50%
+STU07355,Reem Abdelrahman,Web Development,Alexandria,10,37.97,1,0.0,1,Average score below 50%
+STU01744,Adham Lotfy,Data Science,Cairo,13,38.02,1,8.33,1,Average score below 50%
+STU06266,Hana Farouk,Engineering Prep,Qalyubia,9,38.02,1,12.5,1,Average score below 50%
+STU08417,Fatma Salem,Business,Cairo,9,38.06,0,0.0,1,Average score below 50%
+STU02389,Shaimaa Fouad,Data Science,Dakahlia,12,38.08,1,27.27,1,Average score below 50%
+STU02362,Ramy Mahmoud,Web Development,Beheira,12,38.11,1,18.18,1,Average score below 50%
+STU05075,Ibrahim Hegazy,Cyber Security,Alexandria,8,38.13,0,0.0,1,Average score below 50%
+STU00633,Nour Abdelrahman,Cyber Security,Alexandria,16,38.18,0,12.5,1,Average score below 50%
+STU07445,Amr Amin,Data Science,Gharbia,9,38.19,1,0.0,1,Average score below 50%
+STU00691,Nour Fathy,Data Science,Giza,18,38.21,2,12.5,1,Average score below 50%
+STU06511,Jana Ibrahim,Web Development,Giza,13,38.21,1,8.33,1,Average score below 50%
+STU03421,Adham Lotfy,Data Science,Giza,10,38.22,0,10.0,1,Average score below 50%
+STU00377,Samy Mostafa,Data Science,Beheira,12,38.23,0,16.67,1,Average score below 50%
+STU00738,Ahmed Shawky,Engineering Prep,Minya,12,38.23,1,27.27,1,Average score below 50%
+STU07419,Samy Saied,Cyber Security,Giza,16,38.24,1,26.67,1,Average score below 50%
+STU03324,Omar Lotfy,Web Development,Suez,11,38.25,1,0.0,1,Average score below 50%
+STU02711,Ayman Salem,Engineering Prep,Cairo,9,38.27,0,0.0,1,Average score below 50%
+STU05400,Aya Abdallah,Business,Cairo,10,38.27,0,30.0,1,Average score below 50%
+STU04619,Hassan Amin,Engineering Prep,Dakahlia,10,38.29,1,11.11,1,Average score below 50%
+STU07554,Sara Lotfy,Cyber Security,Giza,12,38.3,2,0.0,1,Average score below 50%
+STU07556,Seif Hamdy,Business,Gharbia,3,38.33,0,33.33,1,Average score below 50%
+STU01079,Bassem Ali,Data Science,Aswan,7,38.38,0,28.57,1,Average score below 50%
+STU07032,Ramy Morsy,Data Science,Alexandria,9,38.38,1,14.29,1,Average score below 50%
+STU07140,Adham Ragab,Web Development,Qalyubia,12,38.38,0,0.0,1,Average score below 50%
+STU01877,Ali Badr,Engineering Prep,Cairo,8,38.4,1,14.29,1,Average score below 50%
+STU04217,Fatma Salem,Data Science,Beheira,8,38.42,2,0.0,1,Average score below 50%
+STU01255,Menna Gamal,Data Science,Monufia,7,38.43,0,14.29,1,Average score below 50%
+STU07699,Ali Shawky,Business,Giza,17,38.44,0,11.76,1,Average score below 50%
+STU08227,Nader Said,Engineering Prep,Cairo,12,38.44,0,0.0,1,Average score below 50%
+STU01788,Fady Morsy,Web Development,Sharqia,14,38.47,1,0.0,1,Average score below 50%
+STU01479,Menna Ashraf,Engineering Prep,Giza,11,38.5,0,18.18,1,Average score below 50%
+STU06748,Nader Ragab,Business,Cairo,15,38.54,0,0.0,1,Average score below 50%
+STU07309,Reem Abdelrahman,Data Science,Monufia,14,38.55,1,7.69,1,Average score below 50%
+STU08234,Nour Zaki,Web Development,Alexandria,8,38.57,1,0.0,1,Average score below 50%
+STU05695,Omar Soliman,Data Science,Qalyubia,13,38.58,2,0.0,1,Average score below 50%
+STU08001,Mariam Badr,Web Development,Alexandria,11,38.58,0,10.0,1,Average score below 50%
+STU02435,Hossam Saied,Data Science,Cairo,14,38.59,0,7.14,1,Average score below 50%
+STU02440,Ayman Helmy,Cyber Security,Cairo,10,38.63,0,0.0,1,Average score below 50%
+STU00202,Ahmed Ragab,Engineering Prep,Alexandria,9,38.65,0,33.33,1,Average score below 50%
+STU07804,Ibrahim Abdallah,Data Science,Sharqia,13,38.71,0,25.0,1,Average score below 50%
+STU03199,Yahia Kamal,Web Development,Cairo,8,38.75,1,0.0,1,Average score below 50%
+STU04499,Adham Taha,Cyber Security,Giza,9,38.75,1,0.0,1,Average score below 50%
+STU04349,Omar Lotfy,Cyber Security,Cairo,9,38.86,1,0.0,1,Average score below 50%
+STU04957,Habiba Nasser,Data Science,Alexandria,12,38.86,1,18.18,1,Average score below 50%
+STU03321,Hassan Shawky,Engineering Prep,Qalyubia,7,38.87,0,0.0,1,Average score below 50%
+STU01088,Fatma Fathy,Cyber Security,Cairo,10,38.89,0,22.22,1,Average score below 50%
+STU08975,Laila Morsy,Data Science,Cairo,9,38.91,1,0.0,1,Average score below 50%
+STU00366,Youssef Salem,Data Science,Cairo,12,38.96,0,25.0,1,Average score below 50%
+STU03500,Hassan Zaki,Data Science,Dakahlia,7,38.96,0,0.0,1,Average score below 50%
+STU01451,Amira Fouad,Business,Giza,6,39.0,0,0.0,1,Average score below 50%
+STU06419,Khaled Kamal,Data Science,Qena,7,39.0,1,16.67,1,Average score below 50%
+STU05026,Rania Saied,Engineering Prep,Beheira,11,39.04,0,27.27,1,Average score below 50%
+STU00397,Seif Fathy,Business,Damietta,18,39.07,0,11.11,1,Average score below 50%
+STU01327,Nesma Said,Business,Cairo,7,39.07,0,0.0,1,Average score below 50%
+STU00695,Shaimaa Zaki,Web Development,Cairo,7,39.17,0,14.29,1,Average score below 50%
+STU07958,Rania Nasser,Data Science,Alexandria,10,39.19,1,22.22,1,Average score below 50%
+STU03422,Nader Ali,Web Development,Alexandria,4,39.25,0,25.0,1,Average score below 50%
+STU04277,Ali Kamal,Web Development,Damietta,9,39.29,1,37.5,1,Average score below 50%
+STU02278,Mahmoud Ragab,Web Development,Giza,15,39.33,1,28.57,1,Average score below 50%
+STU08807,Khaled Badr,Web Development,Dakahlia,11,39.43,1,0.0,1,Average score below 50%
+STU01363,Mona Amin,Data Science,Giza,11,39.44,0,9.09,1,Average score below 50%
+STU01926,Mostafa Nasser,Business,Giza,14,39.44,1,15.38,1,Average score below 50%
+STU03278,Heba Nasser,Data Science,Sharqia,9,39.49,0,0.0,1,Average score below 50%
+STU08836,Asmaa Fouad,Cyber Security,Sharqia,5,39.5,0,20.0,1,Average score below 50%
+STU02064,Omar Morsy,Web Development,Monufia,9,39.55,0,0.0,1,Average score below 50%
+STU05544,Hassan Ashraf,Cyber Security,Gharbia,17,39.57,1,12.5,1,Average score below 50%
+STU03110,Seif Farouk,Data Science,Damietta,9,39.58,2,0.0,1,Average score below 50%
+STU05035,Yasmin Shawky,Business,Cairo,14,39.58,0,21.43,1,Average score below 50%
+STU00624,Mariam Hassan,Cyber Security,Alexandria,12,39.59,1,9.09,1,Average score below 50%
+STU05880,Ahmed Soliman,Data Science,Giza,16,39.59,1,33.33,1,Average score below 50%
+STU04313,Samy Kamal,Business,Minya,9,39.6,1,12.5,1,Average score below 50%
+STU05831,Malak Hegazy,Data Science,Assiut,11,39.61,0,9.09,1,Average score below 50%
+STU02651,Bassem Morsy,Cyber Security,Giza,9,39.64,0,0.0,1,Average score below 50%
+STU03190,Amira Hegazy,Data Science,Minya,8,39.64,0,37.5,1,Average score below 50%
+STU08088,Seif Fathy,Web Development,Cairo,11,39.64,0,9.09,1,Average score below 50%
+STU08206,Sara Nasser,Engineering Prep,Giza,16,39.65,1,20.0,1,Average score below 50%
+STU02104,Mariam Taha,Web Development,Ismailia,8,39.74,0,12.5,1,Average score below 50%
+STU03301,Laila Abdallah,Data Science,Assiut,13,39.74,0,15.38,1,Average score below 50%
+STU00498,Hana Taha,Engineering Prep,Damietta,8,39.78,0,12.5,1,Average score below 50%
+STU00878,Mona Amin,Engineering Prep,Alexandria,6,39.79,0,16.67,1,Average score below 50%
+STU08482,Seif Ragab,Web Development,Port Said,12,39.79,0,8.33,1,Average score below 50%
+STU05763,Noha Soliman,Cyber Security,Qalyubia,13,39.81,0,23.08,1,Average score below 50%
+STU06924,Omar Soliman,Web Development,Giza,17,39.82,1,0.0,1,Average score below 50%
+STU06907,Amira Said,Business,Beheira,12,39.83,0,8.33,1,Average score below 50%
+STU00241,Marwa Salem,Business,Cairo,13,39.84,0,16.67,1,Average score below 50%
+STU08062,Adham Badr,Business,Faiyum,13,39.84,1,8.33,1,Average score below 50%
+STU08923,Ahmed Farouk,Cyber Security,Cairo,9,39.91,0,22.22,1,Average score below 50%
+STU02431,Nour Taha,Business,Dakahlia,16,39.92,1,20.0,1,Average score below 50%
+STU01018,Rana Farouk,Data Science,Cairo,13,39.93,1,25.0,1,Average score below 50%
+STU00522,Rana Abdelrahman,Business,Cairo,6,40.0,0,0.0,1,Average score below 50%
+STU00760,Youssef Soliman,Cyber Security,Aswan,6,40.0,1,0.0,1,Average score below 50%
+STU06245,Karim Ali,Business,Sharqia,8,40.0,2,16.67,1,Average score below 50%
+STU06570,Reem Shawky,Data Science,Port Said,6,40.0,0,33.33,1,Average score below 50%
+STU07243,Hana Mostafa,Cyber Security,Cairo,6,40.0,0,16.67,1,Average score below 50%
+STU08447,Nour Hamdy,Cyber Security,Giza,7,40.0,1,0.0,1,Average score below 50%
+STU08830,Hazem Mansour,Business,Alexandria,13,40.02,0,23.08,1,Average score below 50%
+STU01772,Nader Farouk,Engineering Prep,Assiut,6,40.05,0,16.67,1,Average score below 50%
+STU02783,Habiba Abdallah,Cyber Security,Aswan,12,40.05,0,16.67,1,Average score below 50%
+STU04594,Ayman Badr,Cyber Security,Giza,11,40.07,2,0.0,1,Average score below 50%
+STU04117,Seif Salem,Web Development,Qalyubia,11,40.11,1,30.0,1,Average score below 50%
+STU00808,Marwan Saied,Web Development,Gharbia,15,40.15,2,0.0,1,Average score below 50%
+STU00539,Habiba Farouk,Web Development,Beheira,15,40.18,1,7.14,1,Average score below 50%
+STU06140,Ayman Fathy,Engineering Prep,Cairo,8,40.21,1,0.0,1,Average score below 50%
+STU03096,Ibrahim Hamdy,Data Science,Sharqia,13,40.24,1,8.33,1,Average score below 50%
+STU03596,Marwa Morsy,Web Development,Assiut,5,40.25,1,0.0,1,Average score below 50%
+STU04432,Hossam Salem,Data Science,Giza,19,40.26,2,17.65,1,Average score below 50%
+STU02682,Reem Shawky,Business,Assiut,12,40.28,1,27.27,1,Average score below 50%
+STU03848,Khaled Ragab,Data Science,Cairo,12,40.28,1,20.0,1,Average score below 50%
+STU06080,Marwan Fouad,Business,Cairo,9,40.28,0,11.11,1,Average score below 50%
+STU07737,Amr Lotfy,Web Development,Cairo,17,40.35,0,17.65,1,Average score below 50%
+STU06244,Mohamed Abdallah,Web Development,Suez,6,40.36,0,0.0,1,Average score below 50%
+STU00827,Noha Mansour,Engineering Prep,Monufia,16,40.38,0,18.75,1,Average score below 50%
+STU01063,Dina Morsy,Web Development,Cairo,10,40.38,0,0.0,1,Average score below 50%
+STU08338,Aya Soliman,Web Development,Giza,13,40.38,0,7.69,1,Average score below 50%
+STU00782,Ahmed Fathy,Cyber Security,Suez,9,40.42,0,22.22,1,Average score below 50%
+STU05538,Ali Hamdy,Business,Qalyubia,9,40.42,1,0.0,1,Average score below 50%
+STU02129,Nada Kamal,Business,Ismailia,11,40.45,1,20.0,1,Average score below 50%
+STU08845,Habiba Fouad,Business,Giza,9,40.54,0,22.22,1,Average score below 50%
+STU08769,Mahmoud Salem,Business,Sohag,10,40.6,0,10.0,1,Average score below 50%
+STU02967,Rania Shawky,Web Development,Gharbia,13,40.61,1,0.0,1,Average score below 50%
+STU08282,Farida Hegazy,Cyber Security,Cairo,9,40.62,0,11.11,1,Average score below 50%
+STU04633,Hagar Nasser,Web Development,Gharbia,7,40.63,1,0.0,1,Average score below 50%
+STU04731,Mahmoud Mostafa,Web Development,Alexandria,14,40.63,2,8.33,1,Average score below 50%
+STU06081,Mahmoud Abdallah,Cyber Security,Alexandria,16,40.63,2,14.29,1,Average score below 50%
+STU08057,Nesma Shawky,Engineering Prep,Ismailia,8,40.63,0,0.0,1,Average score below 50%
+STU06242,Aya Farouk,Web Development,Alexandria,13,40.64,1,16.67,1,Average score below 50%
+STU02057,Mona Ragab,Business,Alexandria,19,40.66,2,0.0,1,Average score below 50%
+STU01494,Reem Nasser,Web Development,Monufia,15,40.67,0,0.0,1,Average score below 50%
+STU07044,Mahmoud Saied,Cyber Security,Giza,11,40.69,2,11.11,1,Average score below 50%
+STU01584,Hassan Salem,Web Development,Dakahlia,7,40.7,0,28.57,1,Average score below 50%
+STU07102,Reem Morsy,Web Development,Cairo,12,40.7,1,0.0,1,Average score below 50%
+STU00860,Esraa Mahmoud,Cyber Security,Qalyubia,12,40.72,0,25.0,1,Average score below 50%
+STU00082,Amr Abdallah,Engineering Prep,Dakahlia,10,40.74,0,25.0,1,Average score below 50%
+STU06807,Ahmed Ibrahim,Engineering Prep,Giza,15,40.75,1,30.77,1,Average score below 50%
+STU07232,Ayman Badr,Data Science,Assiut,13,40.76,0,25.0,1,Average score below 50%
+STU05749,Farida Farouk,Web Development,Dakahlia,12,40.79,0,0.0,1,Average score below 50%
+STU01286,Mostafa Hamdy,Data Science,Alexandria,11,40.83,0,18.18,1,Average score below 50%
+STU01652,Samy Ashraf,Cyber Security,Giza,13,40.83,1,8.33,1,Average score below 50%
+STU03181,Rana Lotfy,Data Science,Alexandria,7,40.83,0,14.29,1,Average score below 50%
+STU06222,Omar Ibrahim,Data Science,Giza,9,40.83,1,37.5,1,Average score below 50%
+STU06304,Esraa Morsy,Cyber Security,Sharqia,9,40.83,0,11.11,1,Average score below 50%
+STU03456,Mona Said,Web Development,Suez,10,40.88,1,37.5,1,Average score below 50%
+STU03355,Marwan Abdelrahman,Data Science,Alexandria,15,40.89,0,0.0,1,Average score below 50%
+STU00654,Laila Abdallah,Data Science,Dakahlia,9,40.91,1,0.0,1,Average score below 50%
+STU04666,Ibrahim Helmy,Cyber Security,Assiut,13,40.93,2,27.27,1,Average score below 50%
+STU03433,Ahmed Zaki,Web Development,Giza,12,40.98,2,10.0,1,Average score below 50%
+STU08490,Mona Salem,Data Science,Alexandria,5,41.0,0,0.0,1,Average score below 50%
+STU01540,Farida Helmy,Web Development,Qalyubia,10,41.02,1,22.22,1,Average score below 50%
+STU05652,Doaa Zaki,Web Development,Qalyubia,12,41.02,0,16.67,1,Average score below 50%
+STU02442,Fady Said,Business,Gharbia,12,41.04,0,0.0,1,Average score below 50%
+STU02981,Sherif Hamdy,Engineering Prep,Assiut,9,41.06,0,22.22,1,Average score below 50%
+STU01431,Shaimaa Saied,Data Science,Giza,9,41.07,0,0.0,1,Average score below 50%
+STU01260,Menna Ibrahim,Web Development,Dakahlia,14,41.11,0,14.29,1,Average score below 50%
+STU04247,Yasmin Said,Business,Sharqia,9,41.11,0,22.22,1,Average score below 50%
+STU04322,Noha Fathy,Data Science,Monufia,10,41.15,0,20.0,1,Average score below 50%
+STU05179,Ayman Badr,Web Development,Alexandria,13,41.17,0,23.08,1,Average score below 50%
+STU00683,Dina Ashraf,Data Science,Beheira,14,41.24,2,8.33,1,Average score below 50%
+STU00962,Marwa Ashraf,Data Science,Cairo,14,41.25,0,21.43,1,Average score below 50%
+STU07373,Nada Hamdy,Data Science,Cairo,6,41.25,1,0.0,1,Average score below 50%
+STU06240,Hagar Amin,Business,Gharbia,10,41.28,0,20.0,1,Average score below 50%
+STU07183,Asmaa Morsy,Web Development,Aswan,10,41.29,0,20.0,1,Average score below 50%
+STU08489,Islam Badr,Web Development,Beheira,12,41.36,1,20.0,1,Average score below 50%
+STU05602,Hazem Helmy,Engineering Prep,Dakahlia,18,41.38,1,11.76,1,Average score below 50%
+STU05986,Rana Farouk,Data Science,Alexandria,7,41.39,0,14.29,1,Average score below 50%
+STU02700,Ayman Mahmoud,Engineering Prep,Sharqia,7,41.4,1,16.67,1,Average score below 50%
+STU01799,Esraa Abdallah,Web Development,Alexandria,12,41.41,1,18.18,1,Average score below 50%
+STU02490,Tarek Mansour,Web Development,Alexandria,18,41.41,0,27.78,1,Average score below 50%
+STU02381,Nesma Fouad,Business,Qalyubia,12,41.47,1,18.18,1,Average score below 50%
+STU05293,Hana Soliman,Business,Monufia,12,41.47,2,30.0,1,Average score below 50%
+STU06042,Fady Salem,Data Science,Gharbia,8,41.47,1,14.29,1,Average score below 50%
+STU07716,Tarek Mahmoud,Web Development,Cairo,16,41.49,0,12.5,1,Average score below 50%
+STU05901,Aya Badr,Cyber Security,Monufia,11,41.53,0,27.27,1,Average score below 50%
+STU05052,Nour Lotfy,Engineering Prep,Giza,10,41.57,1,22.22,1,Average score below 50%
+STU04134,Menna Ibrahim,Web Development,Alexandria,12,41.58,0,16.67,1,Average score below 50%
+STU06058,Mostafa Salem,Data Science,Sharqia,14,41.59,1,7.69,1,Average score below 50%
+STU01136,Esraa Soliman,Business,Dakahlia,10,41.61,0,30.0,1,Average score below 50%
+STU01703,Noha Fouad,Business,Alexandria,7,41.61,0,14.29,1,Average score below 50%
+STU07458,Nesma Saied,Data Science,Sharqia,12,41.63,0,25.0,1,Average score below 50%
+STU04147,Farida Mansour,Data Science,Alexandria,14,41.66,0,21.43,1,Average score below 50%
+STU06298,Esraa Said,Business,Sharqia,10,41.67,0,20.0,1,Average score below 50%
+STU07805,Mahmoud Abdallah,Business,Giza,6,41.67,0,16.67,1,Average score below 50%
+STU08422,Hagar Morsy,Web Development,Cairo,11,41.73,0,27.27,1,Average score below 50%
+STU00285,Mahmoud Ashraf,Engineering Prep,Giza,11,41.75,1,20.0,1,Average score below 50%
+STU00010,Rania Ibrahim,Business,Alexandria,11,41.77,0,27.27,1,Average score below 50%
+STU04628,Seif Abdallah,Engineering Prep,Gharbia,8,41.78,0,25.0,1,Average score below 50%
+STU00393,Hossam Lotfy,Business,Giza,12,41.8,1,18.18,1,Average score below 50%
+STU01350,Yasmin Taha,Data Science,Gharbia,13,41.82,2,10.0,1,Average score below 50%
+STU03299,Reem Abdallah,Web Development,Gharbia,9,41.82,0,22.22,1,Average score below 50%
+STU00677,Nada Amin,Data Science,Minya,6,41.83,0,16.67,1,Average score below 50%
+STU04112,Hana Ragab,Cyber Security,Cairo,14,41.83,1,23.08,1,Average score below 50%
+STU04159,Ali Shawky,Cyber Security,Giza,10,41.85,1,0.0,1,Average score below 50%
+STU07096,Seif Hamdy,Web Development,Monufia,11,41.85,1,0.0,1,Average score below 50%
+STU01573,Reem Hassan,Web Development,Cairo,21,41.86,0,14.29,1,Average score below 50%
+STU02193,Khaled Kamal,Business,Sohag,4,41.88,0,25.0,1,Average score below 50%
+STU02874,Salma Ali,Web Development,Gharbia,12,41.88,0,25.0,1,Average score below 50%
+STU02063,Heba Kamal,Web Development,Monufia,19,41.9,2,17.65,1,Average score below 50%
+STU08127,Karim Hassan,Web Development,Luxor,14,41.92,0,7.14,1,Average score below 50%
+STU04872,Amr Nasser,Engineering Prep,Giza,10,41.94,1,11.11,1,Average score below 50%
+STU04333,Ziad Salem,Data Science,Cairo,16,41.98,2,28.57,1,Average score below 50%
+STU00761,Adham Kamal,Cyber Security,Gharbia,8,42.0,0,37.5,1,Average score below 50%
+STU07076,Jana Abdelrahman,Data Science,Giza,6,42.0,1,20.0,1,Average score below 50%
+STU00554,Ramy Farouk,Data Science,Giza,22,42.01,1,10.0,1,Average score below 50%
+STU01061,Youssef Abdallah,Web Development,Minya,12,42.05,1,18.18,1,Average score below 50%
+STU01767,Marwan Salem,Data Science,Alexandria,11,42.06,0,18.18,1,Average score below 50%
+STU05698,Habiba Salem,Data Science,Dakahlia,9,42.06,1,0.0,1,Average score below 50%
+STU02436,Ayman Kamal,Web Development,Giza,13,42.07,0,15.38,1,Average score below 50%
+STU05478,Hagar Ashraf,Data Science,Cairo,7,42.08,0,28.57,1,Average score below 50%
+STU07306,Nesma Mansour,Web Development,Cairo,8,42.08,0,12.5,1,Average score below 50%
+STU07463,Mariam Farouk,Cyber Security,Monufia,6,42.08,0,20.0,1,Average score below 50%
+STU06061,Mahmoud Mansour,Business,Minya,13,42.09,1,25.0,1,Average score below 50%
+STU00537,Asmaa Ashraf,Data Science,Cairo,10,42.11,1,11.11,1,Average score below 50%
+STU05190,Bassem Kamal,Cyber Security,Giza,12,42.12,0,8.33,1,Average score below 50%
+STU01338,Shaimaa Ashraf,Cyber Security,Cairo,9,42.13,0,11.11,1,Average score below 50%
+STU03681,Ahmed Ali,Engineering Prep,Alexandria,6,42.13,1,20.0,1,Average score below 50%
+STU06614,Farida Helmy,Web Development,Giza,12,42.13,1,0.0,1,Average score below 50%
+STU08700,Youssef Ashraf,Business,Alexandria,10,42.13,1,12.5,1,Average score below 50%
+STU01416,Marwan Kamal,Data Science,Dakahlia,10,42.17,0,0.0,1,Average score below 50%
+STU01640,Fatma Mahmoud,Web Development,Sharqia,7,42.17,0,14.29,1,Average score below 50%
+STU04729,Nada Badr,Data Science,Sharqia,17,42.21,2,6.67,1,Average score below 50%
+STU06363,Hassan Gamal,Data Science,Monufia,10,42.22,0,10.0,1,Average score below 50%
+STU00188,Ibrahim Hamdy,Cyber Security,Cairo,13,42.24,0,38.46,1,Average score below 50%
+STU00150,Fatma Fathy,Business,Port Said,9,42.27,0,11.11,1,Average score below 50%
+STU08937,Hassan Ashraf,Business,Qalyubia,12,42.27,1,27.27,1,Average score below 50%
+STU03594,Hazem Amin,Business,Monufia,7,42.29,0,14.29,1,Average score below 50%
+STU07947,Aya Mostafa,Data Science,Qalyubia,13,42.3,1,0.0,1,Average score below 50%
+STU01837,Sherif Abdallah,Data Science,Cairo,12,42.31,1,18.18,1,Average score below 50%
+STU08880,Mahmoud Ashraf,Data Science,Giza,11,42.33,0,9.09,1,Average score below 50%
+STU03253,Shaimaa Nasser,Engineering Prep,Monufia,11,42.35,0,18.18,1,Average score below 50%
+STU05816,Habiba Badr,Business,Monufia,10,42.35,0,33.33,1,Average score below 50%
+STU02670,Youssef Nasser,Data Science,Alexandria,8,42.36,0,28.57,1,Average score below 50%
+STU01287,Rana Hassan,Data Science,Cairo,10,42.38,0,0.0,1,Average score below 50%
+STU03874,Hagar Ali,Business,Cairo,10,42.38,0,30.0,1,Average score below 50%
+STU05952,Marwan Ashraf,Data Science,Giza,12,42.38,1,18.18,1,Average score below 50%
+STU04850,Ahmed Soliman,Web Development,Giza,11,42.39,1,10.0,1,Average score below 50%
+STU06647,Mariam Zaki,Cyber Security,Giza,19,42.39,0,15.79,1,Average score below 50%
+STU00367,Aya Ashraf,Business,Cairo,5,42.4,0,0.0,1,Average score below 50%
+STU04390,Ziad Fathy,Web Development,Faiyum,12,42.42,1,27.27,1,Average score below 50%
+STU05051,Nour Abdelrahman,Business,Cairo,12,42.42,1,9.09,1,Average score below 50%
+STU06112,Fatma Zaki,Data Science,Cairo,10,42.42,1,11.11,1,Average score below 50%
+STU00592,Hazem Helmy,Business,Giza,13,42.48,0,7.69,1,Average score below 50%
+STU03983,Hagar Said,Data Science,Beheira,13,42.5,1,8.33,1,Average score below 50%
+STU06557,Ziad Hamdy,Data Science,Alexandria,6,42.5,1,0.0,1,Average score below 50%
+STU07595,Karim Abdallah,Business,Cairo,10,42.5,1,11.11,1,Average score below 50%
+STU08265,Doaa Mahmoud,Web Development,Gharbia,5,42.5,1,0.0,1,Average score below 50%
+STU08849,Hana Hassan,Cyber Security,Ismailia,9,42.5,1,37.5,1,Average score below 50%
+STU07417,Youssef Ali,Engineering Prep,Giza,7,42.51,0,0.0,1,Average score below 50%
+STU03819,Mariam Abdelrahman,Data Science,Giza,12,42.54,1,18.18,1,Average score below 50%
+STU04905,Rana Abdallah,Cyber Security,Sohag,10,42.58,2,12.5,1,Average score below 50%
+STU05441,Reem Nasser,Business,Cairo,15,42.6,1,14.29,1,Average score below 50%
+STU04893,Ayman Saied,Data Science,Dakahlia,12,42.62,1,27.27,1,Average score below 50%
+STU06843,Nader Mahmoud,Web Development,Gharbia,13,42.63,2,9.09,1,Average score below 50%
+STU03868,Mona Badr,Data Science,Damietta,9,42.66,0,33.33,1,Average score below 50%
+STU04225,Hana Zaki,Web Development,Gharbia,12,42.67,0,8.33,1,Average score below 50%
+STU06092,Khaled Ragab,Business,Giza,8,42.68,0,12.5,1,Average score below 50%
+STU02283,Menna Saied,Web Development,Cairo,17,42.69,1,25.0,1,Average score below 50%
+STU06501,Hany Gamal,Business,Assiut,14,42.71,1,30.77,1,Average score below 50%
+STU05244,Yahia Fathy,Data Science,Qalyubia,11,42.73,1,10.0,1,Average score below 50%
+STU04145,Yasmin Abdallah,Data Science,Giza,10,42.74,1,11.11,1,Average score below 50%
+STU06016,Rania Saied,Business,Alexandria,11,42.77,1,0.0,1,Average score below 50%
+STU02909,Youssef Mahmoud,Business,Sharqia,11,42.78,1,10.0,1,Average score below 50%
+STU06469,Mariam Said,Cyber Security,Cairo,10,42.78,0,20.0,1,Average score below 50%
+STU00026,Ahmed Ibrahim,Engineering Prep,Alexandria,11,42.81,0,18.18,1,Average score below 50%
+STU00763,Sara Kamal,Cyber Security,Dakahlia,9,42.81,0,22.22,1,Average score below 50%
+STU05006,Mariam Zaki,Web Development,Giza,9,42.81,0,11.11,1,Average score below 50%
+STU05965,Ali Salem,Data Science,Beheira,10,42.81,0,0.0,1,Average score below 50%
+STU07957,Farida Abdallah,Engineering Prep,Qalyubia,9,42.81,0,22.22,1,Average score below 50%
+STU04946,Asmaa Fathy,Business,Giza,11,42.83,0,27.27,1,Average score below 50%
+STU08900,Rania Mostafa,Data Science,Giza,9,42.84,0,33.33,1,Average score below 50%
+STU06813,Dina Hegazy,Data Science,Qalyubia,11,42.85,0,9.09,1,Average score below 50%
+STU08285,Farida Mostafa,Data Science,Assiut,8,42.86,0,0.0,1,Average score below 50%
+STU08067,Salma Zaki,Business,Cairo,17,42.88,0,11.76,1,Average score below 50%
+STU00387,Ibrahim Mostafa,Data Science,Cairo,10,42.89,0,0.0,1,Average score below 50%
+STU06822,Mariam Kamal,Web Development,Cairo,10,42.91,2,25.0,1,Average score below 50%
+STU04956,Karim Fouad,Cyber Security,Cairo,12,42.92,1,9.09,1,Average score below 50%
+STU07755,Dina Fathy,Data Science,Qalyubia,12,42.96,2,20.0,1,Average score below 50%
+STU00517,Nour Abdelrahman,Web Development,Beheira,12,43.0,0,25.0,1,Average score below 50%
+STU03728,Laila Helmy,Engineering Prep,Qena,10,43.0,0,11.11,1,Average score below 50%
+STU08902,Hazem Ali,Data Science,Cairo,11,43.0,0,18.18,1,Average score below 50%
+STU00286,Marwan Hamdy,Cyber Security,Aswan,4,43.02,0,25.0,1,Average score below 50%
+STU00346,Mona Hamdy,Cyber Security,Cairo,10,43.02,0,0.0,1,Average score below 50%
+STU05657,Nada Morsy,Engineering Prep,Suez,10,43.02,2,0.0,1,Average score below 50%
+STU05683,Farida Fathy,Web Development,Alexandria,16,43.03,2,21.43,1,Average score below 50%
+STU00051,Asmaa Nasser,Business,Sharqia,10,43.04,2,12.5,1,Average score below 50%
+STU02097,Seif Helmy,Data Science,Aswan,10,43.04,0,10.0,1,Average score below 50%
+STU07284,Tarek Mahmoud,Data Science,Cairo,17,43.04,0,23.53,1,Average score below 50%
+STU04498,Ibrahim Kamal,Data Science,Alexandria,14,43.05,0,0.0,1,Average score below 50%
+STU04372,Salma Abdallah,Web Development,Alexandria,10,43.06,1,22.22,1,Average score below 50%
+STU00764,Aya Mostafa,Cyber Security,Alexandria,8,43.12,1,14.29,1,Average score below 50%
+STU05158,Ibrahim Badr,Cyber Security,Giza,11,43.13,1,10.0,1,Average score below 50%
+STU02089,Karim Hegazy,Cyber Security,Suez,8,43.15,0,12.5,1,Average score below 50%
+STU06714,Shaimaa Mansour,Data Science,Alexandria,16,43.15,2,23.08,1,Average score below 50%
+STU06834,Mahmoud Said,Business,Luxor,11,43.17,1,30.0,1,Average score below 50%
+STU02624,Heba Abdelrahman,Engineering Prep,Port Said,14,43.18,2,8.33,1,Average score below 50%
+STU01548,Sara Said,Engineering Prep,Gharbia,11,43.21,1,33.33,1,Average score below 50%
+STU00349,Mahmoud Hegazy,Data Science,Cairo,16,43.23,0,25.0,1,Average score below 50%
+STU01519,Ziad Lotfy,Engineering Prep,Giza,11,43.23,0,18.18,1,Average score below 50%
+STU04798,Nada Morsy,Business,Gharbia,11,43.24,2,0.0,1,Average score below 50%
+STU02415,Ahmed Ali,Data Science,Monufia,17,43.27,1,18.75,1,Average score below 50%
+STU00573,Shaimaa Hassan,Cyber Security,Suez,10,43.33,0,20.0,1,Average score below 50%
+STU02745,Shaimaa Nasser,Engineering Prep,Damietta,11,43.33,2,11.11,1,Average score below 50%
+STU06722,Samy Amin,Web Development,Dakahlia,10,43.33,1,11.11,1,Average score below 50%
+STU02366,Walid Zaki,Web Development,Cairo,10,43.39,1,11.11,1,Average score below 50%
+STU06731,Sara Lotfy,Data Science,Giza,13,43.39,2,27.27,1,Average score below 50%
+STU01723,Islam Hegazy,Data Science,Giza,14,43.41,0,14.29,1,Average score below 50%
+STU04128,Youssef Shawky,Data Science,Suez,10,43.42,1,11.11,1,Average score below 50%
+STU00669,Jana Said,Cyber Security,Dakahlia,10,43.43,0,10.0,1,Average score below 50%
+STU00181,Omar Helmy,Data Science,Cairo,8,43.44,0,12.5,1,Average score below 50%
+STU08949,Marwan Abdelrahman,Business,Dakahlia,9,43.44,0,22.22,1,Average score below 50%
+STU08568,Reem Fouad,Engineering Prep,Cairo,12,43.45,0,25.0,1,Average score below 50%
+STU04816,Fady Badr,Cyber Security,Cairo,16,43.48,1,20.0,1,Average score below 50%
+STU07898,Dina Ragab,Cyber Security,Beheira,8,43.49,0,12.5,1,Average score below 50%
+STU05087,Hana Farouk,Web Development,Cairo,16,43.51,0,12.5,1,Average score below 50%
+STU05915,Mariam Hegazy,Business,Giza,9,43.54,0,0.0,1,Average score below 50%
+STU03600,Nour Saied,Engineering Prep,Giza,13,43.55,1,0.0,1,Average score below 50%
+STU03053,Yasmin Said,Data Science,Monufia,11,43.56,0,10.0,1,Average score below 50%
+STU06361,Fatma Helmy,Web Development,Aswan,8,43.57,0,25.0,1,Average score below 50%
+STU01177,Sara Ibrahim,Web Development,Minya,11,43.61,0,9.09,1,Average score below 50%
+STU02869,Mahmoud Soliman,Engineering Prep,Alexandria,8,43.65,2,20.0,1,Average score below 50%
+STU07676,Menna Gamal,Business,Cairo,14,43.65,2,0.0,1,Average score below 50%
+STU08809,Mohamed Mostafa,Business,Beheira,8,43.65,0,12.5,1,Average score below 50%
+STU04640,Adham Shawky,Cyber Security,Qalyubia,15,43.67,1,21.43,1,Average score below 50%
+STU04947,Asmaa Saied,Data Science,Giza,15,43.67,0,26.67,1,Average score below 50%
+STU08928,Ahmed Fathy,Web Development,Suez,10,43.67,0,0.0,1,Average score below 50%
+STU05533,Menna Ibrahim,Data Science,Alexandria,13,43.69,1,8.33,1,Average score below 50%
+STU06638,Omar Abdallah,Web Development,Assiut,12,43.69,0,0.0,1,Average score below 50%
+STU01385,Nesma Hegazy,Cyber Security,Cairo,11,43.71,0,9.09,1,Average score below 50%
+STU05256,Ahmed Soliman,Web Development,Cairo,11,43.73,1,20.0,1,Average score below 50%
+STU00327,Sara Morsy,Cyber Security,Qalyubia,10,43.75,1,33.33,1,Average score below 50%
+STU00984,Aya Mahmoud,Cyber Security,Cairo,9,43.75,1,25.0,1,Average score below 50%
+STU02776,Mostafa Kamal,Business,Gharbia,7,43.75,0,14.29,1,Average score below 50%
+STU05727,Laila Helmy,Engineering Prep,Alexandria,9,43.75,0,11.11,1,Average score below 50%
+STU06684,Hana Farouk,Web Development,Qena,11,43.75,1,20.0,1,Average score below 50%
+STU04728,Sherif Hamdy,Engineering Prep,Port Said,10,43.81,1,0.0,1,Average score below 50%
+STU05668,Yahia Badr,Web Development,Gharbia,11,43.81,2,0.0,1,Average score below 50%
+STU05718,Omar Nasser,Business,Qalyubia,15,43.88,1,14.29,1,Average score below 50%
+STU01559,Sara Abdelrahman,Web Development,Faiyum,7,43.89,1,16.67,1,Average score below 50%
+STU07579,Nada Lotfy,Cyber Security,Suez,14,43.89,0,7.14,1,Average score below 50%
+STU07004,Rana Zaki,Business,Cairo,13,43.9,0,0.0,1,Average score below 50%
+STU06367,Ramy Salem,Business,Giza,12,43.92,1,36.36,1,Average score below 50%
+STU01373,Salma Ibrahim,Data Science,Alexandria,15,43.95,0,13.33,1,Average score below 50%
+STU00664,Ahmed Fathy,Data Science,Giza,8,43.96,0,25.0,1,Average score below 50%
+STU07132,Nada Abdelrahman,Data Science,Dakahlia,10,43.96,1,11.11,1,Average score below 50%
+STU02124,Menna Fathy,Data Science,Giza,15,43.99,1,28.57,1,Average score below 50%
+STU06114,Seif Mahmoud,Cyber Security,Qalyubia,7,44.0,0,0.0,1,Average score below 50%
+STU04641,Ahmed Farouk,Data Science,Gharbia,13,44.06,0,23.08,1,Average score below 50%
+STU05620,Hana Farouk,Data Science,Dakahlia,8,44.06,0,12.5,1,Average score below 50%
+STU01277,Ali Salem,Business,Alexandria,11,44.08,0,18.18,1,Average score below 50%
+STU02173,Asmaa Hamdy,Data Science,Assiut,12,44.08,0,16.67,1,Average score below 50%
+STU00344,Sara Ragab,Business,Monufia,11,44.09,0,27.27,1,Average score below 50%
+STU04754,Asmaa Taha,Business,Cairo,13,44.11,0,23.08,1,Average score below 50%
+STU04562,Hazem Ali,Web Development,Assiut,11,44.13,0,0.0,1,Average score below 50%
+STU07164,Walid Badr,Engineering Prep,Sharqia,4,44.13,0,0.0,1,Average score below 50%
+STU08813,Marwan Salem,Web Development,Beheira,9,44.14,1,12.5,1,Average score below 50%
+STU01235,Hagar Helmy,Web Development,Giza,9,44.17,0,33.33,1,Average score below 50%
+STU04121,Fatma Hamdy,Business,Dakahlia,14,44.2,1,7.69,1,Average score below 50%
+STU01417,Ali Lotfy,Web Development,Qalyubia,11,44.21,0,18.18,1,Average score below 50%
+STU07649,Hazem Mostafa,Engineering Prep,Cairo,9,44.21,1,25.0,1,Average score below 50%
+STU01688,Rania Mostafa,Engineering Prep,Giza,8,44.22,0,25.0,1,Average score below 50%
+STU07181,Marwa Abdallah,Web Development,Sharqia,9,44.22,0,11.11,1,Average score below 50%
+STU02785,Fady Kamal,Cyber Security,Monufia,14,44.23,1,0.0,1,Average score below 50%
+STU03465,Hagar Taha,Business,Giza,16,44.23,1,6.67,1,Average score below 50%
+STU01737,Rania Abdelrahman,Data Science,Giza,11,44.25,0,18.18,1,Average score below 50%
+STU07600,Khaled Abdelrahman,Business,Giza,14,44.25,0,7.14,1,Average score below 50%
+STU00235,Ali Gamal,Data Science,Cairo,10,44.29,1,11.11,1,Average score below 50%
+STU03884,Amira Helmy,Web Development,Qena,9,44.29,0,11.11,1,Average score below 50%
+STU06648,Seif Fathy,Cyber Security,Cairo,13,44.3,0,7.69,1,Average score below 50%
+STU05053,Mona Morsy,Data Science,Cairo,9,44.31,0,22.22,1,Average score below 50%
+STU02010,Mostafa Mostafa,Data Science,Giza,9,44.38,2,14.29,1,Average score below 50%
+STU03774,Esraa Hegazy,Web Development,Ismailia,8,44.38,0,12.5,1,Average score below 50%
+STU06103,Malak Badr,Engineering Prep,Alexandria,9,44.38,2,0.0,1,Average score below 50%
+STU07844,Yahia Salem,Data Science,Cairo,10,44.39,0,11.11,1,Average score below 50%
+STU08136,Ali Hegazy,Business,Cairo,11,44.4,0,27.27,1,Average score below 50%
+STU00774,Walid Kamal,Data Science,Giza,12,44.43,0,8.33,1,Average score below 50%
+STU07932,Omar Ragab,Web Development,Giza,10,44.46,0,30.0,1,Average score below 50%
+STU01147,Sherif Lotfy,Data Science,Ismailia,15,44.49,1,7.14,1,Average score below 50%
+STU02030,Ayman Lotfy,Business,Sharqia,12,44.5,1,18.18,1,Average score below 50%
+STU04904,Mahmoud Ibrahim,Business,Dakahlia,19,44.5,1,27.78,1,Average score below 50%
+STU05153,Yasmin Ali,Cyber Security,Alexandria,6,44.5,0,0.0,1,Average score below 50%
+STU05754,Laila Helmy,Web Development,Cairo,11,44.5,0,10.0,1,Average score below 50%
+STU01118,Ramy Lotfy,Business,Cairo,15,44.51,1,0.0,1,Average score below 50%
+STU01320,Ahmed Helmy,Cyber Security,Cairo,10,44.52,0,20.0,1,Average score below 50%
+STU00076,Hagar Lotfy,Engineering Prep,Damietta,12,44.54,0,25.0,1,Average score below 50%
+STU07069,Ibrahim Abdelrahman,Web Development,Sharqia,14,44.55,0,0.0,1,Average score below 50%
+STU06701,Rania Hassan,Business,Ismailia,10,44.56,1,0.0,1,Average score below 50%
+STU04501,Ahmed Nasser,Data Science,Giza,13,44.63,0,7.69,1,Average score below 50%
+STU07639,Hazem Ragab,Business,Gharbia,21,44.63,0,25.0,1,Average score below 50%
+STU04563,Doaa Gamal,Data Science,Alexandria,17,44.64,1,18.75,1,Average score below 50%
+STU03410,Malak Ashraf,Data Science,Dakahlia,11,44.65,1,30.0,1,Average score below 50%
+STU03408,Nada Hamdy,Cyber Security,Cairo,5,44.67,1,0.0,1,Average score below 50%
+STU06797,Habiba Helmy,Web Development,Damietta,11,44.68,0,27.27,1,Average score below 50%
+STU02221,Reem Gamal,Cyber Security,Faiyum,13,44.69,1,33.33,1,Average score below 50%
+STU07988,Youssef Soliman,Business,Beheira,8,44.69,0,12.5,1,Average score below 50%
+STU05007,Omar Mostafa,Cyber Security,Cairo,14,44.74,0,7.14,1,Average score below 50%
+STU08803,Salma Badr,Data Science,Minya,11,44.75,0,18.18,1,Average score below 50%
+STU08963,Mahmoud Hamdy,Web Development,Beheira,8,44.75,0,0.0,1,Average score below 50%
+STU05741,Asmaa Fathy,Business,Cairo,8,44.76,0,12.5,1,Average score below 50%
+STU07852,Heba Ragab,Data Science,Giza,8,44.76,0,12.5,1,Average score below 50%
+STU03079,Ahmed Helmy,Data Science,Minya,7,44.81,0,14.29,1,Average score below 50%
+STU01142,Nader Ragab,Web Development,Beheira,14,44.82,1,15.38,1,Average score below 50%
+STU03175,Ayman Hamdy,Data Science,Giza,11,44.83,1,30.0,1,Average score below 50%
+STU01278,Mohamed Salem,Engineering Prep,Sharqia,8,44.84,0,37.5,1,Average score below 50%
+STU02016,Nader Shawky,Data Science,Sharqia,13,44.85,0,23.08,1,Average score below 50%
+STU03042,Hossam Taha,Web Development,Alexandria,14,44.85,0,21.43,1,Average score below 50%
+STU08843,Yahia Saied,Cyber Security,Luxor,7,44.86,0,0.0,1,Average score below 50%
+STU02424,Hany Fathy,Cyber Security,Sharqia,10,44.88,0,0.0,1,Average score below 50%
+STU05419,Habiba Gamal,Data Science,Cairo,7,44.88,1,16.67,1,Average score below 50%
+STU00655,Fatma Shawky,Cyber Security,Minya,12,44.89,0,8.33,1,Average score below 50%
+STU00263,Doaa Abdelrahman,Engineering Prep,Damietta,16,44.9,1,20.0,1,Average score below 50%
+STU08241,Hagar Abdelrahman,Business,Cairo,10,44.9,1,11.11,1,Average score below 50%
+STU08811,Walid Said,Engineering Prep,Beheira,13,44.9,0,15.38,1,Average score below 50%
+STU05465,Hana Hassan,Data Science,Cairo,14,44.91,2,33.33,1,Average score below 50%
+STU05838,Dina Zaki,Business,Dakahlia,10,44.94,1,11.11,1,Average score below 50%
+STU07548,Yahia Salem,Business,Cairo,17,44.94,0,17.65,1,Average score below 50%
+STU00913,Nader Shawky,Engineering Prep,Giza,14,44.96,0,0.0,1,Average score below 50%
+STU02820,Menna Taha,Data Science,Qalyubia,14,44.99,1,0.0,1,Average score below 50%
+STU01705,Samy Ali,Web Development,Gharbia,5,45.0,1,0.0,1,Average score below 50%
+STU02761,Esraa Lotfy,Business,Giza,7,45.0,1,16.67,1,Average score below 50%
+STU02810,Sherif Soliman,Data Science,Port Said,4,45.0,0,25.0,1,Average score below 50%
+STU05433,Asmaa Fouad,Business,Sharqia,3,45.0,0,0.0,1,Average score below 50%
+STU05583,Menna Gamal,Cyber Security,Cairo,13,45.0,0,0.0,1,Average score below 50%
+STU05709,Sherif Soliman,Business,Cairo,9,45.0,1,28.57,1,Average score below 50%
+STU06683,Habiba Mansour,Cyber Security,Cairo,6,45.0,0,16.67,1,Average score below 50%
+STU06823,Bassem Gamal,Data Science,Damietta,7,45.0,0,14.29,1,Average score below 50%
+STU07218,Omar Taha,Data Science,Aswan,4,45.0,0,25.0,1,Average score below 50%
+STU04050,Menna Taha,Business,Suez,10,45.02,0,30.0,1,Average score below 50%
+STU04930,Karim Hamdy,Cyber Security,Giza,10,45.03,2,0.0,1,Average score below 50%
+STU00363,Hany Shawky,Data Science,Qalyubia,13,45.04,0,7.69,1,Average score below 50%
+STU00204,Yahia Mansour,Data Science,Giza,16,45.06,1,26.67,1,Average score below 50%
+STU02298,Doaa Helmy,Data Science,Alexandria,7,45.07,0,0.0,1,Average score below 50%
+STU08611,Mariam Shawky,Data Science,Ismailia,11,45.09,0,9.09,1,Average score below 50%
+STU01240,Nesma Soliman,Cyber Security,Minya,8,45.1,0,12.5,1,Average score below 50%
+STU05877,Samy Mostafa,Business,Alexandria,11,45.14,2,0.0,1,Average score below 50%
+STU07889,Reem Morsy,Business,Gharbia,20,45.14,1,15.79,1,Average score below 50%
+STU01000,Nader Soliman,Cyber Security,Alexandria,10,45.15,0,10.0,1,Average score below 50%
+STU08996,Hossam Said,Business,Alexandria,16,45.17,1,0.0,1,Average score below 50%
+STU01765,Rania Fathy,Cyber Security,Cairo,8,45.18,1,0.0,1,Average score below 50%
+STU07847,Hazem Badr,Data Science,Cairo,12,45.18,1,18.18,1,Average score below 50%
+STU03783,Islam Mansour,Web Development,Giza,14,45.21,1,30.77,1,Average score below 50%
+STU05917,Reem Ibrahim,Data Science,Cairo,13,45.24,0,23.08,1,Average score below 50%
+STU04689,Reem Shawky,Data Science,Gharbia,13,45.25,2,27.27,1,Average score below 50%
+STU05083,Marwan Nasser,Business,Alexandria,14,45.25,1,7.69,1,Average score below 50%
+STU07534,Mahmoud Morsy,Cyber Security,Giza,14,45.26,1,23.08,1,Average score below 50%
+STU01961,Hana Gamal,Business,Alexandria,3,45.28,0,33.33,1,Average score below 50%
+STU02694,Aya Zaki,Web Development,Alexandria,6,45.28,0,0.0,1,Average score below 50%
+STU08709,Hassan Mostafa,Data Science,Dakahlia,12,45.28,1,20.0,1,Average score below 50%
+STU05557,Khaled Ali,Web Development,Monufia,8,45.31,0,0.0,1,Average score below 50%
+STU05088,Dina Abdelrahman,Engineering Prep,Gharbia,11,45.39,0,9.09,1,Average score below 50%
+STU00961,Seif Hassan,Engineering Prep,Giza,7,45.42,0,0.0,1,Average score below 50%
+STU00248,Adham Ashraf,Cyber Security,Alexandria,16,45.44,2,7.14,1,Average score below 50%
+STU01879,Hossam Morsy,Data Science,Beheira,12,45.45,1,27.27,1,Average score below 50%
+STU02267,Noha Said,Business,Giza,14,45.45,1,7.69,1,Average score below 50%
+STU03966,Marwan Saied,Business,Sharqia,9,45.48,1,12.5,1,Average score below 50%
+STU08739,Malak Zaki,Cyber Security,Damietta,8,45.48,0,25.0,1,Average score below 50%
+STU00101,Adham Ali,Business,Sharqia,11,45.5,0,27.27,1,Average score below 50%
+STU00249,Farida Kamal,Engineering Prep,Dakahlia,13,45.5,1,9.09,1,Average score below 50%
+STU00564,Farida Kamal,Engineering Prep,Sharqia,9,45.5,1,12.5,1,Average score below 50%
+STU03701,Ali Kamal,Engineering Prep,Aswan,12,45.5,1,18.18,1,Average score below 50%
+STU00464,Heba Badr,Data Science,Beheira,8,45.55,1,14.29,1,Average score below 50%
+STU00871,Omar Saied,Data Science,Alexandria,17,45.55,2,20.0,1,Average score below 50%
+STU04429,Aya Taha,Web Development,Gharbia,13,45.56,0,7.69,1,Average score below 50%
+STU05014,Dina Ashraf,Web Development,Qalyubia,9,45.56,0,11.11,1,Average score below 50%
+STU05313,Salma Hamdy,Engineering Prep,Cairo,9,45.56,0,22.22,1,Average score below 50%
+STU08368,Walid Zaki,Business,Cairo,13,45.57,1,16.67,1,Average score below 50%
+STU05537,Aya Saied,Web Development,Dakahlia,8,45.6,1,14.29,1,Average score below 50%
+STU08012,Dina Hegazy,Cyber Security,Minya,13,45.6,0,7.69,1,Average score below 50%
+STU08983,Ibrahim Nasser,Business,Beheira,15,45.6,1,7.14,1,Average score below 50%
+STU03729,Khaled Salem,Web Development,Dakahlia,7,45.63,2,20.0,1,Average score below 50%
+STU01035,Salma Taha,Cyber Security,Assiut,20,45.65,0,20.0,1,Average score below 50%
+STU01414,Jana Farouk,Business,Cairo,8,45.67,1,0.0,1,Average score below 50%
+STU06056,Walid Ali,Web Development,Minya,12,45.67,1,27.27,1,Average score below 50%
+STU08396,Sherif Mansour,Business,Sohag,13,45.68,0,0.0,1,Average score below 50%
+STU01365,Shaimaa Nasser,Engineering Prep,Alexandria,10,45.69,1,11.11,1,Average score below 50%
+STU08673,Fady Mostafa,Web Development,Monufia,10,45.69,0,20.0,1,Average score below 50%
+STU05154,Nada Helmy,Engineering Prep,Cairo,13,45.7,0,15.38,1,Average score below 50%
+STU03170,Ibrahim Amin,Web Development,Cairo,16,45.73,0,18.75,1,Average score below 50%
+STU06923,Bassem Fouad,Data Science,Giza,7,45.75,1,16.67,1,Average score below 50%
+STU01308,Mariam Mostafa,Web Development,Minya,17,45.8,1,13.33,1,Average score below 50%
+STU05780,Habiba Amin,Data Science,Qalyubia,10,45.83,1,22.22,1,Average score below 50%
+STU07647,Habiba Ragab,Cyber Security,Giza,9,45.83,1,0.0,1,Average score below 50%
+STU03534,Heba Helmy,Cyber Security,Damietta,10,45.86,0,0.0,1,Average score below 50%
+STU05078,Salma Mahmoud,Web Development,Alexandria,11,45.87,0,9.09,1,Average score below 50%
+STU03602,Hany Mostafa,Cyber Security,Cairo,10,45.88,1,0.0,1,Average score below 50%
+STU00904,Islam Amin,Web Development,Cairo,8,45.9,1,28.57,1,Average score below 50%
+STU07828,Yasmin Zaki,Data Science,Monufia,5,45.9,0,0.0,1,Average score below 50%
+STU01276,Yasmin Ali,Business,Alexandria,8,45.91,0,0.0,1,Average score below 50%
+STU04194,Sara Saied,Engineering Prep,Gharbia,14,45.93,0,14.29,1,Average score below 50%
+STU08492,Hagar Mansour,Web Development,Ismailia,9,45.93,0,11.11,1,Average score below 50%
+STU08055,Nader Morsy,Business,Port Said,13,45.94,1,16.67,1,Average score below 50%
+STU08255,Mostafa Badr,Data Science,Beheira,11,45.98,0,18.18,1,Average score below 50%
+STU05524,Walid Helmy,Data Science,Sharqia,16,46.03,1,20.0,1,Average score below 50%
+STU00957,Shaimaa Nasser,Data Science,Alexandria,8,46.04,0,0.0,1,Average score below 50%
+STU05924,Malak Kamal,Data Science,Minya,12,46.04,0,25.0,1,Average score below 50%
+STU06156,Rana Mostafa,Business,Suez,14,46.1,0,14.29,1,Average score below 50%
+STU06481,Hazem Hassan,Engineering Prep,Giza,13,46.1,1,8.33,1,Average score below 50%
+STU03524,Reem Ragab,Cyber Security,Giza,7,46.14,0,0.0,1,Average score below 50%
+STU05967,Farida Shawky,Cyber Security,Giza,17,46.14,2,13.33,1,Average score below 50%
+STU02755,Amr Amin,Engineering Prep,Damietta,12,46.18,0,16.67,1,Average score below 50%
+STU02525,Laila Nasser,Engineering Prep,Minya,8,46.21,1,14.29,1,Average score below 50%
+STU00033,Hossam Saied,Business,Sharqia,10,46.22,0,20.0,1,Average score below 50%
+STU07943,Heba Zaki,Cyber Security,Dakahlia,13,46.22,2,36.36,1,Average score below 50%
+STU00059,Islam Ragab,Data Science,Cairo,6,46.25,0,16.67,1,Average score below 50%
+STU00646,Omar Mansour,Web Development,Dakahlia,6,46.25,0,16.67,1,Average score below 50%
+STU01602,Nour Ragab,Cyber Security,Gharbia,5,46.25,0,0.0,1,Average score below 50%
+STU03041,Ibrahim Amin,Data Science,Sharqia,8,46.25,1,14.29,1,Average score below 50%
+STU03882,Tarek Shawky,Business,Cairo,8,46.25,0,12.5,1,Average score below 50%
+STU04475,Mahmoud Badr,Data Science,Ismailia,10,46.25,0,0.0,1,Average score below 50%
+STU01991,Doaa Hamdy,Cyber Security,Monufia,11,46.28,0,27.27,1,Average score below 50%
+STU03996,Bassem Kamal,Data Science,Giza,12,46.28,0,16.67,1,Average score below 50%
+STU00804,Hany Salem,Business,Qalyubia,9,46.29,0,11.11,1,Average score below 50%
+STU05995,Reem Amin,Web Development,Dakahlia,6,46.3,0,33.33,1,Average score below 50%
+STU07736,Bassem Salem,Business,Sharqia,14,46.32,1,15.38,1,Average score below 50%
+STU04395,Menna Ashraf,Web Development,Cairo,20,46.33,2,11.11,1,Average score below 50%
+STU01600,Walid Ragab,Business,Sharqia,10,46.35,0,0.0,1,Average score below 50%
+STU04129,Ziad Soliman,Web Development,Dakahlia,11,46.35,1,0.0,1,Average score below 50%
+STU03556,Ibrahim Mansour,Business,Giza,6,46.36,1,20.0,1,Average score below 50%
+STU07052,Salma Ashraf,Web Development,Cairo,13,46.39,0,15.38,1,Average score below 50%
+STU05953,Shaimaa Hegazy,Data Science,Alexandria,9,46.41,0,22.22,1,Average score below 50%
+STU08358,Jana Helmy,Web Development,Alexandria,13,46.42,0,15.38,1,Average score below 50%
+STU02054,Nader Gamal,Data Science,Dakahlia,16,46.43,0,37.5,1,Average score below 50%
+STU03246,Adham Saied,Business,Sohag,9,46.43,2,14.29,1,Average score below 50%
+STU05278,Bassem Salem,Cyber Security,Gharbia,11,46.5,1,0.0,1,Average score below 50%
+STU05745,Marwan Hamdy,Web Development,Giza,11,46.5,0,0.0,1,Average score below 50%
+STU07269,Amira Said,Business,Cairo,8,46.5,2,33.33,1,Average score below 50%
+STU08103,Youssef Mahmoud,Data Science,Giza,12,46.52,1,9.09,1,Average score below 50%
+STU06918,Marwa Abdelrahman,Engineering Prep,Qalyubia,11,46.54,0,0.0,1,Average score below 50%
+STU05221,Farida Fouad,Data Science,Qalyubia,14,46.56,1,7.69,1,Average score below 50%
+STU07551,Samy Farouk,Data Science,Cairo,8,46.57,1,14.29,1,Average score below 50%
+STU05227,Nour Said,Data Science,Alexandria,14,46.58,0,14.29,1,Average score below 50%
+STU07210,Bassem Said,Web Development,Alexandria,14,46.62,0,28.57,1,Average score below 50%
+STU06126,Nada Fathy,Web Development,Sharqia,11,46.63,0,9.09,1,Average score below 50%
+STU08784,Yasmin Mostafa,Cyber Security,Beheira,11,46.63,1,20.0,1,Average score below 50%
+STU08991,Samy Helmy,Web Development,Gharbia,11,46.65,0,9.09,1,Average score below 50%
+STU02677,Fady Hegazy,Web Development,Port Said,11,46.67,2,0.0,1,Average score below 50%
+STU07223,Nada Saied,Business,Monufia,8,46.67,1,14.29,1,Average score below 50%
+STU02004,Ziad Fouad,Engineering Prep,Qalyubia,7,46.68,0,0.0,1,Average score below 50%
+STU05138,Ramy Hegazy,Engineering Prep,Minya,8,46.72,0,25.0,1,Average score below 50%
+STU00089,Youssef Mahmoud,Data Science,Alexandria,13,46.75,1,8.33,1,Average score below 50%
+STU00302,Omar Hegazy,Data Science,Alexandria,10,46.78,1,33.33,1,Average score below 50%
+STU06094,Nada Taha,Business,Minya,13,46.79,0,15.38,1,Average score below 50%
+STU08024,Rania Shawky,Web Development,Giza,16,46.79,1,20.0,1,Average score below 50%
+STU01057,Marwan Soliman,Cyber Security,Sohag,12,46.82,1,9.09,1,Average score below 50%
+STU01558,Amira Soliman,Web Development,Giza,6,46.88,0,0.0,1,Average score below 50%
+STU05868,Khaled Ibrahim,Business,Dakahlia,11,46.88,0,9.09,1,Average score below 50%
+STU00781,Ali Fouad,Engineering Prep,Qalyubia,13,46.89,2,18.18,1,Average score below 50%
+STU05198,Dina Ali,Web Development,Qalyubia,18,46.89,1,5.88,1,Average score below 50%
+STU00910,Rania Farouk,Cyber Security,Alexandria,9,46.91,0,11.11,1,Average score below 50%
+STU02289,Hana Abdelrahman,Engineering Prep,Cairo,10,46.91,0,30.0,1,Average score below 50%
+STU07302,Sherif Abdallah,Data Science,Cairo,17,46.92,1,12.5,1,Average score below 50%
+STU01595,Karim Helmy,Data Science,Alexandria,13,46.93,0,30.77,1,Average score below 50%
+STU03941,Omar Abdelrahman,Web Development,Dakahlia,11,46.93,1,30.0,1,Average score below 50%
+STU01513,Asmaa Hegazy,Web Development,Sharqia,14,46.94,0,33.33,1,Average score below 50%
+STU04897,Mariam Farouk,Business,Beheira,8,46.95,1,14.29,1,Average score below 50%
+STU04684,Farida Gamal,Cyber Security,Cairo,17,46.96,1,18.75,1,Average score below 50%
+STU02012,Hany Lotfy,Cyber Security,Sharqia,11,46.97,0,18.18,1,Average score below 50%
+STU04371,Khaled Mostafa,Web Development,Sharqia,12,46.97,1,9.09,1,Average score below 50%
+STU04726,Marwa Hegazy,Data Science,Monufia,3,47.0,0,33.33,1,Average score below 50%
+STU05777,Aya Ibrahim,Business,Sohag,8,47.0,1,14.29,1,Average score below 50%
+STU07249,Laila Salem,Cyber Security,Cairo,13,47.0,1,16.67,1,Average score below 50%
+STU06970,Khaled Mansour,Data Science,Assiut,13,47.01,0,15.38,1,Average score below 50%
+STU05082,Malak Fouad,Data Science,Cairo,13,47.05,1,16.67,1,Average score below 50%
+STU05653,Samy Amin,Data Science,Giza,11,47.05,0,18.18,1,Average score below 50%
+STU00867,Asmaa Nasser,Web Development,Cairo,7,47.07,0,28.57,1,Average score below 50%
+STU07335,Marwan Gamal,Data Science,Giza,8,47.07,0,0.0,1,Average score below 50%
+STU00215,Khaled Nasser,Data Science,Dakahlia,11,47.08,1,20.0,1,Average score below 50%
+STU07182,Ali Helmy,Data Science,Qena,9,47.13,0,12.5,1,Average score below 50%
+STU05866,Fady Lotfy,Engineering Prep,Cairo,14,47.15,2,16.67,1,Average score below 50%
+STU03636,Bassem Abdallah,Web Development,Beheira,14,47.17,1,7.69,1,Average score below 50%
+STU04600,Yasmin Salem,Data Science,Alexandria,14,47.19,0,21.43,1,Average score below 50%
+STU04973,Fady Shawky,Cyber Security,Qena,16,47.2,0,6.25,1,Average score below 50%
+STU00956,Esraa Salem,Web Development,Gharbia,20,47.21,1,15.79,1,Average score below 50%
+STU04262,Hazem Hassan,Business,Alexandria,14,47.22,1,23.08,1,Average score below 50%
+STU06608,Seif Hegazy,Web Development,Cairo,12,47.22,2,20.0,1,Average score below 50%
+STU05596,Omar Amin,Data Science,Monufia,15,47.26,1,7.69,1,Average score below 50%
+STU06756,Nada Helmy,Web Development,Cairo,13,47.26,0,18.18,1,Average score below 50%
+STU02082,Nour Farouk,Web Development,Port Said,11,47.27,2,22.22,1,Average score below 50%
+STU08229,Malak Kamal,Data Science,Minya,11,47.27,0,18.18,1,Average score below 50%
+STU01478,Dina Ali,Engineering Prep,Cairo,10,47.28,2,0.0,1,Average score below 50%
+STU00100,Mohamed Taha,Engineering Prep,Beheira,7,47.29,0,0.0,1,Average score below 50%
+STU04488,Marwan Lotfy,Web Development,Monufia,10,47.31,2,0.0,1,Average score below 50%
+STU05134,Fatma Mahmoud,Cyber Security,Alexandria,9,47.31,0,33.33,1,Average score below 50%
+STU04738,Hassan Zaki,Data Science,Ismailia,14,47.33,1,7.69,1,Average score below 50%
+STU06588,Omar Ibrahim,Engineering Prep,Cairo,10,47.34,0,20.0,1,Average score below 50%
+STU04060,Menna Kamal,Cyber Security,Cairo,11,47.35,0,9.09,1,Average score below 50%
+STU01895,Amira Fouad,Web Development,Giza,15,47.36,0,0.0,1,Average score below 50%
+STU03956,Doaa Said,Web Development,Cairo,9,47.36,1,0.0,1,Average score below 50%
+STU02841,Mona Mahmoud,Business,Assiut,13,47.37,0,10.0,1,Average score below 50%
+STU04095,Dina Hamdy,Engineering Prep,Gharbia,16,47.38,0,25.0,1,Average score below 50%
+STU02043,Hagar Badr,Data Science,Alexandria,12,47.4,0,16.67,1,Average score below 50%
+STU05317,Menna Farouk,Business,Cairo,13,47.41,0,7.69,1,Average score below 50%
+STU04784,Laila Nasser,Engineering Prep,Dakahlia,14,47.42,1,23.08,1,Average score below 50%
+STU03366,Ahmed Ragab,Web Development,Cairo,15,47.43,0,13.33,1,Average score below 50%
+STU02899,Mona Badr,Data Science,Cairo,15,47.44,0,26.67,1,Average score below 50%
+STU06337,Mostafa Soliman,Data Science,Gharbia,14,47.47,1,15.38,1,Average score below 50%
+STU01261,Yasmin Soliman,Web Development,Cairo,8,47.5,0,12.5,1,Average score below 50%
+STU02888,Malak Ragab,Data Science,Cairo,8,47.5,0,0.0,1,Average score below 50%
+STU07012,Rana Fathy,Cyber Security,Ismailia,10,47.5,0,20.0,1,Average score below 50%
+STU07696,Nesma Ali,Business,Sharqia,13,47.5,0,7.69,1,Average score below 50%
+STU03716,Mona Hamdy,Data Science,Sohag,14,47.52,0,0.0,1,Average score below 50%
+STU03020,Reem Morsy,Data Science,Cairo,13,47.55,2,0.0,1,Average score below 50%
+STU02076,Amira Fouad,Business,Cairo,10,47.56,0,10.0,1,Average score below 50%
+STU00277,Ramy Salem,Data Science,Sharqia,10,47.58,0,10.0,1,Average score below 50%
+STU08617,Nada Ragab,Data Science,Sharqia,14,47.59,1,15.38,1,Average score below 50%
+STU06975,Omar Abdelrahman,Business,Qena,8,47.62,0,0.0,1,Average score below 50%
+STU07938,Noha Salem,Web Development,Port Said,11,47.63,1,20.0,1,Average score below 50%
+STU07467,Ibrahim Fouad,Business,Alexandria,9,47.64,0,0.0,1,Average score below 50%
+STU05793,Marwa Abdallah,Business,Monufia,8,47.67,1,14.29,1,Average score below 50%
+STU08716,Sherif Nasser,Engineering Prep,Alexandria,16,47.67,0,18.75,1,Average score below 50%
+STU00651,Hossam Saied,Data Science,Cairo,13,47.69,0,15.38,1,Average score below 50%
+STU06592,Bassem Saied,Data Science,Damietta,12,47.69,0,8.33,1,Average score below 50%
+STU05305,Fatma Badr,Data Science,Alexandria,8,47.71,0,12.5,1,Average score below 50%
+STU06670,Dina Mahmoud,Cyber Security,Damietta,8,47.71,0,25.0,1,Average score below 50%
+STU07687,Aya Fouad,Cyber Security,Aswan,10,47.71,1,11.11,1,Average score below 50%
+STU08353,Menna Fouad,Cyber Security,Alexandria,8,47.71,1,0.0,1,Average score below 50%
+STU03319,Ziad Farouk,Web Development,Sohag,7,47.72,1,0.0,1,Average score below 50%
+STU07340,Yasmin Fathy,Web Development,Sharqia,10,47.73,0,0.0,1,Average score below 50%
+STU00602,Yasmin Fathy,Cyber Security,Aswan,10,47.75,0,20.0,1,Average score below 50%
+STU05322,Menna Zaki,Web Development,Cairo,14,47.77,0,0.0,1,Average score below 50%
+STU01779,Mariam Hegazy,Cyber Security,Cairo,9,47.78,0,0.0,1,Average score below 50%
+STU01449,Samy Helmy,Business,Cairo,20,47.79,2,16.67,1,Average score below 50%
+STU03908,Nada Amin,Data Science,Giza,13,47.81,0,0.0,1,Average score below 50%
+STU08128,Nour Hassan,Business,Gharbia,10,47.81,2,12.5,1,Average score below 50%
+STU05968,Ayman Saied,Data Science,Sohag,17,47.83,1,0.0,1,Average score below 50%
+STU07239,Khaled Mostafa,Engineering Prep,Beheira,14,47.83,0,14.29,1,Average score below 50%
+STU08676,Sara Fathy,Business,Sharqia,14,47.86,0,14.29,1,Average score below 50%
+STU08870,Sherif Abdallah,Data Science,Qalyubia,13,47.86,0,0.0,1,Average score below 50%
+STU05444,Tarek Saied,Engineering Prep,Cairo,11,47.88,0,18.18,1,Average score below 50%
+STU03627,Marwa Helmy,Cyber Security,Alexandria,10,47.89,0,10.0,1,Average score below 50%
+STU04337,Sara Saied,Web Development,Monufia,10,47.91,0,20.0,1,Average score below 50%
+STU04998,Malak Ragab,Business,Minya,9,47.92,1,0.0,1,Average score below 50%
+STU00324,Amr Badr,Data Science,Alexandria,8,47.94,0,25.0,1,Average score below 50%
+STU06551,Bassem Saied,Web Development,Gharbia,11,47.94,0,9.09,1,Average score below 50%
+STU00883,Adham Badr,Engineering Prep,Ismailia,11,47.96,0,0.0,1,Average score below 50%
+STU06914,Hassan Ibrahim,Business,Minya,18,47.96,1,5.88,1,Average score below 50%
+STU05139,Sherif Mansour,Business,Giza,11,47.98,0,27.27,1,Average score below 50%
+STU07211,Islam Abdelrahman,Business,Cairo,7,47.98,0,0.0,1,Average score below 50%
+STU06548,Islam Lotfy,Engineering Prep,Qalyubia,18,47.99,0,16.67,1,Average score below 50%
+STU03757,Marwa Hamdy,Data Science,Ismailia,9,48.0,0,22.22,1,Average score below 50%
+STU08415,Omar Gamal,Data Science,Beheira,10,48.0,0,0.0,1,Average score below 50%
+STU06066,Karim Fouad,Data Science,Cairo,15,48.04,0,0.0,1,Average score below 50%
+STU07338,Yahia Taha,Web Development,Cairo,12,48.04,1,18.18,1,Average score below 50%
+STU07613,Marwan Ragab,Data Science,Dakahlia,15,48.04,0,14.29,1,Average score below 50%
+STU06553,Walid Hamdy,Web Development,Cairo,7,48.05,1,0.0,1,Average score below 50%
+STU07281,Marwan Mansour,Web Development,Port Said,7,48.05,0,0.0,1,Average score below 50%
+STU03045,Laila Mostafa,Business,Giza,8,48.07,0,12.5,1,Average score below 50%
+STU01971,Omar Nasser,Cyber Security,Cairo,6,48.08,0,16.67,1,Average score below 50%
+STU07308,Samy Kamal,Cyber Security,Sharqia,6,48.08,1,20.0,1,Average score below 50%
+STU01889,Nesma Salem,Data Science,Giza,8,48.11,0,25.0,1,Average score below 50%
+STU05837,Ali Saied,Engineering Prep,Port Said,9,48.13,0,33.33,1,Average score below 50%
+STU06253,Mohamed Farouk,Web Development,Qalyubia,9,48.13,0,0.0,1,Average score below 50%
+STU08637,Yahia Salem,Engineering Prep,Cairo,12,48.13,0,8.33,1,Average score below 50%
+STU06026,Aya Soliman,Data Science,Cairo,12,48.14,0,8.33,1,Average score below 50%
+STU05559,Omar Mahmoud,Engineering Prep,Ismailia,5,48.17,0,0.0,1,Average score below 50%
+STU03555,Hagar Ashraf,Cyber Security,Minya,14,48.19,1,7.69,1,Average score below 50%
+STU06846,Karim Badr,Business,Sharqia,9,48.19,0,11.11,1,Average score below 50%
+STU06294,Seif Ibrahim,Engineering Prep,Beheira,11,48.2,0,36.36,1,Average score below 50%
+STU07065,Marwan Mostafa,Data Science,Giza,8,48.21,1,0.0,1,Average score below 50%
+STU01229,Nada Ali,Data Science,Alexandria,14,48.23,1,15.38,1,Average score below 50%
+STU02150,Youssef Abdallah,Business,Alexandria,14,48.23,0,0.0,1,Average score below 50%
+STU01173,Amr Soliman,Business,Sharqia,13,48.24,0,15.38,1,Average score below 50%
+STU07539,Mariam Helmy,Data Science,Alexandria,7,48.25,0,0.0,1,Average score below 50%
+STU02152,Doaa Salem,Business,Alexandria,16,48.27,1,13.33,1,Average score below 50%
+STU02262,Hossam Mostafa,Web Development,Assiut,12,48.27,1,9.09,1,Average score below 50%
+STU06151,Esraa Hegazy,Engineering Prep,Cairo,13,48.28,0,7.69,1,Average score below 50%
+STU08262,Ibrahim Mostafa,Data Science,Qalyubia,13,48.29,1,0.0,1,Average score below 50%
+STU08290,Ibrahim Soliman,Web Development,Cairo,12,48.29,0,16.67,1,Average score below 50%
+STU02022,Ibrahim Badr,Engineering Prep,Cairo,20,48.3,0,20.0,1,Average score below 50%
+STU06866,Mariam Lotfy,Data Science,Alexandria,9,48.3,0,0.0,1,Average score below 50%
+STU08487,Jana Saied,Cyber Security,Giza,11,48.3,0,9.09,1,Average score below 50%
+STU01563,Mariam Farouk,Data Science,Qalyubia,10,48.33,1,0.0,1,Average score below 50%
+STU07246,Hazem Kamal,Data Science,Luxor,8,48.33,1,28.57,1,Average score below 50%
+STU08283,Ayman Soliman,Web Development,Alexandria,12,48.33,0,16.67,1,Average score below 50%
+STU03841,Mahmoud Mostafa,Business,Gharbia,14,48.36,1,15.38,1,Average score below 50%
+STU08919,Noha Badr,Web Development,Cairo,8,48.36,0,0.0,1,Average score below 50%
+STU05521,Hossam Farouk,Business,Alexandria,13,48.37,1,10.0,1,Average score below 50%
+STU00174,Nada Abdallah,Cyber Security,Cairo,4,48.38,0,0.0,1,Average score below 50%
+STU03282,Malak Ibrahim,Engineering Prep,Minya,13,48.38,1,16.67,1,Average score below 50%
+STU00521,Laila Said,Engineering Prep,Beheira,14,48.39,1,7.69,1,Average score below 50%
+STU00200,Shaimaa Fathy,Cyber Security,Alexandria,14,48.41,0,0.0,1,Average score below 50%
+STU07901,Ramy Hassan,Business,Minya,12,48.43,1,27.27,1,Average score below 50%
+STU08651,Mariam Morsy,Web Development,Cairo,10,48.43,1,11.11,1,Average score below 50%
+STU05767,Islam Soliman,Cyber Security,Qalyubia,10,48.44,2,0.0,1,Average score below 50%
+STU08765,Esraa Helmy,Cyber Security,Alexandria,16,48.44,0,25.0,1,Average score below 50%
+STU01938,Esraa Taha,Data Science,Cairo,12,48.5,1,9.09,1,Average score below 50%
+STU08577,Mariam Fouad,Cyber Security,Qena,11,48.5,0,0.0,1,Average score below 50%
+STU00622,Bassem Badr,Web Development,Gharbia,15,48.51,1,7.14,1,Average score below 50%
+STU04963,Asmaa Ali,Web Development,Damietta,9,48.54,0,11.11,1,Average score below 50%
+STU05260,Dina Gamal,Data Science,Alexandria,10,48.54,1,11.11,1,Average score below 50%
+STU00467,Youssef Nasser,Data Science,Port Said,8,48.56,0,12.5,1,Average score below 50%
+STU04026,Hana Ashraf,Engineering Prep,Cairo,17,48.56,1,12.5,1,Average score below 50%
+STU07949,Adham Farouk,Engineering Prep,Qena,11,48.56,1,10.0,1,Average score below 50%
+STU07334,Ahmed Hegazy,Data Science,Alexandria,8,48.57,1,0.0,1,Average score below 50%
+STU04370,Tarek Ali,Engineering Prep,Beheira,14,48.59,0,28.57,1,Average score below 50%
+STU06837,Nesma Helmy,Data Science,Aswan,19,48.6,2,0.0,1,Average score below 50%
+STU05402,Ramy Ashraf,Business,Qalyubia,10,48.61,0,10.0,1,Average score below 50%
+STU05612,Doaa Lotfy,Cyber Security,Sharqia,10,48.61,2,12.5,1,Average score below 50%
+STU03825,Mariam Hegazy,Engineering Prep,Gharbia,9,48.66,0,11.11,1,Average score below 50%
+STU01690,Yasmin Mansour,Business,Qalyubia,11,48.67,0,9.09,1,Average score below 50%
+STU06851,Shaimaa Nasser,Web Development,Giza,11,48.67,0,18.18,1,Average score below 50%
+STU07537,Jana Morsy,Business,Giza,13,48.68,1,0.0,1,Average score below 50%
+STU06279,Ali Helmy,Business,Cairo,14,48.7,1,7.69,1,Average score below 50%
+STU08636,Mona Fouad,Business,Cairo,15,48.74,0,0.0,1,Average score below 50%
+STU01725,Asmaa Hassan,Data Science,Giza,11,48.75,2,0.0,1,Average score below 50%
+STU02866,Mariam Fathy,Web Development,Minya,5,48.75,0,0.0,1,Average score below 50%
+STU02907,Amira Taha,Web Development,Cairo,3,48.75,1,0.0,1,Average score below 50%
+STU03352,Ahmed Soliman,Business,Monufia,5,48.75,0,0.0,1,Average score below 50%
+STU04003,Adham Ibrahim,Business,Giza,7,48.75,1,0.0,1,Average score below 50%
+STU06124,Hany Zaki,Cyber Security,Sohag,9,48.75,0,22.22,1,Average score below 50%
+STU07848,Hana Hegazy,Engineering Prep,Cairo,6,48.75,0,16.67,1,Average score below 50%
+STU06955,Jana Farouk,Cyber Security,Dakahlia,8,48.78,0,0.0,1,Average score below 50%
+STU06876,Marwa Zaki,Web Development,Giza,12,48.8,1,10.0,1,Average score below 50%
+STU04692,Mohamed Helmy,Data Science,Giza,10,48.81,1,11.11,1,Average score below 50%
+STU08910,Fatma Abdelrahman,Web Development,Aswan,9,48.81,0,12.5,1,Average score below 50%
+STU07208,Youssef Abdallah,Web Development,Alexandria,14,48.83,2,8.33,1,Average score below 50%
+STU05249,Heba Amin,Data Science,Ismailia,10,48.85,0,30.0,1,Average score below 50%
+STU08137,Menna Fouad,Web Development,Cairo,10,48.85,0,0.0,1,Average score below 50%
+STU04794,Shaimaa Abdelrahman,Data Science,Giza,9,48.86,0,11.11,1,Average score below 50%
+STU07636,Doaa Helmy,Cyber Security,Cairo,13,48.86,0,15.38,1,Average score below 50%
+STU00161,Nada Ali,Business,Minya,13,48.87,0,7.69,1,Average score below 50%
+STU07573,Marwa Ibrahim,Data Science,Qalyubia,11,48.88,1,10.0,1,Average score below 50%
+STU01465,Khaled Nasser,Web Development,Qalyubia,16,48.89,1,21.43,1,Average score below 50%
+STU07127,Nesma Lotfy,Web Development,Alexandria,9,48.89,0,22.22,1,Average score below 50%
+STU01332,Malak Ashraf,Web Development,Sharqia,9,48.9,0,0.0,1,Average score below 50%
+STU01450,Mona Saied,Cyber Security,Cairo,10,48.91,1,0.0,1,Average score below 50%
+STU07264,Hana Kamal,Engineering Prep,Qalyubia,15,48.92,1,14.29,1,Average score below 50%
+STU01614,Habiba Ali,Data Science,Cairo,7,48.93,0,28.57,1,Average score below 50%
+STU06999,Mona Hamdy,Cyber Security,Cairo,12,48.94,0,16.67,1,Average score below 50%
+STU00703,Fady Helmy,Web Development,Minya,12,48.95,1,18.18,1,Average score below 50%
+STU01141,Samy Zaki,Data Science,Faiyum,12,48.96,1,9.09,1,Average score below 50%
+STU02338,Mohamed Taha,Cyber Security,Alexandria,9,48.96,1,0.0,1,Average score below 50%
+STU06930,Hossam Lotfy,Web Development,Alexandria,10,48.96,0,0.0,1,Average score below 50%
+STU03388,Habiba Mansour,Engineering Prep,Alexandria,13,48.97,0,7.69,1,Average score below 50%
+STU00927,Ramy Gamal,Engineering Prep,Port Said,13,48.98,2,20.0,1,Average score below 50%
+STU02927,Sara Zaki,Engineering Prep,Cairo,10,49.0,0,0.0,1,Average score below 50%
+STU04453,Khaled Hassan,Data Science,Damietta,8,49.0,0,0.0,1,Average score below 50%
+STU06857,Tarek Fathy,Data Science,Giza,7,49.0,1,16.67,1,Average score below 50%
+STU08082,Hagar Ragab,Data Science,Beheira,9,49.0,0,11.11,1,Average score below 50%
+STU08821,Omar Nasser,Cyber Security,Alexandria,7,49.0,1,16.67,1,Average score below 50%
+STU00185,Doaa Mahmoud,Data Science,Assiut,15,49.01,0,26.67,1,Average score below 50%
+STU01064,Rana Hassan,Web Development,Sharqia,11,49.02,1,10.0,1,Average score below 50%
+STU04578,Nada Abdelrahman,Business,Sharqia,11,49.02,0,18.18,1,Average score below 50%
+STU07222,Ayman Farouk,Business,Cairo,13,49.02,0,30.77,1,Average score below 50%
+STU01580,Hagar Ibrahim,Web Development,Giza,10,49.03,1,0.0,1,Average score below 50%
+STU05706,Mahmoud Gamal,Web Development,Minya,10,49.03,0,10.0,1,Average score below 50%
+STU04027,Ali Amin,Web Development,Dakahlia,13,49.05,1,8.33,1,Average score below 50%
+STU01153,Nada Ashraf,Business,Gharbia,5,49.06,0,20.0,1,Average score below 50%
+STU01893,Nader Hegazy,Engineering Prep,Assiut,14,49.06,1,33.33,1,Average score below 50%
+STU08776,Dina Morsy,Data Science,Qalyubia,7,49.08,0,14.29,1,Average score below 50%
+STU02397,Doaa Hamdy,Engineering Prep,Cairo,11,49.09,0,0.0,1,Average score below 50%
+STU08325,Hana Kamal,Engineering Prep,Sharqia,13,49.09,2,36.36,1,Average score below 50%
+STU08240,Rana Morsy,Cyber Security,Cairo,12,49.1,1,0.0,1,Average score below 50%
+STU08423,Hazem Abdallah,Cyber Security,Cairo,11,49.12,0,20.0,1,Average score below 50%
+STU02628,Ali Abdallah,Business,Monufia,13,49.13,1,8.33,1,Average score below 50%
+STU08258,Mohamed Hassan,Engineering Prep,Beheira,17,49.13,2,20.0,1,Average score below 50%
+STU01019,Rana Helmy,Cyber Security,Cairo,11,49.16,1,11.11,1,Average score below 50%
+STU01517,Nesma Ashraf,Web Development,Giza,4,49.17,1,0.0,1,Average score below 50%
+STU02996,Khaled Zaki,Cyber Security,Beheira,12,49.17,0,16.67,1,Average score below 50%
+STU05724,Ahmed Ali,Data Science,Dakahlia,5,49.17,0,20.0,1,Average score below 50%
+STU06991,Ramy Mostafa,Data Science,Faiyum,7,49.17,0,14.29,1,Average score below 50%
+STU03204,Laila Nasser,Engineering Prep,Ismailia,13,49.2,2,18.18,1,Average score below 50%
+STU05940,Hossam Hassan,Web Development,Sharqia,10,49.22,2,25.0,1,Average score below 50%
+STU03195,Hassan Ashraf,Web Development,Giza,13,49.26,0,7.69,1,Average score below 50%
+STU02857,Hany Soliman,Data Science,Qalyubia,12,49.28,0,25.0,1,Average score below 50%
+STU02947,Sherif Saied,Engineering Prep,Suez,7,49.29,0,0.0,1,Average score below 50%
+STU07472,Mohamed Badr,Engineering Prep,Sohag,16,49.29,1,7.14,1,Average score below 50%
+STU03651,Dina Soliman,Cyber Security,Qena,13,49.3,1,8.33,1,Average score below 50%
+STU00715,Nesma Abdallah,Data Science,Sharqia,7,49.32,0,14.29,1,Average score below 50%
+STU08719,Islam Badr,Data Science,Cairo,12,49.32,1,27.27,1,Average score below 50%
+STU05985,Fady Helmy,Data Science,Monufia,7,49.33,0,14.29,1,Average score below 50%
+STU06303,Youssef Amin,Data Science,Port Said,10,49.33,0,10.0,1,Average score below 50%
+STU01654,Esraa Badr,Cyber Security,Alexandria,10,49.35,2,0.0,1,Average score below 50%
+STU04472,Hagar Soliman,Web Development,Cairo,16,49.35,0,6.25,1,Average score below 50%
+STU05292,Rania Kamal,Cyber Security,Damietta,9,49.35,0,11.11,1,Average score below 50%
+STU08224,Walid Fathy,Data Science,Sharqia,10,49.35,1,22.22,1,Average score below 50%
+STU04074,Seif Amin,Cyber Security,Faiyum,8,49.36,0,37.5,1,Average score below 50%
+STU07121,Hossam Fouad,Engineering Prep,Giza,11,49.36,0,27.27,1,Average score below 50%
+STU00619,Youssef Hegazy,Cyber Security,Beheira,9,49.38,1,0.0,1,Average score below 50%
+STU01792,Noha Abdallah,Business,Giza,10,49.38,1,33.33,1,Average score below 50%
+STU02478,Walid Soliman,Business,Sharqia,9,49.38,1,12.5,1,Average score below 50%
+STU05689,Islam Mansour,Business,Qalyubia,11,49.38,1,10.0,1,Average score below 50%
+STU07025,Fatma Mostafa,Engineering Prep,Damietta,4,49.38,0,0.0,1,Average score below 50%
+STU00585,Doaa Hassan,Business,Cairo,19,49.39,2,23.53,1,Average score below 50%
+STU06798,Fatma Fathy,Cyber Security,Ismailia,9,49.39,0,0.0,1,Average score below 50%
+STU06829,Nesma Farouk,Web Development,Alexandria,5,49.4,0,0.0,1,Average score below 50%
+STU04645,Malak Ibrahim,Web Development,Dakahlia,12,49.46,0,25.0,1,Average score below 50%
+STU04076,Karim Said,Business,Qalyubia,19,49.47,0,15.79,1,Average score below 50%
+STU02630,Mahmoud Saied,Cyber Security,Alexandria,18,49.48,1,0.0,1,Average score below 50%
+STU01325,Esraa Abdelrahman,Web Development,Assiut,12,49.5,0,16.67,1,Average score below 50%
+STU05992,Mahmoud Mansour,Data Science,Beheira,6,49.5,0,16.67,1,Average score below 50%
+STU04280,Khaled Hassan,Data Science,Cairo,15,49.51,1,14.29,1,Average score below 50%
+STU07990,Islam Mansour,Business,Giza,10,49.53,0,20.0,1,Average score below 50%
+STU01342,Ziad Hamdy,Data Science,Giza,15,49.54,1,0.0,1,Average score below 50%
+STU04839,Omar Said,Business,Sharqia,9,49.54,0,0.0,1,Average score below 50%
+STU05679,Sara Mahmoud,Web Development,Cairo,9,49.54,0,0.0,1,Average score below 50%
+STU05101,Fady Zaki,Data Science,Cairo,13,49.56,1,33.33,1,Average score below 50%
+STU05057,Nesma Saied,Web Development,Cairo,17,49.57,1,13.33,1,Average score below 50%
+STU06138,Yahia Hassan,Business,Assiut,14,49.58,0,28.57,1,Average score below 50%
+STU07486,Mariam Mansour,Business,Assiut,11,49.58,1,20.0,1,Average score below 50%
+STU08089,Menna Saied,Business,Ismailia,14,49.58,0,14.29,1,Average score below 50%
+STU06011,Mariam Lotfy,Cyber Security,Assiut,10,49.6,0,10.0,1,Average score below 50%
+STU08884,Seif Gamal,Business,Cairo,17,49.61,0,18.75,1,Average score below 50%
+STU03621,Omar Lotfy,Business,Alexandria,15,49.63,0,20.0,1,Average score below 50%
+STU04460,Fady Soliman,Business,Giza,14,49.63,2,16.67,1,Average score below 50%
+STU05424,Shaimaa Soliman,Data Science,Cairo,8,49.64,1,14.29,1,Average score below 50%
+STU00571,Ibrahim Hassan,Web Development,Cairo,12,49.65,1,9.09,1,Average score below 50%
+STU06006,Mariam Abdallah,Data Science,Cairo,13,49.67,0,30.77,1,Average score below 50%
+STU07835,Habiba Ibrahim,Data Science,Suez,13,49.67,0,38.46,1,Average score below 50%
+STU00623,Rana Mostafa,Data Science,Qalyubia,8,49.69,0,0.0,1,Average score below 50%
+STU03828,Hany Kamal,Engineering Prep,Minya,9,49.69,1,0.0,1,Average score below 50%
+STU06880,Hagar Salem,Engineering Prep,Cairo,4,49.69,0,0.0,1,Average score below 50%
+STU03109,Karim Hamdy,Data Science,Cairo,17,49.71,1,18.75,1,Average score below 50%
+STU04037,Hazem Helmy,Data Science,Gharbia,13,49.71,0,0.0,1,Average score below 50%
+STU04306,Ibrahim Hassan,Cyber Security,Gharbia,14,49.74,1,7.69,1,Average score below 50%
+STU06931,Doaa Ashraf,Cyber Security,Ismailia,10,49.74,1,11.11,1,Average score below 50%
+STU04732,Hossam Ragab,Engineering Prep,Gharbia,20,49.75,2,22.22,1,Average score below 50%
+STU05814,Ali Salem,Cyber Security,Sohag,10,49.75,1,11.11,1,Average score below 50%
+STU03988,Adham Saied,Engineering Prep,Cairo,8,49.76,0,12.5,1,Average score below 50%
+STU08895,Ayman Nasser,Data Science,Cairo,9,49.77,0,33.33,1,Average score below 50%
+STU02149,Amr Farouk,Business,Monufia,7,49.79,0,14.29,1,Average score below 50%
+STU05117,Yahia Farouk,Web Development,Cairo,11,49.79,0,0.0,1,Average score below 50%
+STU07196,Reem Ashraf,Business,Minya,14,49.79,1,15.38,1,Average score below 50%
+STU07813,Salma Hegazy,Data Science,Sohag,7,49.79,0,14.29,1,Average score below 50%
+STU04583,Hana Shawky,Web Development,Beheira,15,49.8,0,6.67,1,Average score below 50%
+STU00911,Farida Kamal,Cyber Security,Sharqia,12,49.81,0,8.33,1,Average score below 50%
+STU05502,Hossam Saied,Cyber Security,Sharqia,8,49.83,0,0.0,1,Average score below 50%
+STU06939,Ahmed Kamal,Data Science,Dakahlia,13,49.86,0,0.0,1,Average score below 50%
+STU08842,Rana Zaki,Engineering Prep,Giza,13,49.86,0,16.67,1,Average score below 50%
+STU04021,Seif Abdelrahman,Business,Sohag,16,49.88,0,0.0,1,Average score below 50%
+STU06257,Esraa Mansour,Data Science,Port Said,16,49.88,1,0.0,1,Average score below 50%
+STU06805,Mahmoud Morsy,Engineering Prep,Alexandria,10,49.9,0,30.0,1,Average score below 50%
+STU08410,Karim Mostafa,Data Science,Gharbia,12,49.9,0,33.33,1,Average score below 50%
+STU08517,Mahmoud Ibrahim,Engineering Prep,Gharbia,18,49.95,1,23.53,1,Average score below 50%
+STU06405,Sherif Taha,Business,Cairo,12,49.97,1,18.18,1,Average score below 50%
+STU00319,Ayman Kamal,Data Science,Cairo,8,50.11,1,42.86,1,40%+ late submissions
+STU06389,Reem Zaki,Web Development,Aswan,12,50.12,2,40.0,1,40%+ late submissions
+STU02213,Marwa Hassan,Data Science,Port Said,15,50.13,4,9.09,1,3+ missing assessments
+STU04922,Asmaa Zaki,Business,Dakahlia,5,50.55,0,40.0,1,40%+ late submissions
+STU05403,Nader Zaki,Business,Alexandria,9,50.67,0,44.44,1,40%+ late submissions
+STU07160,Mona Nasser,Business,Alexandria,7,51.03,1,50.0,1,40%+ late submissions
+STU03257,Sherif Abdelrahman,Engineering Prep,Giza,8,51.18,1,42.86,1,40%+ late submissions
+STU05804,Walid Badr,Engineering Prep,Cairo,13,51.41,0,46.15,1,40%+ late submissions
+STU07029,Fady Farouk,Web Development,Cairo,17,51.61,3,7.14,1,3+ missing assessments
+STU07968,Hagar Zaki,Cyber Security,Cairo,3,51.67,0,50.0,1,40%+ late submissions
+STU05605,Ziad Mahmoud,Engineering Prep,Dakahlia,10,51.72,0,50.0,1,40%+ late submissions
+STU05213,Shaimaa Fouad,Web Development,Qalyubia,8,51.79,1,42.86,1,40%+ late submissions
+STU01518,Hana Helmy,Data Science,Port Said,7,51.8,0,42.86,1,40%+ late submissions
+STU07482,Shaimaa Lotfy,Business,Giza,10,51.88,1,55.56,1,40%+ late submissions
+STU02280,Mohamed Badr,Cyber Security,Alexandria,9,51.98,0,44.44,1,40%+ late submissions
+STU02294,Nour Mahmoud,Business,Cairo,6,52.17,0,50.0,1,40%+ late submissions
+STU03796,Esraa Badr,Web Development,Cairo,11,52.52,0,45.45,1,40%+ late submissions
+STU08717,Sara Hassan,Cyber Security,Damietta,10,52.62,1,55.56,1,40%+ late submissions
+STU03330,Mostafa Zaki,Data Science,Cairo,10,53.0,3,14.29,1,3+ missing assessments
+STU02671,Hana Morsy,Data Science,Giza,10,53.29,1,44.44,1,40%+ late submissions
+STU03150,Yasmin Mostafa,Cyber Security,Qena,10,53.42,3,0.0,1,3+ missing assessments
+STU06781,Hana Ibrahim,Web Development,Gharbia,10,53.42,2,62.5,1,40%+ late submissions
+STU03238,Mariam Abdallah,Data Science,Monufia,5,53.5,0,40.0,1,40%+ late submissions
+STU06208,Amira Abdelrahman,Data Science,Alexandria,8,53.54,1,42.86,1,40%+ late submissions
+STU03124,Jana Fathy,Data Science,Alexandria,10,53.83,1,44.44,1,40%+ late submissions
+STU07674,Nour Badr,Web Development,Cairo,15,54.14,3,25.0,1,3+ missing assessments
+STU00934,Sherif Gamal,Web Development,Dakahlia,11,54.26,1,50.0,1,40%+ late submissions
+STU01366,Nada Hassan,Web Development,Suez,5,54.38,0,40.0,1,40%+ late submissions
+STU05746,Sherif Helmy,Web Development,Giza,16,54.74,3,0.0,1,3+ missing assessments
+STU06415,Walid Badr,Engineering Prep,Qalyubia,15,54.75,2,46.15,1,40%+ late submissions
+STU08857,Sherif Shawky,Business,Cairo,14,54.77,3,9.09,1,3+ missing assessments
+STU08855,Ali Helmy,Data Science,Giza,13,54.78,3,10.0,1,3+ missing assessments
+STU07927,Dina Hassan,Cyber Security,Cairo,7,54.93,0,42.86,1,40%+ late submissions
+STU00635,Yasmin Gamal,Business,Qena,2,55.0,0,100.0,1,40%+ late submissions
+STU03803,Reem Hamdy,Engineering Prep,Cairo,15,55.0,3,0.0,1,3+ missing assessments
+STU07003,Shaimaa Fouad,Data Science,Sharqia,10,55.0,1,44.44,1,40%+ late submissions
+STU07795,Fatma Mostafa,Web Development,Qalyubia,7,55.0,0,42.86,1,40%+ late submissions
+STU06450,Marwa Hamdy,Data Science,Giza,9,55.31,0,44.44,1,40%+ late submissions
+STU05989,Ziad Abdallah,Cyber Security,Port Said,7,55.39,0,42.86,1,40%+ late submissions
+STU02885,Youssef Ragab,Cyber Security,Sharqia,12,55.4,2,40.0,1,40%+ late submissions
+STU02972,Fady Fouad,Data Science,Cairo,7,55.54,0,50.0,1,40%+ late submissions
+STU03820,Sara Gamal,Data Science,Giza,10,55.63,1,44.44,1,40%+ late submissions
+STU00855,Nada Hassan,Business,Faiyum,9,55.72,1,57.14,1,40%+ late submissions
+STU08279,Ziad Nasser,Data Science,Monufia,11,55.75,1,40.0,1,40%+ late submissions
+STU02608,Hassan Nasser,Data Science,Dakahlia,16,55.79,1,40.0,1,40%+ late submissions
+STU00039,Habiba Nasser,Data Science,Sharqia,6,55.83,1,40.0,1,40%+ late submissions
+STU03674,Tarek Fathy,Cyber Security,Faiyum,5,55.83,0,40.0,1,40%+ late submissions
+STU03166,Karim Salem,Data Science,Qena,9,56.0,3,0.0,1,3+ missing assessments
+STU07842,Ahmed Abdelrahman,Business,Monufia,15,56.11,3,25.0,1,3+ missing assessments
+STU00134,Nader Soliman,Cyber Security,Cairo,6,56.25,0,50.0,1,40%+ late submissions
+STU04208,Jana Badr,Business,Alexandria,7,56.49,0,42.86,1,40%+ late submissions
+STU08275,Dina Lotfy,Cyber Security,Dakahlia,11,56.53,3,12.5,1,3+ missing assessments
+STU04377,Samy Fouad,Business,Sharqia,6,56.67,0,40.0,1,40%+ late submissions
+STU02552,Ibrahim Saied,Engineering Prep,Giza,7,56.74,0,42.86,1,40%+ late submissions
+STU06856,Mariam Soliman,Web Development,Giza,11,57.08,1,40.0,1,40%+ late submissions
+STU07048,Ibrahim Morsy,Business,Giza,7,57.08,0,42.86,1,40%+ late submissions
+STU07450,Sara Morsy,Business,Alexandria,9,57.44,0,44.44,1,40%+ late submissions
+STU02487,Dina Ali,Engineering Prep,Qalyubia,13,57.46,0,46.15,1,40%+ late submissions
+STU05795,Mahmoud Said,Cyber Security,Qalyubia,5,57.5,0,40.0,1,40%+ late submissions
+STU02954,Seif Hamdy,Cyber Security,Giza,11,57.55,1,50.0,1,40%+ late submissions
+STU08840,Mahmoud Fathy,Web Development,Cairo,11,57.64,0,45.45,1,40%+ late submissions
+STU01649,Amira Saied,Data Science,Luxor,15,57.67,3,18.18,1,3+ missing assessments
+STU03066,Nour Salem,Web Development,Gharbia,16,57.77,3,16.67,1,3+ missing assessments
+STU05208,Asmaa Mostafa,Business,Giza,7,58.13,0,42.86,1,40%+ late submissions
+STU07861,Ayman Lotfy,Data Science,Gharbia,14,58.13,5,11.11,1,3+ missing assessments
+STU01830,Laila Abdelrahman,Cyber Security,Alexandria,9,58.33,2,42.86,1,40%+ late submissions
+STU04166,Jana Hamdy,Business,Giza,7,58.47,0,42.86,1,40%+ late submissions
+STU03620,Doaa Morsy,Web Development,Sharqia,14,58.64,3,18.18,1,3+ missing assessments
+STU00656,Mohamed Lotfy,Business,Cairo,10,58.71,3,14.29,1,3+ missing assessments
+STU04310,Amr Mahmoud,Engineering Prep,Port Said,14,59.78,3,9.09,1,3+ missing assessments
+STU00736,Menna Ragab,Web Development,Alexandria,6,60.0,1,40.0,1,40%+ late submissions
+STU01507,Jana Amin,Business,Cairo,22,60.03,3,5.26,1,3+ missing assessments
+STU04679,Ali Amin,Data Science,Gharbia,12,60.31,4,12.5,1,3+ missing assessments
+STU08208,Mona Hassan,Business,Alexandria,11,60.33,0,40.0,1,40%+ late submissions
+STU02648,Reem Abdallah,Data Science,Cairo,6,60.5,0,50.0,1,40%+ late submissions
+STU02374,Aya Hegazy,Data Science,Cairo,10,60.54,0,40.0,1,40%+ late submissions
+STU00591,Ibrahim Salem,Web Development,Cairo,10,60.55,0,40.0,1,40%+ late submissions
+STU08731,Adham Ashraf,Cyber Security,Alexandria,12,60.56,2,40.0,1,40%+ late submissions
+STU03220,Esraa Ali,Web Development,Qalyubia,6,60.94,2,50.0,1,40%+ late submissions
+STU01246,Yahia Ibrahim,Engineering Prep,Cairo,12,60.98,0,41.67,1,40%+ late submissions
+STU05215,Shaimaa Gamal,Data Science,Qalyubia,6,61.0,1,40.0,1,40%+ late submissions
+STU05346,Mahmoud Ibrahim,Business,Cairo,11,61.14,4,14.29,1,3+ missing assessments
+STU08060,Noha Salem,Business,Dakahlia,13,61.19,0,46.15,1,40%+ late submissions
+STU03655,Heba Ali,Web Development,Alexandria,6,61.25,1,60.0,1,40%+ late submissions
+STU05619,Hagar Farouk,Data Science,Port Said,10,61.43,0,40.0,1,40%+ late submissions
+STU01443,Habiba Fathy,Data Science,Giza,9,61.53,0,44.44,1,40%+ late submissions
+STU06426,Rana Nasser,Cyber Security,Gharbia,11,61.56,2,44.44,1,40%+ late submissions
+STU00475,Malak Saied,Data Science,Beheira,5,62.03,0,40.0,1,40%+ late submissions
+STU08408,Esraa Fathy,Engineering Prep,Alexandria,16,62.17,3,15.38,1,3+ missing assessments
+STU06388,Ayman Hamdy,Cyber Security,Cairo,9,62.22,0,44.44,1,40%+ late submissions
+STU02171,Nour Lotfy,Engineering Prep,Qalyubia,8,62.43,1,42.86,1,40%+ late submissions
+STU03582,Nesma Ashraf,Web Development,Ismailia,6,62.5,1,40.0,1,40%+ late submissions
+STU05426,Laila Saied,Web Development,Cairo,12,62.55,1,45.45,1,40%+ late submissions
+STU03558,Omar Lotfy,Data Science,Cairo,11,62.58,1,40.0,1,40%+ late submissions
+STU00649,Hassan Helmy,Web Development,Cairo,21,62.59,3,17.65,1,3+ missing assessments
+STU07146,Mona Ashraf,Business,Cairo,11,62.6,3,12.5,1,3+ missing assessments
+STU07462,Ayman Hassan,Data Science,Qalyubia,13,62.64,3,10.0,1,3+ missing assessments
+STU04185,Mahmoud Mahmoud,Cyber Security,Sharqia,6,62.81,1,40.0,1,40%+ late submissions
+STU03240,Marwan Lotfy,Web Development,Cairo,11,62.98,3,0.0,1,3+ missing assessments
+STU04531,Shaimaa Zaki,Web Development,Giza,17,63.23,3,28.57,1,3+ missing assessments
+STU01671,Samy Mahmoud,Cyber Security,Cairo,16,63.37,4,8.33,1,3+ missing assessments
+STU01773,Samy Nasser,Cyber Security,Sharqia,5,63.5,0,40.0,1,40%+ late submissions
+STU05027,Doaa Saied,Data Science,Giza,6,63.75,0,40.0,1,40%+ late submissions
+STU07441,Yahia Mostafa,Business,Aswan,18,63.75,3,13.33,1,3+ missing assessments
+STU00069,Nour Taha,Business,Monufia,6,64.0,3,33.33,1,3+ missing assessments
+STU01275,Seif Abdelrahman,Data Science,Qalyubia,9,64.2,3,33.33,1,3+ missing assessments
+STU02706,Sara Ragab,Web Development,Qalyubia,14,64.23,4,0.0,1,3+ missing assessments
+STU03749,Mariam Mahmoud,Engineering Prep,Gharbia,10,64.31,3,16.67,1,3+ missing assessments
+STU01036,Fady Saied,Engineering Prep,Giza,10,64.41,0,40.0,1,40%+ late submissions
+STU03538,Ahmed Nasser,Cyber Security,Gharbia,10,64.55,0,40.0,1,40%+ late submissions
+STU03089,Sherif Ibrahim,Business,Monufia,12,64.61,2,50.0,1,40%+ late submissions
+STU08169,Shaimaa Helmy,Business,Cairo,14,64.69,3,0.0,1,3+ missing assessments
+STU02188,Laila Farouk,Business,Cairo,13,64.72,3,0.0,1,3+ missing assessments
+STU06936,Fatma Taha,Business,Qalyubia,15,64.78,3,0.0,1,3+ missing assessments
+STU05220,Mostafa Shawky,Web Development,Alexandria,6,64.8,1,40.0,1,40%+ late submissions
+STU01462,Esraa Lotfy,Cyber Security,Damietta,19,64.81,4,26.67,1,3+ missing assessments
+STU01734,Nada Zaki,Data Science,Giza,7,64.83,0,42.86,1,40%+ late submissions
+STU05387,Nour Nasser,Business,Qalyubia,11,64.85,3,0.0,1,3+ missing assessments
+STU07855,Ibrahim Hegazy,Engineering Prep,Cairo,13,64.9,3,10.0,1,3+ missing assessments
+STU07833,Ali Mansour,Engineering Prep,Giza,5,65.0,0,60.0,1,40%+ late submissions
+STU03475,Islam Ali,Web Development,Qena,6,65.45,0,50.0,1,40%+ late submissions
+STU01284,Shaimaa Abdelrahman,Business,Sharqia,8,65.48,0,50.0,1,40%+ late submissions
+STU07238,Noha Helmy,Business,Alexandria,10,65.5,0,40.0,1,40%+ late submissions
+STU08112,Samy Salem,Business,Monufia,6,65.5,1,60.0,1,40%+ late submissions
+STU01123,Ziad Salem,Business,Cairo,7,65.71,0,50.0,1,40%+ late submissions
+STU01052,Ramy Ashraf,Engineering Prep,Qalyubia,9,65.77,1,50.0,1,40%+ late submissions
+STU02146,Islam Taha,Engineering Prep,Aswan,8,66.03,3,0.0,1,3+ missing assessments
+STU03878,Mohamed Morsy,Engineering Prep,Beheira,9,66.13,0,44.44,1,40%+ late submissions
+STU05993,Ziad Ragab,Web Development,Alexandria,12,66.19,0,41.67,1,40%+ late submissions
+STU08034,Ayman Abdallah,Data Science,Alexandria,13,66.47,3,20.0,1,3+ missing assessments
+STU05535,Yahia Hamdy,Cyber Security,Cairo,17,66.64,3,23.08,1,3+ missing assessments
+STU06177,Nesma Amin,Web Development,Ismailia,7,66.64,0,42.86,1,40%+ late submissions
+STU05194,Mostafa Ragab,Data Science,Dakahlia,4,66.67,1,66.67,1,40%+ late submissions
+STU05655,Mostafa Mahmoud,Business,Sharqia,17,66.73,3,0.0,1,3+ missing assessments
+STU01501,Marwa Ibrahim,Engineering Prep,Beheira,11,67.0,1,50.0,1,40%+ late submissions
+STU02668,Nesma Mostafa,Data Science,Giza,8,67.0,1,42.86,1,40%+ late submissions
+STU07424,Hossam Fouad,Cyber Security,Monufia,4,67.17,0,50.0,1,40%+ late submissions
+STU03914,Ahmed Fouad,Data Science,Giza,15,67.24,3,8.33,1,3+ missing assessments
+STU01534,Hossam Lotfy,Engineering Prep,Assiut,12,67.25,1,40.0,1,40%+ late submissions
+STU08124,Menna Abdallah,Data Science,Qalyubia,13,67.36,3,20.0,1,3+ missing assessments
+STU00229,Hassan Mostafa,Web Development,Aswan,12,67.66,3,0.0,1,3+ missing assessments
+STU02408,Nada Taha,Data Science,Cairo,10,67.73,0,50.0,1,40%+ late submissions
+STU06190,Hana Badr,Data Science,Cairo,15,68.05,3,33.33,1,3+ missing assessments
+STU01627,Marwan Morsy,Data Science,Ismailia,16,68.08,3,23.08,1,3+ missing assessments
+STU05268,Nesma Nasser,Engineering Prep,Giza,11,68.13,3,25.0,1,3+ missing assessments
+STU06528,Samy Mansour,Data Science,Sharqia,6,68.13,0,40.0,1,40%+ late submissions
+STU04248,Yahia Hamdy,Web Development,Giza,18,68.21,3,33.33,1,3+ missing assessments
+STU00773,Doaa Badr,Business,Beheira,12,68.25,3,11.11,1,3+ missing assessments
+STU06517,Nader Said,Web Development,Alexandria,21,68.27,3,5.56,1,3+ missing assessments
+STU06886,Hassan Hassan,Cyber Security,Giza,14,68.39,0,42.86,1,40%+ late submissions
+STU03074,Tarek Lotfy,Web Development,Giza,6,68.5,1,40.0,1,40%+ late submissions
+STU02425,Tarek Mostafa,Web Development,Faiyum,6,68.58,0,50.0,1,40%+ late submissions
+STU07621,Habiba Fouad,Data Science,Suez,9,68.94,0,44.44,1,40%+ late submissions
+STU05758,Hagar Fathy,Web Development,Sohag,12,69.17,1,54.55,1,40%+ late submissions
+STU08479,Mostafa Taha,Web Development,Beheira,6,69.17,0,50.0,1,40%+ late submissions
+STU05324,Noha Fathy,Web Development,Giza,15,69.24,3,8.33,1,3+ missing assessments
+STU02775,Adham Abdelrahman,Cyber Security,Giza,5,69.25,0,40.0,1,40%+ late submissions
+STU08485,Hany Ashraf,Web Development,Alexandria,12,69.26,3,33.33,1,3+ missing assessments
+STU08856,Ziad Shawky,Business,Alexandria,4,69.38,0,50.0,1,40%+ late submissions
+STU01907,Shaimaa Gamal,Web Development,Alexandria,12,69.5,3,33.33,1,3+ missing assessments
+STU02852,Yahia Ibrahim,Cyber Security,Monufia,6,69.5,0,83.33,1,40%+ late submissions
+STU07067,Samy Badr,Web Development,Sharqia,8,69.58,1,57.14,1,40%+ late submissions
+STU03623,Khaled Badr,Web Development,Ismailia,6,69.67,1,40.0,1,40%+ late submissions
+STU03771,Khaled Ragab,Engineering Prep,Giza,8,69.83,1,42.86,1,40%+ late submissions
+STU08572,Youssef Hassan,Web Development,Beheira,8,70.0,2,50.0,1,40%+ late submissions
+STU03643,Islam Mansour,Web Development,Ismailia,7,70.63,3,25.0,1,3+ missing assessments
+STU08981,Fady Gamal,Web Development,Luxor,15,70.65,3,8.33,1,3+ missing assessments
+STU03047,Mostafa Soliman,Engineering Prep,Minya,11,70.75,1,44.44,1,40%+ late submissions
+STU07991,Ali Morsy,Data Science,Sharqia,14,70.75,3,0.0,1,3+ missing assessments
+STU06447,Adham Abdelrahman,Data Science,Beheira,13,71.17,3,20.0,1,3+ missing assessments
+STU08759,Ali Ibrahim,Web Development,Cairo,12,71.25,3,11.11,1,3+ missing assessments
+STU06814,Seif Kamal,Web Development,Cairo,8,71.58,0,50.0,1,40%+ late submissions
+STU04942,Seif Hegazy,Web Development,Giza,6,71.6,0,50.0,1,40%+ late submissions
+STU01829,Rana Nasser,Business,Sharqia,7,71.67,1,50.0,1,40%+ late submissions
+STU05091,Shaimaa Soliman,Business,Gharbia,9,71.83,2,42.86,1,40%+ late submissions
+STU02803,Sara Badr,Cyber Security,Minya,15,71.87,3,8.33,1,3+ missing assessments
+STU05834,Salma Amin,Web Development,Giza,12,71.96,3,11.11,1,3+ missing assessments
+STU06719,Laila Amin,Data Science,Suez,7,72.0,0,42.86,1,40%+ late submissions
+STU07733,Laila Shawky,Web Development,Giza,4,72.08,0,50.0,1,40%+ late submissions
+STU07759,Mariam Gamal,Data Science,Qena,13,72.2,1,41.67,1,40%+ late submissions
+STU02886,Fady Mostafa,Data Science,Sharqia,19,72.28,3,12.5,1,3+ missing assessments
+STU07161,Adham Salem,Web Development,Beheira,5,72.3,0,40.0,1,40%+ late submissions
+STU08032,Mona Fathy,Web Development,Giza,7,72.32,0,42.86,1,40%+ late submissions
+STU05732,Youssef Soliman,Data Science,Giza,12,72.43,0,41.67,1,40%+ late submissions
+STU00627,Mahmoud Zaki,Data Science,Faiyum,8,72.5,3,20.0,1,3+ missing assessments
+STU07690,Walid Zaki,Cyber Security,Alexandria,5,72.5,1,50.0,1,40%+ late submissions
+STU02503,Nour Saied,Data Science,Cairo,13,72.75,1,50.0,1,40%+ late submissions
+STU06258,Menna Nasser,Web Development,Port Said,5,72.75,0,40.0,1,40%+ late submissions
+STU03461,Hazem Gamal,Business,Cairo,6,72.8,0,50.0,1,40%+ late submissions
+STU00123,Youssef Abdelrahman,Data Science,Qalyubia,6,72.81,0,50.0,1,40%+ late submissions
+STU07683,Mariam Soliman,Cyber Security,Alexandria,4,73.13,0,50.0,1,40%+ late submissions
+STU01161,Amr Ragab,Engineering Prep,Alexandria,14,73.18,3,9.09,1,3+ missing assessments
+STU04250,Hagar Mostafa,Data Science,Dakahlia,15,73.41,3,16.67,1,3+ missing assessments
+STU07624,Walid Salem,Data Science,Giza,7,73.61,0,42.86,1,40%+ late submissions
+STU05948,Shaimaa Salem,Data Science,Port Said,9,73.8,0,44.44,1,40%+ late submissions
+STU06611,Malak Fouad,Cyber Security,Alexandria,10,73.93,1,44.44,1,40%+ late submissions
+STU03177,Hazem Mahmoud,Data Science,Dakahlia,13,73.97,3,20.0,1,3+ missing assessments
+STU01265,Ibrahim Morsy,Data Science,Alexandria,6,74.0,1,40.0,1,40%+ late submissions
+STU07398,Hana Ashraf,Data Science,Cairo,10,74.06,2,50.0,1,40%+ late submissions
+STU06200,Amira Said,Cyber Security,Cairo,10,74.07,1,55.56,1,40%+ late submissions
+STU03559,Mahmoud Zaki,Web Development,Port Said,5,74.25,0,40.0,1,40%+ late submissions
+STU05856,Hana Hegazy,Web Development,Cairo,10,74.28,0,40.0,1,40%+ late submissions
+STU00052,Amira Gamal,Engineering Prep,Sharqia,15,74.31,3,8.33,1,3+ missing assessments
+STU01444,Ayman Abdelrahman,Business,Cairo,12,74.31,3,33.33,1,3+ missing assessments
+STU08453,Dina Ragab,Web Development,Suez,11,74.35,1,44.44,1,40%+ late submissions
+STU03340,Ahmed Abdelrahman,Business,Ismailia,6,74.45,1,40.0,1,40%+ late submissions
+STU00647,Esraa Ibrahim,Web Development,Cairo,12,74.48,3,11.11,1,3+ missing assessments
+STU08359,Aya Amin,Business,Beheira,6,74.58,3,33.33,1,3+ missing assessments
+STU01195,Samy Mansour,Web Development,Giza,5,74.6,0,40.0,1,40%+ late submissions
+STU02835,Marwa Badr,Engineering Prep,Sharqia,5,74.75,0,40.0,1,40%+ late submissions
+STU02597,Yasmin Ibrahim,Data Science,Alexandria,9,75.0,0,44.44,1,40%+ late submissions
+STU02684,Nour Soliman,Cyber Security,Cairo,5,75.0,0,40.0,1,40%+ late submissions
+STU08310,Youssef Abdallah,Web Development,Faiyum,15,75.08,4,18.18,1,3+ missing assessments
+STU06146,Sherif Hassan,Web Development,Monufia,10,75.13,3,0.0,1,3+ missing assessments
+STU08387,Mostafa Ashraf,Data Science,Ismailia,14,75.23,3,9.09,1,3+ missing assessments
+STU07766,Ziad Abdelrahman,Data Science,Qalyubia,21,75.24,3,5.56,1,3+ missing assessments
+STU03822,Ayman Fathy,Cyber Security,Monufia,5,75.25,0,50.0,1,40%+ late submissions
+STU05984,Ziad Mahmoud,Data Science,Dakahlia,7,75.35,0,42.86,1,40%+ late submissions
+STU04737,Hassan Helmy,Engineering Prep,Aswan,11,75.44,1,40.0,1,40%+ late submissions
+STU03578,Sara Fouad,Web Development,Cairo,11,75.58,0,45.45,1,40%+ late submissions
+STU06393,Salma Gamal,Data Science,Assiut,10,75.65,0,40.0,1,40%+ late submissions
+STU06972,Khaled Badr,Web Development,Qalyubia,7,75.71,0,42.86,1,40%+ late submissions
+STU06167,Nesma Badr,Web Development,Alexandria,11,75.78,1,40.0,1,40%+ late submissions
+STU01506,Salma Ibrahim,Business,Giza,8,75.81,0,71.43,1,40%+ late submissions
+STU01145,Habiba Hegazy,Business,Beheira,6,75.9,1,40.0,1,40%+ late submissions
+STU01304,Ali Shawky,Data Science,Cairo,18,76.01,3,6.67,1,3+ missing assessments
+STU03446,Heba Zaki,Data Science,Cairo,8,76.29,1,42.86,1,40%+ late submissions
+STU08217,Khaled Mansour,Web Development,Giza,8,76.6,1,42.86,1,40%+ late submissions
+STU03382,Amira Ragab,Data Science,Sohag,18,76.74,4,15.38,1,3+ missing assessments
+STU02242,Nour Nasser,Web Development,Alexandria,7,76.79,0,42.86,1,40%+ late submissions
+STU07389,Nour Ibrahim,Web Development,Cairo,17,76.8,3,28.57,1,3+ missing assessments
+STU08045,Nesma Morsy,Web Development,Sharqia,10,76.9,3,28.57,1,3+ missing assessments
+STU02305,Islam Morsy,Data Science,Cairo,16,76.92,4,9.09,1,3+ missing assessments
+STU08148,Mostafa Fouad,Data Science,Qalyubia,14,77.0,3,0.0,1,3+ missing assessments
+STU02100,Omar Hamdy,Engineering Prep,Monufia,14,77.13,3,9.09,1,3+ missing assessments
+STU01716,Ramy Helmy,Engineering Prep,Giza,11,77.22,1,40.0,1,40%+ late submissions
+STU03138,Mohamed Ragab,Cyber Security,Faiyum,7,77.28,0,42.86,1,40%+ late submissions
+STU04734,Nour Badr,Cyber Security,Qalyubia,16,77.31,4,8.33,1,3+ missing assessments
+STU07139,Doaa Shawky,Data Science,Cairo,19,77.4,3,12.5,1,3+ missing assessments
+STU00073,Mostafa Ali,Cyber Security,Alexandria,7,77.47,0,42.86,1,40%+ late submissions
+STU01656,Yasmin Hamdy,Data Science,Giza,5,77.5,0,40.0,1,40%+ late submissions
+STU07304,Laila Farouk,Engineering Prep,Dakahlia,5,77.5,0,40.0,1,40%+ late submissions
+STU08337,Menna Salem,Engineering Prep,Giza,9,77.75,3,16.67,1,3+ missing assessments
+STU07629,Jana Gamal,Cyber Security,Giza,10,77.78,0,40.0,1,40%+ late submissions
+STU03945,Ali Morsy,Cyber Security,Qalyubia,15,77.95,3,33.33,1,3+ missing assessments
+STU06558,Reem Morsy,Data Science,Giza,12,78.11,1,45.45,1,40%+ late submissions
+STU06263,Mahmoud Helmy,Data Science,Cairo,18,78.29,1,41.18,1,40%+ late submissions
+STU08783,Yasmin Mahmoud,Web Development,Luxor,20,78.63,5,13.33,1,3+ missing assessments
+STU08400,Menna Mansour,Data Science,Alexandria,3,78.67,0,66.67,1,40%+ late submissions
+STU05355,Mohamed Badr,Web Development,Sohag,10,78.7,0,40.0,1,40%+ late submissions
+STU08270,Reem Ragab,Web Development,Qalyubia,6,78.75,0,50.0,1,40%+ late submissions
+STU00256,Esraa Lotfy,Engineering Prep,Minya,3,78.83,0,66.67,1,40%+ late submissions
+STU02277,Mohamed Fathy,Data Science,Cairo,15,79.02,3,0.0,1,3+ missing assessments
+STU00416,Ramy Amin,Business,Cairo,11,79.08,0,54.55,1,40%+ late submissions
+STU00164,Laila Helmy,Data Science,Sohag,11,79.17,2,44.44,1,40%+ late submissions
+STU07928,Menna Abdallah,Web Development,Cairo,12,79.17,3,33.33,1,3+ missing assessments
+STU07431,Amr Helmy,Data Science,Gharbia,12,79.26,3,22.22,1,3+ missing assessments
+STU01739,Youssef Abdallah,Data Science,Suez,10,79.29,3,0.0,1,3+ missing assessments
+STU03992,Ahmed Saied,Cyber Security,Assiut,18,79.42,3,6.67,1,3+ missing assessments
+STU07596,Fady Fathy,Business,Faiyum,10,79.5,0,40.0,1,40%+ late submissions
+STU07327,Hassan Salem,Cyber Security,Beheira,11,79.76,3,0.0,1,3+ missing assessments
+STU04835,Aya Amin,Engineering Prep,Cairo,4,79.79,0,50.0,1,40%+ late submissions
+STU08333,Mostafa Mansour,Data Science,Cairo,16,79.8,3,7.69,1,3+ missing assessments
+STU01909,Aya Farouk,Web Development,Gharbia,10,79.87,1,50.0,1,40%+ late submissions
+STU07057,Rana Ashraf,Business,Alexandria,15,79.95,3,8.33,1,3+ missing assessments
+STU00579,Aya Taha,Engineering Prep,Qalyubia,10,80.0,0,40.0,1,40%+ late submissions
+STU05243,Menna Hassan,Data Science,Alexandria,2,80.0,0,50.0,1,40%+ late submissions
+STU07711,Farida Mahmoud,Data Science,Giza,12,80.19,3,0.0,1,3+ missing assessments
+STU00648,Sara Hassan,Business,Giza,15,80.23,3,16.67,1,3+ missing assessments
+STU04263,Mostafa Zaki,Cyber Security,Qena,12,80.28,0,41.67,1,40%+ late submissions
+STU08832,Khaled Hamdy,Business,Minya,17,80.38,3,21.43,1,3+ missing assessments
+STU03798,Ibrahim Ashraf,Cyber Security,Monufia,11,80.46,0,45.45,1,40%+ late submissions
+STU05068,Mohamed Abdelrahman,Business,Cairo,10,80.52,0,40.0,1,40%+ late submissions
+STU06776,Yasmin Ragab,Engineering Prep,Cairo,15,80.88,3,0.0,1,3+ missing assessments
+STU07507,Mariam Farouk,Data Science,Cairo,6,81.25,0,50.0,1,40%+ late submissions
+STU04381,Aya Farouk,Engineering Prep,Alexandria,10,81.43,2,50.0,1,40%+ late submissions
+STU05269,Ramy Mostafa,Web Development,Damietta,17,81.55,3,21.43,1,3+ missing assessments
+STU00743,Rania Gamal,Cyber Security,Beheira,12,81.66,0,41.67,1,40%+ late submissions
+STU04181,Amira Abdallah,Data Science,Cairo,5,81.83,0,50.0,1,40%+ late submissions
+STU05561,Nesma Helmy,Web Development,Cairo,16,81.96,3,7.69,1,3+ missing assessments
+STU02780,Ahmed Zaki,Data Science,Cairo,9,82.08,3,0.0,1,3+ missing assessments
+STU07136,Esraa Fathy,Data Science,Faiyum,15,82.08,3,8.33,1,3+ missing assessments
+STU04188,Aya Ali,Web Development,Alexandria,12,82.22,0,41.67,1,40%+ late submissions
+STU06672,Amira Fathy,Cyber Security,Giza,12,82.5,0,41.67,1,40%+ late submissions
+STU07919,Ramy Hassan,Data Science,Giza,8,82.6,0,87.5,1,40%+ late submissions
+STU04783,Fatma Fouad,Data Science,Alexandria,10,82.68,0,40.0,1,40%+ late submissions
+STU00429,Laila Ashraf,Data Science,Qalyubia,20,82.89,3,5.88,1,3+ missing assessments
+STU00918,Mohamed Morsy,Data Science,Luxor,12,82.97,0,41.67,1,40%+ late submissions
+STU00603,Fady Gamal,Engineering Prep,Cairo,8,83.13,0,50.0,1,40%+ late submissions
+STU08247,Hagar Ragab,Data Science,Suez,14,83.23,3,18.18,1,3+ missing assessments
+STU07344,Hossam Gamal,Web Development,Suez,9,83.61,0,44.44,1,40%+ late submissions
+STU04876,Hossam Helmy,Web Development,Alexandria,11,83.8,3,12.5,1,3+ missing assessments
+STU00453,Dina Mostafa,Data Science,Dakahlia,10,84.17,0,50.0,1,40%+ late submissions
+STU05825,Jana Fathy,Data Science,Alexandria,19,84.56,3,12.5,1,3+ missing assessments
+STU01942,Bassem Ibrahim,Web Development,Cairo,6,84.58,0,50.0,1,40%+ late submissions
+STU02609,Hossam Gamal,Engineering Prep,Cairo,19,84.8,3,18.75,1,3+ missing assessments
+STU01814,Sara Mostafa,Web Development,Cairo,7,84.83,0,42.86,1,40%+ late submissions
+STU01599,Heba Lotfy,Cyber Security,Giza,4,84.88,0,50.0,1,40%+ late submissions
+STU03702,Walid Mahmoud,Data Science,Giza,6,85.0,1,40.0,1,40%+ late submissions
+STU07839,Rana Ibrahim,Business,Qalyubia,16,85.37,1,40.0,1,40%+ late submissions
+STU03920,Rana Zaki,Business,Qena,6,85.5,1,40.0,1,40%+ late submissions
+STU00896,Ali Badr,Data Science,Qalyubia,13,85.88,3,20.0,1,3+ missing assessments
+STU06286,Ramy Soliman,Cyber Security,Gharbia,15,86.23,3,16.67,1,3+ missing assessments
+STU08397,Sherif Salem,Business,Alexandria,5,86.25,1,50.0,1,40%+ late submissions
+STU04458,Seif Nasser,Cyber Security,Cairo,8,86.58,1,42.86,1,40%+ late submissions
+STU00551,Tarek Taha,Business,Gharbia,20,86.59,3,12.5,1,3+ missing assessments
+STU04353,Aya Gamal,Web Development,Dakahlia,11,86.67,0,45.45,1,40%+ late submissions
+STU03915,Shaimaa Hegazy,Data Science,Assiut,17,86.77,0,41.18,1,40%+ late submissions
+STU00011,Mahmoud Taha,Cyber Security,Suez,9,87.08,0,44.44,1,40%+ late submissions
+STU05690,Mariam Mostafa,Cyber Security,Cairo,7,87.08,0,57.14,1,40%+ late submissions
+STU00613,Mostafa Amin,Business,Gharbia,7,87.5,2,40.0,1,40%+ late submissions
+STU02533,Laila Gamal,Cyber Security,Gharbia,7,87.83,0,42.86,1,40%+ late submissions
+STU07961,Doaa Gamal,Web Development,Beheira,8,88.5,3,0.0,1,3+ missing assessments
+STU08506,Islam Abdallah,Data Science,Assiut,19,88.52,4,6.67,1,3+ missing assessments
+STU05719,Ziad Ali,Data Science,Beheira,13,88.75,3,0.0,1,3+ missing assessments
+STU06693,Yahia Badr,Cyber Security,Sharqia,17,88.79,3,28.57,1,3+ missing assessments
+STU07810,Marwa Said,Web Development,Cairo,14,89.17,3,9.09,1,3+ missing assessments
+STU03546,Salma Ashraf,Web Development,Alexandria,10,89.37,0,40.0,1,40%+ late submissions
+STU04345,Laila Salem,Business,Alexandria,3,89.58,0,66.67,1,40%+ late submissions
+STU08946,Nada Badr,Data Science,Dakahlia,13,90.06,3,10.0,1,3+ missing assessments
+STU08535,Omar Hassan,Cyber Security,Sharqia,20,90.15,3,5.88,1,3+ missing assessments
+STU07271,Ali Fathy,Business,Sohag,14,90.68,3,18.18,1,3+ missing assessments
+STU08095,Hassan Helmy,Data Science,Cairo,6,90.73,1,40.0,1,40%+ late submissions
+STU04829,Omar Ibrahim,Cyber Security,Alexandria,11,90.83,3,0.0,1,3+ missing assessments
+STU00503,Dina Ragab,Business,Suez,8,91.19,0,71.43,1,40%+ late submissions
+STU03853,Mariam Taha,Business,Qalyubia,2,91.25,0,50.0,1,40%+ late submissions
+STU00588,Mona Ibrahim,Web Development,Cairo,9,91.5,2,42.86,1,40%+ late submissions
+STU02718,Asmaa Morsy,Cyber Security,Assiut,10,91.88,3,14.29,1,3+ missing assessments
+STU02228,Laila Salem,Data Science,Sharqia,14,91.9,4,10.0,1,3+ missing assessments
+STU01351,Sherif Shawky,Business,Minya,18,92.31,4,14.29,1,3+ missing assessments
+STU05008,Ziad Ibrahim,Data Science,Beheira,15,92.34,3,0.0,1,3+ missing assessments
+STU01236,Youssef Soliman,Data Science,Giza,21,92.55,3,16.67,1,3+ missing assessments
+STU03398,Aya Ali,Engineering Prep,Minya,15,93.38,3,33.33,1,3+ missing assessments
+STU07142,Farida Fathy,Engineering Prep,Aswan,5,94.5,0,40.0,1,40%+ late submissions
+STU07604,Habiba Said,Cyber Security,Cairo,17,96.06,3,7.14,1,3+ missing assessments
+STU07891,Hazem Soliman,Data Science,Sharqia,10,96.17,0,40.0,1,40%+ late submissions
+STU05329,Sara Fathy,Web Development,Alexandria,11,98.0,3,0.0,1,3+ missing assessments
+STU07702,Laila Soliman,Cyber Security,Giza,9,98.93,2,42.86,1,40%+ late submissions
+STU08762,Mariam Fathy,Web Development,Alexandria,9,100.0,3,16.67,1,3+ missing assessments

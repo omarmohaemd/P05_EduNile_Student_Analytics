@@ -1,0 +1,6 @@
+program,avg_score_pct,pass_rate_pct,late_submission_rate_pct,missing_rate_pct,at_risk_rate_pct,avg_lead_time_hours
+Data Science,68.57,83.88,14.12,4.92,17.9,19.84
+Engineering Prep,68.29,83.78,14.42,4.69,18.3,19.15
+Cyber Security,68.19,83.93,13.98,4.86,18.85,20.16
+Business,67.99,83.2,13.64,4.99,18.31,19.9
+Web Development,67.76,82.99,13.64,5.03,17.88,19.86

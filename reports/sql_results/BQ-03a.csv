@@ -1,0 +1,11 @@
+difficulty_rank,course_id,course_name,program,level,instructor,graded_attempts,passed_attempts,pass_rate_pct,avg_score_pct
+1,CRS060,Calculus II (B),Engineering Prep,Advanced,Ayman Nasser,817,667,81.64,68.2
+2,CRS049,Calculus I (A),Engineering Prep,Beginner,Hany Ibrahim,851,695,81.67,66.98
+3,CRS021,Databases (A),Web Development,Advanced,Yahia Gamal,1727,1411,81.7,67.68
+4,CRS041,Marketing Principles (A),Business,Intermediate,Karim Soliman,1315,1076,81.83,66.82
+5,CRS052,Physics I (B),Engineering Prep,Beginner,Mohamed Salem,814,667,81.94,66.8
+6,CRS050,Calculus I (B),Engineering Prep,Beginner,Yasmin Gamal,840,689,82.02,67.72
+7,CRS040,Microeconomics (B),Business,Beginner,Omar Hassan,1290,1059,82.09,68.1
+8,CRS013,HTML & CSS (A),Web Development,Beginner,Karim Soliman,1682,1382,82.16,67.3
+9,CRS046,Operations Mgmt (B),Business,Advanced,Nour Mansour,1411,1161,82.28,67.86
+10,CRS014,HTML & CSS (B),Web Development,Beginner,Omar Hassan,1728,1424,82.41,67.82

@@ -1,0 +1,9 @@
+file,column,distinct_before,distinct_after
+assessment_attempts,assessment_type,32,5
+assessment_attempts,device,25,4
+assessment_attempts,status,3,3
+students,governorate,112,20
+students,program,24,5
+students,scholarship,10,2
+students,study_mode,3,3
+students,gender,2,2

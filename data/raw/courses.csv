@@ -1,0 +1,61 @@
+course_id,course_name,program,level,instructor,credit_hours
+CRS001,Python Programming (A),Data Science,Beginner,Habiba Kamal,3
+CRS002,Python Programming (B),Data Science,Beginner,Habiba Kamal,4
+CRS003,Statistics (A),Data Science,Beginner,Mohamed Salem,3
+CRS004,Statistics (B),Data Science,Beginner,Heba Mostafa,3
+CRS005,SQL for Data (A),Data Science,Intermediate,Ali Mansour,3
+CRS006,SQL for Data (B),Data Science,Intermediate,Ramy Lotfy,4
+CRS007,Machine Learning (A),Data Science,Intermediate,Malak Ibrahim,4
+CRS008,Machine Learning (B),Data Science,Intermediate,Yasmin Abdallah,3
+CRS009,Data Visualization (A),Data Science,Advanced,Laila Mostafa,3
+CRS010,Data Visualization (B),Data Science,Advanced,Ramy Zaki,2
+CRS011,Deep Learning (A),Data Science,Advanced,Seif Morsy,2
+CRS012,Deep Learning (B),Data Science,Advanced,Ramy Lotfy,3
+CRS013,HTML & CSS (A),Web Development,Beginner,Karim Soliman,3
+CRS014,HTML & CSS (B),Web Development,Beginner,Omar Hassan,4
+CRS015,JavaScript (A),Web Development,Beginner,Laila Mostafa,2
+CRS016,JavaScript (B),Web Development,Beginner,Rana Said,2
+CRS017,React (A),Web Development,Intermediate,Fady Taha,3
+CRS018,React (B),Web Development,Intermediate,Heba Kamal,2
+CRS019,Node.js (A),Web Development,Intermediate,Hany Ibrahim,4
+CRS020,Node.js (B),Web Development,Intermediate,Yasmin Abdallah,3
+CRS021,Databases (A),Web Development,Advanced,Yahia Gamal,2
+CRS022,Databases (B),Web Development,Advanced,Habiba Kamal,3
+CRS023,Web Security (A),Web Development,Advanced,Omar Hassan,2
+CRS024,Web Security (B),Web Development,Advanced,Laila Hassan,3
+CRS025,Networking Basics (A),Cyber Security,Beginner,Ali Abdelrahman,3
+CRS026,Networking Basics (B),Cyber Security,Beginner,Habiba Kamal,4
+CRS027,Linux Admin (A),Cyber Security,Beginner,Ramy Zaki,2
+CRS028,Linux Admin (B),Cyber Security,Beginner,Heba Mostafa,3
+CRS029,Security+ (A),Cyber Security,Intermediate,Hany Ibrahim,4
+CRS030,Security+ (B),Cyber Security,Intermediate,Ramy Zaki,4
+CRS031,Ethical Hacking (A),Cyber Security,Intermediate,Jana Mahmoud,3
+CRS032,Ethical Hacking (B),Cyber Security,Intermediate,Laila Mostafa,3
+CRS033,SOC Operations (A),Cyber Security,Advanced,Rana Said,3
+CRS034,SOC Operations (B),Cyber Security,Advanced,Dina Ragab,4
+CRS035,Digital Forensics (A),Cyber Security,Advanced,Ali Mansour,2
+CRS036,Digital Forensics (B),Cyber Security,Advanced,Hagar Salem,2
+CRS037,Accounting I (A),Business,Beginner,Malak Ibrahim,4
+CRS038,Accounting I (B),Business,Beginner,Laila Hassan,2
+CRS039,Microeconomics (A),Business,Beginner,Yahia Gamal,3
+CRS040,Microeconomics (B),Business,Beginner,Omar Hassan,3
+CRS041,Marketing Principles (A),Business,Intermediate,Karim Soliman,3
+CRS042,Marketing Principles (B),Business,Intermediate,Islam Mansour,2
+CRS043,Business Statistics (A),Business,Intermediate,Ali Abdelrahman,4
+CRS044,Business Statistics (B),Business,Intermediate,Fady Taha,4
+CRS045,Operations Mgmt (A),Business,Advanced,Laila Mostafa,4
+CRS046,Operations Mgmt (B),Business,Advanced,Nour Mansour,3
+CRS047,Finance I (A),Business,Advanced,Ali Abdelrahman,3
+CRS048,Finance I (B),Business,Advanced,Karim Soliman,4
+CRS049,Calculus I (A),Engineering Prep,Beginner,Hany Ibrahim,3
+CRS050,Calculus I (B),Engineering Prep,Beginner,Yasmin Gamal,3
+CRS051,Physics I (A),Engineering Prep,Beginner,Ali Abdelrahman,3
+CRS052,Physics I (B),Engineering Prep,Beginner,Mohamed Salem,3
+CRS053,Linear Algebra (A),Engineering Prep,Intermediate,Rana Said,4
+CRS054,Linear Algebra (B),Engineering Prep,Intermediate,Islam Mansour,4
+CRS055,Engineering Drawing (A),Engineering Prep,Intermediate,Omar Shawky,4
+CRS056,Engineering Drawing (B),Engineering Prep,Intermediate,Mahmoud Hegazy,3
+CRS057,Chemistry (A),Engineering Prep,Advanced,Hagar Salem,2
+CRS058,Chemistry (B),Engineering Prep,Advanced,Seif Morsy,2
+CRS059,Calculus II (A),Engineering Prep,Advanced,Ramy Lotfy,3
+CRS060,Calculus II (B),Engineering Prep,Advanced,Ayman Nasser,4

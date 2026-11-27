@@ -1,0 +1,4 @@
+study_mode,avg_score_pct,pass_rate_pct,late_submission_rate_pct,missing_rate_pct,at_risk_rate_pct
+Online,68.36,83.59,13.92,4.96,18.45
+Hybrid,68.31,83.92,13.89,4.97,17.99
+On-Campus,67.48,82.68,14.0,4.76,17.86

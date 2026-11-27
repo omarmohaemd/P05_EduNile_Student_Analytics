@@ -1,0 +1,7 @@
+question,test,effect size,p_value,significant (p<0.05)
+Late vs on-time score %,Welch t-test,diff = -7.49 pp,8.84e-303,True
+Score % across study modes,One-way ANOVA,range = 0.88 pp,2.59e-06,True
+Scholarship Yes vs No score %,Welch t-test,diff = -0.53 pp,2.34e-03,True
+Score % across programmes,One-way ANOVA,range = 0.81 pp,3.06e-04,True
+Time spent vs score %,Spearman correlation,rho = 0.004,2.42e-01,False
+Missing rate across programmes,Chi-square,range = 0.34 pp,6.97e-01,False

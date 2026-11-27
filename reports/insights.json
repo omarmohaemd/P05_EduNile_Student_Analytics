@@ -1,0 +1,73 @@
+{
+  "insights": [
+    "Lateness is the only strong performance driver: late submissions average 61.7% vs 69.2% on time (7.5 points lower, p < 0.001) and pass 75% vs 85% of the time; submitting 0-24 h early (69.3%) or more than 24 h early (69.2%) makes no difference, so the penalty is about missing the deadline, not about starting early.",
+    "13.9% of 91,624 submissions are late and 4.9% of attempts are missing, and these rates are flat across programmes (13.6-14.4% late), assessment types and devices - the problem sits with individual students, not with a programme, course type or device.",
+    "1,635 students (18.2% of 9,000) meet the at-risk rule: 1,229 only by average score below 50%, 210 only by 40%+ late submissions, 129 only by 3+ missing assessments and just 67 by two or more reasons - the three reasons identify almost different students, so all three are needed.",
+    "Programmes and courses are nearly identical in outcomes: programme average score ranges only 67.8-68.6%, the 10 'hardest' courses still pass 81.6-82.4% of attempts, and instructor averages span 67.2-69.4% - there is no outlier course or instructor to fix.",
+    "Students work late in the evening: 48% of submissions happen between 18:00 and 23:59 (peak 22:00, 8,690 submissions), and the hourly pattern of students above and below the 50% average differs by at most 0.5 percentage points in any hour - submission hour does not separate strong from weak students.",
+    "Time on task does not predict results (Spearman rho = 0.004, p = 0.24) and study mode or scholarship change the average by less than one point (On-Campus 67.5% vs Online 68.4%, scholarship 67.7% vs no scholarship 68.3%) - statistically detectable with this many rows, but too small to justify different treatment.",
+    "2,262 students (25%) dropped 5+ points between the first and second half of their attempts while 2,329 improved: a falling trend can warn about a student before the average goes below 50%.",
+    "Data quality was a real cost: 2,896 of 100,000 fact rows (2.9%) had to be rejected, 5,719 assessment names were mis-spelled, and 713 submitted attempts have no usable submission date-time."
+  ],
+  "recommendations": [
+    [
+      "Student Success Office",
+      "Start the weekly intervention list from `vw_student_summary`: contact first the 67 students flagged for two or more reasons, then the 339 students flagged only by lateness or missing work (a behaviour problem that tutoring can fix), then the 1,229 low-average students for academic support; add the 2,262 'Declining' students as a watch-list."
+    ],
+    [
+      "Instructors and Programme Directors",
+      "Send deadline reminders at 12:00 and 18:00 on the due day (before the 22:00 submission peak) and grant one 24-hour grace request per term, because late work costs 7.5 points and pass chances drop from 85% to 75%; halving the 13.9% late rate is the largest single lever visible in the data."
+    ],
+    [
+      "LMS Administration (data owner)",
+      "Enforce validation at the source: dropdown lists for assessment type, device, programme and governorate; a numeric-only score field with a separate 'absent' status; foreign-key checks on course and student; mandatory submission date-time when status is Submitted/Graded. This would have prevented 2,896 rejected rows and 5,719 corrections."
+    ],
+    [
+      "Academic Dean",
+      "Adopt the six KPIs (average score 68.2%, pass rate 83.5%, late rate 13.9%, missing rate 4.9%, at-risk rate 18.2%, lead time 19.8 h) as a monthly dashboard and set targets for the at-risk and late rates; focus resources on students, not on programmes, since programmes differ by under one point."
+    ]
+  ],
+  "limitations": [
+    "The data is synthetic and almost uniform across programmes, courses and instructors; real LMS data usually shows larger differences, so insights about 'no difference' should be re-tested on real data.",
+    "All relationships are associations (for example late submission and low score); the data cannot prove that lateness causes lower scores.",
+    "2,896 fact rows were rejected; scores above the maximum, negative scores and text scores cannot be recovered, so the affected students' averages are based on their remaining attempts.",
+    "713 submitted attempts have no submission date-time, so the late rate and lead time exclude them; blank devices (1,472) and invalid time spent (81 + 252) were set to NULL, not imputed.",
+    "The at-risk rule follows the BRD exactly; students with very few attempts (some have only 2-4) can be flagged by one bad score or one late submission, so a minimum-attempts condition would make the list more stable.",
+    "There is no drop-out, attendance or final-outcome field, so the at-risk rule cannot be validated against real drop-out; the date formats DD/MM/YYYY (slash) and MM-DD-YYYY (dash) were inferred from the data, not documented by the source."
+  ],
+  "fix": [
+    "Standardise assessment_type, device, programme, governorate and scholarship with controlled lists (dropdowns).",
+    "Store score as a numeric field only; record 'absent' or 'pending' in status, not in the score.",
+    "Use one date/time format (ISO 8601) in all exports and store the submission date and time in one column.",
+    "Enforce unique attempt_id and foreign keys to course and student; stop student keys with spaces/dashes.",
+    "Validate time_spent_min (0 < value <= 2,880) and never use 9999 as a placeholder.",
+    "Always record the submission date-time when an attempt is Submitted or Graded."
+  ],
+  "figures": {
+    "late_gap": 7.494649567751836,
+    "pass_late": 75.27858734784844,
+    "pass_on": 84.8540422774093,
+    "late_rate": 13.925390727320352,
+    "at_risk": 1635,
+    "students": 9000,
+    "multi": 67,
+    "only_low": 1229,
+    "only_late": 210,
+    "only_missing": 129,
+    "declining": 2262,
+    "improving": 2329,
+    "peak_hour": 22,
+    "evening_share": 48.34759451672051,
+    "rows_rejected": 2896
+  },
+  "chart_insights": [
+    "All five assessment types share almost the same shape (average score 68.1-68.5%, spread 19.5-19.7 points), so grades do not depend on assessment type, and 16.5% of graded attempts fall below the pass mark.",
+    "Pass rates stay within a narrow 82.7-84.5% band for every programme-level pair, so programme or level alone does not explain failures (overall pass rate 83.5%).",
+    "48% of submissions are made between 18:00 and 23:59 with the peak at 22:00, and students submit on average 19.8 hours before the deadline while 13.9% arrive after it.",
+    "Late submissions score 7.5 points lower than on-time ones (61.7% vs 69.2%) and pass 75% of the time versus 85%, in every assessment type.",
+    "1,635 of 9,000 active students (18.2%) are at risk; Data Science has the most cases (468) but rates are similar everywhere (17.9-18.9%), and Cairo, Giza and Alexandria hold 48% of the list because they are the largest governorates.",
+    "Cleaning removed 2,896 of 100,000 fact rows (2.9%, all kept in rejected_assessment_attempts.csv) and collapsed 203 spelling variants in 5 columns into 36 official values.",
+    "Time spent has no relation with score (Spearman rho = 0.004), and study mode or scholarship move the average by less than one point (On-Campus 67.5% vs Online 68.4%).",
+    "2,262 students (25%) lost 5+ points between the first and second half of their attempts, which makes the decline list a second early-warning signal next to the BQ-14 rule."
+  ]
+}

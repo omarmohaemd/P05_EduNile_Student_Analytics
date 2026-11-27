@@ -1,0 +1,26 @@
+program,assessment_type,attempts,missing_attempts,missing_rate_pct
+Business,Quiz,7109,329,4.63
+Business,Assignment,6140,335,5.46
+Business,Midterm,1797,90,5.01
+Business,Project,1891,89,4.71
+Business,Final,1889,96,5.08
+Cyber Security,Quiz,5657,272,4.81
+Cyber Security,Assignment,4679,241,5.15
+Cyber Security,Midterm,1504,72,4.79
+Cyber Security,Project,1474,57,3.87
+Cyber Security,Final,1429,75,5.25
+Data Science,Quiz,10878,540,4.96
+Data Science,Assignment,8882,420,4.73
+Data Science,Midterm,2765,148,5.35
+Data Science,Project,2798,141,5.04
+Data Science,Final,2904,140,4.82
+Engineering Prep,Quiz,4279,219,5.12
+Engineering Prep,Assignment,3711,165,4.45
+Engineering Prep,Midterm,1116,57,5.11
+Engineering Prep,Project,1124,51,4.54
+Engineering Prep,Final,1188,43,3.62
+Web Development,Quiz,9167,471,5.14
+Web Development,Assignment,7537,393,5.21
+Web Development,Midterm,2402,127,5.29
+Web Development,Project,2413,110,4.56
+Web Development,Final,2371,100,4.22

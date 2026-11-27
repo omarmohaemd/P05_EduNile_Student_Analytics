@@ -1,0 +1,32 @@
+{
+  "rows": {
+    "assessment_attempts": {
+      "rows_before": 100000,
+      "rows_clean": 97104,
+      "rows_rejected": 2896,
+      "reconciles": true
+    },
+    "students": {
+      "rows_before": 9090,
+      "rows_clean": 9000,
+      "rows_rejected": 90,
+      "reconciles": true
+    },
+    "courses": {
+      "rows_before": 60,
+      "rows_clean": 60,
+      "rows_rejected": 0,
+      "reconciles": true
+    }
+  },
+  "rejected": {
+    "duplicate_attempt_id (exact copy)": 1200,
+    "orphan_course_id (course does not exist)": 413,
+    "score_above_max_score": 398,
+    "score_is_text_placeholder (absent/N/A/-/pending)": 338,
+    "duplicate_attempt_id (case/format variant)": 300,
+    "score_negative": 246,
+    "orphan_course_id (course does not exist); score_above_max_score": 1
+  },
+  "issues_total_rows": 54399
+}

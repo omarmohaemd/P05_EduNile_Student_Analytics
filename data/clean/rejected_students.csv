@@ -1,0 +1,91 @@
+student_id,full_name,gender,birth_date,governorate,program,enrollment_date,scholarship,study_mode,reject_reason
+STU03862,Youssef Said,M,2003-10-22,Sharqia,Web Development,2024-03-26,Yes,Hybrid,duplicate_student_id
+STU01344,Omar Gamal,M,2000-11-30,Cairo,Cyber Security,2023-12-27,No,Online,duplicate_student_id
+STU04540,Tarek Hamdy,M,2000-02-11,Port Said,Business,2024-01-04,Yes,Hybrid,duplicate_student_id
+STU02709,Ahmed Ali,M,2006-02-16,Qalyubia,Engineering Prep,2025-01-18,No,Hybrid,duplicate_student_id
+STU07282,Shaimaa Shawky,F,1992-02-20,Cairo,Business,2024-04-20,No,Hybrid,duplicate_student_id
+STU04920,Samy Lotfy,M,2001-07-10,Beheira,Data Science,2025-01-16,Yes,On-Campus,duplicate_student_id
+STU00806,Tarek Shawky,M,1996-08-27,Giza,Web Development,2024-12-01,No,Online,duplicate_student_id
+STU02874,Salma Ali,F,1991-10-12,Gharbia,Web Development,2023-12-26,No,Online,duplicate_student_id
+STU06385,Islam Kamal,M,2006-08-17,Gharbia,Cyber Security,2024-12-09,No,On-Campus,duplicate_student_id
+STU04865,Ibrahim Lotfy,M,1995-12-07,Qalyubia,Business,2024-10-12,No,On-Campus,duplicate_student_id
+STU02615,Ibrahim Fathy,M,2006-04-08,Minya,Cyber Security,2025-01-10,No,Online,duplicate_student_id
+STU01355,Mona Nasser,F,2003-05-18,Cairo,Engineering Prep,2024-12-01,No,Hybrid,duplicate_student_id
+STU05442,Yasmin Soliman,F,2007-02-25,Assiut,Web Development,2024-09-01,Yes,Hybrid,duplicate_student_id
+STU06582,Adham Ashraf,M,2002-12-08,Giza,Data Science,2024-11-26,No,On-Campus,duplicate_student_id
+STU06240,Hagar Amin,F,1996-06-21,Gharbia,Business,2024-08-09,No,Online,duplicate_student_id
+STU01461,Tarek Mostafa,M,1991-11-12,Ismailia,Web Development,2023-11-03,No,Online,duplicate_student_id
+STU02071,Reem Mahmoud,F,2003-07-20,Assiut,Data Science,2025-02-06,No,Hybrid,duplicate_student_id
+STU05706,Mahmoud Gamal,M,2007-08-30,Minya,Web Development,2024-10-31,No,On-Campus,duplicate_student_id
+STU04222,Reem Lotfy,F,2007-05-22,Giza,Web Development,2024-03-27,No,Hybrid,duplicate_student_id
+STU07543,Asmaa Saied,F,2005-04-25,Giza,Data Science,2024-08-23,No,Hybrid,duplicate_student_id
+STU07745,Fady Amin,M,2006-03-17,Monufia,Cyber Security,2024-06-03,No,Online,duplicate_student_id
+STU05503,Mohamed Lotfy,M,2001-02-02,Cairo,Business,2024-03-25,No,Online,duplicate_student_id
+STU00577,Adham Nasser,M,1991-05-07,Dakahlia,Cyber Security,2023-09-30,No,Online,duplicate_student_id
+STU07432,Nesma Saied,F,1990-05-28,Aswan,Engineering Prep,2025-01-02,No,Hybrid,duplicate_student_id
+STU07698,Mona Amin,F,1999-05-29,Cairo,Web Development,2024-05-05,No,Online,duplicate_student_id
+STU04251,Sara Salem,F,1993-02-20,Ismailia,Web Development,2024-07-11,No,Hybrid,duplicate_student_id
+STU05842,Menna Shawky,F,1995-09-30,Giza,Business,2025-01-10,No,Hybrid,duplicate_student_id
+STU06172,Karim Ashraf,M,1994-07-01,Giza,Data Science,2023-12-13,No,Hybrid,duplicate_student_id
+STU08290,Ibrahim Soliman,M,1991-02-20,Cairo,Web Development,2023-11-05,No,Online,duplicate_student_id
+STU07422,Laila Helmy,F,2000-03-26,Dakahlia,Business,2024-10-29,No,Online,duplicate_student_id
+STU04583,Hana Shawky,F,2002-11-26,Beheira,Web Development,2024-04-08,No,Online,duplicate_student_id
+STU04069,Mariam Abdallah,F,1994-12-13,Giza,Web Development,2024-01-01,Yes,Hybrid,duplicate_student_id
+STU03385,Shaimaa Nasser,F,1994-11-10,Giza,Web Development,2025-02-18,No,Hybrid,duplicate_student_id
+STU08826,Mohamed Gamal,M,1992-07-28,Cairo,Cyber Security,2024-05-15,Yes,Hybrid,duplicate_student_id
+STU06618,Mariam Helmy,F,1996-03-08,Assiut,Cyber Security,2024-04-10,No,Online,duplicate_student_id
+STU05074,Mostafa Gamal,M,2000-08-12,Dakahlia,Engineering Prep,2023-09-05,No,Online,duplicate_student_id
+STU00762,Ziad Amin,M,1994-03-19,Assiut,Data Science,2025-02-25,No,Online,duplicate_student_id
+STU04292,Rania Kamal,F,1993-01-22,Aswan,Data Science,2024-10-29,Yes,Online,duplicate_student_id
+STU05890,Ahmed Fouad,M,1995-04-21,Cairo,Data Science,2025-01-14,No,Hybrid,duplicate_student_id
+STU05543,Rania Hassan,F,2004-10-31,Cairo,Data Science,2024-04-15,No,Hybrid,duplicate_student_id
+STU03045,Laila Mostafa,F,1997-12-19,Giza,Business,2023-10-28,No,Hybrid,duplicate_student_id
+STU05950,Seif Farouk,M,1994-03-04,Qalyubia,Data Science,2023-12-17,Yes,Hybrid,duplicate_student_id
+STU03397,Heba Abdallah,F,1999-02-22,Dakahlia,Business,2024-10-02,No,On-Campus,duplicate_student_id
+STU07303,Ziad Lotfy,M,1994-05-03,Giza,Web Development,2024-02-15,Yes,Hybrid,duplicate_student_id
+STU00277,Ramy Salem,M,1994-09-08,Sharqia,Data Science,2024-03-20,No,Online,duplicate_student_id
+STU07426,Hagar Abdallah,F,1991-01-23,Qena,Data Science,2023-09-01,No,Online,duplicate_student_id
+STU04212,Marwan Abdallah,M,1991-06-10,Sharqia,Web Development,2024-03-20,Yes,Online,duplicate_student_id
+STU04549,Yasmin Mansour,F,1995-10-24,Dakahlia,Web Development,2024-09-30,No,Hybrid,duplicate_student_id
+STU08771,Aya Hamdy,F,1997-04-13,Monufia,Business,2024-03-16,No,On-Campus,duplicate_student_id
+STU00379,Sherif Said,M,2007-02-06,Alexandria,Web Development,2024-02-20,No,Online,duplicate_student_id
+STU02342,Hossam Salem,M,2005-05-31,Alexandria,Data Science,2025-02-16,No,On-Campus,duplicate_student_id
+STU03629,Nader Zaki,M,1995-06-13,Sharqia,Cyber Security,2023-09-10,No,On-Campus,duplicate_student_id
+STU08607,Doaa Morsy,F,1993-02-10,Qalyubia,Data Science,2024-02-15,No,Online,duplicate_student_id
+STU03709,Omar Ibrahim,M,2006-04-24,Gharbia,Web Development,2023-11-16,No,Online,duplicate_student_id
+STU05018,Walid Ali,M,2005-06-20,Giza,Business,2023-12-17,Yes,Online,duplicate_student_id
+STU01087,Rana Mahmoud,F,1998-03-14,Cairo,Data Science,2024-10-23,No,Online,duplicate_student_id
+STU03160,Khaled Lotfy,M,2005-12-17,Cairo,Data Science,2024-06-08,No,Hybrid,duplicate_student_id
+STU01142,Nader Ragab,M,2000-03-29,Beheira,Web Development,2023-09-01,No,Online,duplicate_student_id
+STU05473,Fady Hassan,M,1998-05-09,Alexandria,Data Science,2024-05-17,No,Hybrid,duplicate_student_id
+STU01281,Hana Lotfy,F,1995-02-20,Cairo,Business,2024-10-15,Yes,On-Campus,duplicate_student_id
+STU08744,Malak Shawky,F,1994-11-18,Monufia,Business,2024-11-21,No,Hybrid,duplicate_student_id
+STU04644,Tarek Ashraf,M,1992-01-10,Giza,Cyber Security,2025-02-23,Yes,Online,duplicate_student_id
+STU02910,Ayman Helmy,M,1998-12-26,Qalyubia,Data Science,2024-08-03,No,Online,duplicate_student_id
+STU07250,Yahia Lotfy,M,2001-06-23,Giza,Web Development,2023-09-12,No,Online,duplicate_student_id
+STU02334,Mostafa Mahmoud,M,2004-03-26,Aswan,Web Development,2024-03-13,No,Online,duplicate_student_id
+STU02569,Menna Ibrahim,F,1996-04-17,Qalyubia,Cyber Security,2023-10-11,Yes,Online,duplicate_student_id
+STU01011,Rania Zaki,F,1994-09-08,Luxor,Business,2023-11-30,No,Online,duplicate_student_id
+STU02897,Dina Soliman,F,2002-07-19,Alexandria,Business,2023-09-10,No,Online,duplicate_student_id
+STU06331,Khaled Morsy,M,2004-11-24,Cairo,Data Science,2024-01-10,No,On-Campus,duplicate_student_id
+STU07583,Omar Ashraf,M,1999-05-07,Port Said,Data Science,2024-09-09,No,On-Campus,duplicate_student_id
+STU08739,Malak Zaki,F,1997-07-11,Damietta,Cyber Security,2023-09-01,No,Hybrid,duplicate_student_id
+STU00148,Fatma Said,F,1995-01-03,Dakahlia,Data Science,2023-10-26,No,Online,duplicate_student_id
+STU08918,Aya Mahmoud,F,2005-09-13,Cairo,Data Science,2024-05-24,No,Online,duplicate_student_id
+STU00664,Ahmed Fathy,M,1997-04-23,Giza,Data Science,2023-11-24,No,Online,duplicate_student_id
+STU05349,Doaa Farouk,F,2005-02-05,Cairo,Cyber Security,2024-10-28,No,Hybrid,duplicate_student_id
+STU01621,Nader Zaki,M,1991-05-15,Alexandria,Engineering Prep,2024-08-16,No,Online,duplicate_student_id
+STU01907,Shaimaa Gamal,F,1994-01-30,Alexandria,Web Development,2024-11-03,No,Online,duplicate_student_id
+STU01683,Sherif Gamal,M,2001-03-09,Sharqia,Cyber Security,2024-05-23,No,Hybrid,duplicate_student_id
+STU04206,Sherif Hamdy,M,2001-10-03,Monufia,Business,2024-03-03,No,Hybrid,duplicate_student_id
+STU04646,Habiba Soliman,F,1991-04-19,Cairo,Web Development,2023-11-11,No,Online,duplicate_student_id
+STU02035,Esraa Taha,F,1994-10-16,Cairo,Web Development,2024-11-21,No,Hybrid,duplicate_student_id
+STU01325,Esraa Abdelrahman,F,2004-10-15,Assiut,Web Development,2024-06-16,No,Hybrid,duplicate_student_id
+STU05481,Adham Fouad,M,1998-11-22,Beheira,Data Science,2023-09-25,No,Online,duplicate_student_id
+STU04165,Heba Amin,F,2001-11-11,Luxor,Web Development,2024-07-07,No,Hybrid,duplicate_student_id
+STU03668,Nesma Salem,F,2005-07-30,Alexandria,Cyber Security,2024-01-18,No,Hybrid,duplicate_student_id
+STU01904,Farida Badr,F,1997-01-26,Cairo,Cyber Security,2023-09-11,No,On-Campus,duplicate_student_id
+STU01225,Omar Farouk,M,1995-03-22,Aswan,Cyber Security,2024-11-30,Yes,Online,duplicate_student_id
+STU05641,Mostafa Taha,M,2007-12-11,Giza,Data Science,2023-12-31,Yes,Online,duplicate_student_id
+STU01286,Mostafa Hamdy,M,2001-01-03,Alexandria,Data Science,2023-09-27,Yes,On-Campus,duplicate_student_id
+STU06584,Omar Morsy,M,1991-11-17,Alexandria,Data Science,2024-12-07,No,Hybrid,duplicate_student_id
